@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="OLED Display Card (1014001) · Discontinued — Check the SPI pins and run the 128 × 64 monochrome display example.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OLED Display Card - Longan Docs</title>
-      
-    
+  <title>OLED Display Card (1014001) · SPI - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1014001/">
+    <meta property="og:title" content="OLED Display Card (1014001) · SPI">
+    <meta property="og:description" content="OLED Display Card (1014001) · Discontinued — Check the SPI pins and run the 128 × 64 monochrome display example.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OLED Display Card (1014001) · SPI">
+    <meta name="twitter:description" content="OLED Display Card (1014001) · Discontinued — Check the SPI pins and run the 128 × 64 monochrome display example.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1014001", "name": "OLED Display Card"}, "description": "OLED Display Card (1014001) \u00b7 Discontinued \u2014 Check the SPI pins and run the 128 \u00d7 64 monochrome display example.", "headline": "OLED Display Card (1014001) \u00b7 SPI", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1014001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#cards", "name": "Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1014001/", "name": "OLED Display Card", "position": 3}]}}, "name": "OLED Display Card", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1014001/"}</script>
   
   
     
@@ -2241,6 +2254,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OLED Display Card</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2254,7 +2286,7 @@
 <p>We offer small-batch production for orders of <strong>100 units or more</strong>. Email <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> for a quote.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg" /></p>
+<p><img alt="OLED Display Card" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg"/></p>
 <p>The OLED Display card features UG-2864KSWLG01 folding type OELD module which provides 128x64 monochrome pixels. The OLED card uses SPI protocol to communicate with the Carduinol. </p>
 <h2 id="specifications"><em><strong>Specifications</strong></em><a class="headerlink" href="#specifications" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2313,17 +2345,17 @@
 <h3 id="sample-code"><em><strong>Sample Code</strong></em><a class="headerlink" href="#sample-code" title="Permanent link">&para;</a></h3>
 <p>The OLED Display card requires two libraries to work: Adafruit_SSD1306, which handles the low-level communication with the hardware, and Adafruit_GFX, which builds a top this to add graphics functions like lines, circles and text. You don't need to install them seperatly. They will install on your Arduino IDE during the installation of Longan AVR Boards.</p>
 <p>The sample code can be loaded to your Arduino IDE by clicking on File &gt; Examples &gt; Adafruit SSD1306 &gt; ssd1306_128x64_spi. Make sure to load the SPI sample, not the I2C.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-1.png" /></p>
+<p><img alt="OLED Display Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-1.png"/></p>
 <p>First, tell the Arduino IDE to use the Carduino. To do this, click Tools &gt; Board &gt; Carduino 32U4 under Longen AVR Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-2.png" /></p>
+<p><img alt="OLED Display Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-2.png"/></p>
 <p>Then select the proper port in Tools &gt; Port &gt; (the Serial/COM port of your Carduino).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-3.png" /></p>
+<p><img alt="OLED Display Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-3.png"/></p>
 <p>Next, upload the program by clicking Sketch &gt; Upload.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-4.png" /></p>
+<p><img alt="OLED Display Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-4.png"/></p>
 <p>It will take some time to compile and upload the sketch into the Carduino.</p>
 <p>Once uploaded, first the OLED Display card will display the 'LONGAN CARDS' logo (a bitmap) followed by some interesting graphic objects such as pixels, lines, circles, triangles, text, animating bitmaps etc.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-1.png" /></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-2.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-2.png"/></p>
 <h2 id="resources"><em><strong>Resources</strong></em><a class="headerlink" href="#resources" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Eagle files: <a href="https://github.com/Longan-Labs/EagleFile_Cards/tree/master/1014001_OLED_Display_Card">https://github.com/Longan-Labs/EagleFile_Cards/tree/master/1014001_OLED_Display_Card</a></li>

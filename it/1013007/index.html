@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Carduino 32U4 — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="Carduino 32U4 (1013007) · Fuori produzione — Consulta i pin 32U4 e usa I2C, SPI e la porta seriale in Arduino IDE.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Carduino 32U4 · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>Carduino 32U4 (1013007) · Configurazione di Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/1013007/">
+    <meta property="og:title" content="Carduino 32U4 (1013007) · Configurazione di Arduino">
+    <meta property="og:description" content="Carduino 32U4 (1013007) · Fuori produzione — Consulta i pin 32U4 e usa I2C, SPI e la porta seriale in Arduino IDE.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Carduino 32U4 (1013007) · Configurazione di Arduino">
+    <meta name="twitter:description" content="Carduino 32U4 (1013007) · Fuori produzione — Consulta i pin 32U4 e usa I2C, SPI e la porta seriale in Arduino IDE.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/carduino-front.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/carduino-front.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1013007", "name": "Carduino 32U4"}, "description": "Carduino 32U4 (1013007) \u00b7 Fuori produzione \u2014 Consulta i pin 32U4 e usa I2C, SPI e la porta seriale in Arduino IDE.", "headline": "Carduino 32U4 (1013007) \u00b7 Configurazione di Arduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/carduino-front.png", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/1013007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#cards", "name": "Serie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/1013007/", "name": "Carduino 32U4", "position": 3}]}}, "name": "Carduino 32U4", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/1013007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Carduino 32U4 · Guide dei prodotti
+              Carduino 32U4
             
           </span>
         </div>
@@ -2329,11 +2342,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Serie Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Carduino 32U4</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../1013007/" data-lang-link="en">Originale inglese</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2348,7 +2380,7 @@
 <p>Produciamo piccoli lotti a partire da 100 unità. Per un preventivo scrivi a <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/carduino-front.png"/></p>
+<p><img alt="Carduino 32U4" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/carduino-front.png"/></p>
 <p>Carduino è la nuova scheda di sviluppo appartenente alla famiglia Longan Cards. Come suggerisce il nome, è piccola, pari a metà di una carta di credito, sottile e leggera. Il Carduino è plug&amp;play, il che significa che puoi collegarlo a una delle seguenti schede.</p>
 <ul>
 <li>Scheda di espansione</li>
@@ -2389,7 +2421,7 @@
 <p>Sul fronte (Carduino), la freccia bianca indica il pin #1. Sono contrassegnati i contatti 1, 15 e 29. Parti da 1 e conta i numeri dispari da destra a sinistra. Il testo originale riporta come esempi 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29. </p>
 <p>Sul retro (Carduino) sono indicati i contatti 2, 16 e 30. Parti da 2 e conta i numeri pari da sinistra a destra, ossia 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30. </p>
 <p>La tabella seguente presenta i numeri dei pin e le loro funzioni. Le funzioni dei pin del Carduino sono esattamente identiche a quelle del Arduino Leonardo.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/pin-mapping.png"/></p>
+<p><img alt="Carduino 32U4 — Piedinatura" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/pin-mapping.png"/></p>
 <h3 id="power-connections"><em><strong>Connessioni di alimentazione</strong></em><a class="headerlink" href="#power-connections" title="Link permanente">¶</a></h3>
 <p>Esistono due metodi principali per alimentare il Carduino.</p>
 <ul>
@@ -2434,13 +2466,13 @@
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Le schede Longan AVR incluse nel pacchetto supportano il Longan Card, il Carduino 328 e il Carduino 32U4. </p>
 <p>Appena completato, fai clic sul pulsante OK per salvare le nuove impostazioni di preferenza.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-5.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-5.png"/></p>
 <p>Nel menu <strong>Tools -&gt; Board</strong>, apri il gestore delle schede (Boards Manager).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-6.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-6.png"/></p>
 <p>Selezionare Tutti dal menu a discesa Tipo. Quindi digitare longan nella barra di ricerca superiore. Mentre digita, vedrai il pacchetto Longan AVR.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-7.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-7.png"/></p>
 <p>Fare clic sul Longan AVR di Longan Labs e quindi fare clic sul pulsante Install.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-8.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-8.png"/></p>
 <p>Una volta installato, chiudere la finestra del gestore schede.</p>
 <h2 id="how-to-use"><em><strong>Utilizzo</strong></em><a class="headerlink" href="#how-to-use" title="Link permanente">¶</a></h2>
 <p>Il Carduino può essere collegato a uno dei slot dell'interfaccia a collegamento disponibili nei seguenti board.</p>
@@ -2471,14 +2503,14 @@
 <h3 id="blink"><em><strong>Blink</strong></em><a class="headerlink" href="#blink" title="Link permanente">¶</a></h3>
 <p>Partiremo con qualcosa di molto semplice con un LED, accendendo e spegnendo ripetutamente, producendo un piacevole effetto lampeggiante. Il Carduino ha un LED incorporato sul perno digitale 13 (Arduino Leonardo equivalente) emette luce blu brillante quando acceso. Lo si trova sulla parte anteriore del Carduino (chiamato D13) molto vicino al connettore USB Type-C.</p>
 <p>Ora puoi caricare il primo sketch Blink sul Carduino. L'IDE Arduino fornisce un esempio eccellente per far lampeggiare un LED. Non è necessario digitare nulla, basta fare clic su <strong>File &gt; Example &gt; 01.Basics &gt; Blink</strong> sotto <strong>Esempi integrati</strong> nell'IDE Arduino.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-1.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-1.png"/></p>
 <p>Collega il cavo USB Type-C al connettore USB del Carduino e collega l'altro estremo al tuo computer.</p>
 <p>Successivamente, fai indicare all'IDE Arduino di utilizzare il Carduino. Per farlo, fai clic su <strong>Tools &gt; Board &gt; Carduino 32U4</strong> nella sezione Longen AVR Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-2.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-2.png"/></p>
 <p>Poi seleziona la porta corretta in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-3.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-3.png"/></p>
 <p>Successivamente, carica il programma cliccando su <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-4.png"/></p>
+<p><img alt="Carduino 32U4 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013007/arduino-ide-setup-4.png"/></p>
 <p>Richiederà del tempo compilare e caricare lo sketch sul Carduino.</p>
 <p>Se hai problemi a caricare lo schizzo Blink dagli esempi, puoi copiare e incollare il codice qui sotto nell'editor Arduino.</p>
 <div class="highlight"><pre><span></span><code>/*

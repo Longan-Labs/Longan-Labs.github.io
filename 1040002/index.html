@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="Heelight Core (1040002) · Discontinued — Set up the sound sensor and read digital sound commands with Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Heelight Core - Longan Docs</title>
-      
-    
+  <title>Heelight Core (1040002) · Sound commands - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1040002/">
+    <meta property="og:title" content="Heelight Core (1040002) · Sound commands">
+    <meta property="og:description" content="Heelight Core (1040002) · Discontinued — Set up the sound sensor and read digital sound commands with Arduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Heelight Core (1040002) · Sound commands">
+    <meta name="twitter:description" content="Heelight Core (1040002) · Discontinued — Set up the sound sensor and read digital sound commands with Arduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040002", "name": "Heelight Core"}, "description": "Heelight Core (1040002) \u00b7 Discontinued \u2014 Set up the sound sensor and read digital sound commands with Arduino.", "headline": "Heelight Core (1040002) \u00b7 Sound commands", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1040002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#electronics", "name": "Electronics", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1040002/", "name": "Heelight Core", "position": 3}]}}, "name": "Heelight Core", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1040002/"}</script>
   
   
     
@@ -2151,6 +2164,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Electronics</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Heelight Core</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2165,7 +2197,7 @@
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg" />
+<p><img alt="Heelight Core" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg"/>
 Heelight Core is a smart sound sensor that can recognize up to 500+ digital voice commands. It was originally used on the Heelight – a smart colorful bulb that can be controlled by digital sound waves. Now we introduce this sensor into the small and neat modules, allow you to control things via sound in your projects.</p>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
@@ -2179,7 +2211,7 @@ Heelight Core is a smart sound sensor that can recognize up to 500+ digital voic
 </ul>
 <h2 id="size"><em><strong>Size</strong></em><a class="headerlink" href="#size" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/size2.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/size2.png"/></p>
 <h2 id="app"><em><strong>APP</strong></em><a class="headerlink" href="#app" title="Permanent link">&para;</a></h2>
 <hr />
 <ul>
@@ -2251,7 +2283,7 @@ which is output different hex values in the serial monitor when it receives (or 
 then play the sound. We have prepared 511 different digital sounds for you. Every time one sound is played, 
 the heelight sensor will output a hex value correspond to the sound, 
 and the last 2 characters of the hex value is the same as the sounds value.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/core_monitor.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/core_monitor.png"/></p>
 <h2 id="reference"><em><strong>Reference</strong></em><a class="headerlink" href="#reference" title="Permanent link">&para;</a></h2>
 <hr />
 <ul>
@@ -2265,6 +2297,9 @@ and the last 2 characters of the hex value is the same as the sounds value.</p>
 
 
 
+
+  
+  
 
 
 

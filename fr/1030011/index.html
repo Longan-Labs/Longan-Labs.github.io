@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="1030011 · Guides produits — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Serial CAN Lite (1030011) — Comparez les versions Lite et standard et réglez le débit CAN et les filtres par commandes AT.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -22,10 +22,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>1030011 · Guides produits - Longan Docs</title>
-      
-    
+  <title>Serial CAN Lite (1030011) · Commandes AT - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -67,6 +65,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1030011/">
+    <meta property="og:title" content="Serial CAN Lite (1030011) · Commandes AT">
+    <meta property="og:description" content="Serial CAN Lite (1030011) — Comparez les versions Lite et standard et réglez le débit CAN et les filtres par commandes AT.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Serial CAN Lite (1030011) · Commandes AT">
+    <meta name="twitter:description" content="Serial CAN Lite (1030011) — Comparez les versions Lite et standard et réglez le débit CAN et les filtres par commandes AT.">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030011", "name": "Serial CAN Lite"}, "description": "Serial CAN Lite (1030011) \u2014 Comparez les versions Lite et standard et r\u00e9glez le d\u00e9bit CAN et les filtres par commandes AT.", "headline": "Serial CAN Lite (1030011) \u00b7 Commandes AT", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1030011/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1030011/", "name": "Serial CAN Lite", "position": 2}]}}, "name": "Serial CAN Lite", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1030011/"}</script>
   
   
     
@@ -142,7 +152,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1030011 · Guides produits
+              Serial CAN Lite
             
           </span>
         </div>
@@ -2175,22 +2185,36 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Serial CAN Lite</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1030011/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
 
 
 
-  <h1>1030011 · Guides produits</h1>
+  <h1>Serial CAN Lite</h1>
 
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="Module CAN série" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>Le module Serial CAN Lite permet à votre Arduino ou à d'autres microcontrôleurs de communiquer avec la CAN Bus, par exemple pour hacker votre véhicule. La CAN Bus est un bus industriel courant en raison de sa longue distance de transmission, de sa vitesse de communication modérée et de sa fiabilité élevée. </p>
 <p>Ce module de bus CAN série est basé sur <strong>MCP2551</strong> et <strong>MCP2515</strong>, qui peuvent fournir une vitesse jusqu'à <strong>1Mb/s</strong>.</p>
 <p>Ce module est une version moins chère de <a href="https://www.longan-labs.cc/1030001.html">Module CAN série</a>, la différence est le MCU à bord. Lite version utilisateur moins cher <strong>STM8S</strong> MCU while there's Atmega168PA in the Serial CAN Bus Module. The 2 modules shares the same AT command and usage.</p>
@@ -2306,7 +2330,7 @@
 </div>
 <h2 id="partlist"><em><strong>Liste des composants</strong></em><a class="headerlink" href="#partlist" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Serial CAN Lite — Liste des composants" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Caractéristiques</strong></em><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
 <hr/>
 <ul>
@@ -2323,7 +2347,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Présentation du matériel</strong></em><a class="headerlink" href="#hardware-overview" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Serial CAN Lite — Présentation du matériel" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>Connecteur Grove à 4 broches de 2.0mm</li>
 <li>Indicateur d'alimentation et d'état</li>
@@ -2335,7 +2359,7 @@
 <hr/>
 <p>Le module fonctionne à 5V la plupart du temps. Si vous voulez qu'il fonctionne à 3.3V IO, veuillez essayer:</p>
 <p>Il y a un jumper côté arrière, connectez les plaques ensemble avec un fer à souder. Et VCC doit être connecté à 5V. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h2 id="at-command"><em><strong>Commande AT</strong></em><a class="headerlink" href="#at-command" title="Lien permanent">¶</a></h2>
 <hr/>
 <p>Vous pouvez obtenir toutes les fonctionnalités de ce module série CAN bus à l'aide de seulement quelques commandes AT.</p>

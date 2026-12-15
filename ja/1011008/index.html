@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="BME280 カード — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="BME280 カード (1011008) · 生産終了 — 温度、湿度、気圧の読み取りと I2C、UART のテストポイントを紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>BME280 カード · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>BME280 カード (1011008) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1011008/">
+    <meta property="og:title" content="BME280 カード (1011008) · I2C">
+    <meta property="og:description" content="BME280 カード (1011008) · 生産終了 — 温度、湿度、気圧の読み取りと I2C、UART のテストポイントを紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BME280 カード (1011008) · I2C">
+    <meta name="twitter:description" content="BME280 カード (1011008) · 生産終了 — 温度、湿度、気圧の読み取りと I2C、UART のテストポイントを紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011008", "name": "BME280 \u30ab\u30fc\u30c9"}, "description": "BME280 \u30ab\u30fc\u30c9 (1011008) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 \u6e29\u5ea6\u3001\u6e7f\u5ea6\u3001\u6c17\u5727\u306e\u8aad\u307f\u53d6\u308a\u3068 I2C\u3001UART \u306e\u30c6\u30b9\u30c8\u30dd\u30a4\u30f3\u30c8\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "BME280 \u30ab\u30fc\u30c9 (1011008) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1011008/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#cards", "name": "Cards \u30b7\u30ea\u30fc\u30ba", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1011008/", "name": "BME280 \u30ab\u30fc\u30c9", "position": 3}]}}, "name": "BME280 \u30ab\u30fc\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1011008/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              BME280 カード · 製品ガイド
+              BME280 カード
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards シリーズ</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">BME280 カード</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1011008/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
+<p><img alt="BME280 カード" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
 <p>BME280カードは湿気、圧力および温度を提供するBOSCH BME280センサーを特色にします。</p>
 <p>BME280カードは、ソフトウェアI2Cを介して以下のセンサーを提供します。</p>
 <ul>
@@ -2322,10 +2354,10 @@
 <li>LEDインジケーター - CarduinoがI2C経由でカードにデータを読み書きしたときにフラッシュ</li>
 <li>Two 4 ピン SH1.0 コネクタ - 接続することができます MCUs デュポンケーブルを使用してまたはカードを経由して通信 I2C.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
 <h2 id="i2c-address"><em><strong>I2C アドレス</strong></em><a class="headerlink" href="#i2c-address" title="パーマリンク">¶</a></h2>
 <p>初期 I2C アドレス 0x08 はカード裏面に印刷されています。カードのファームウェアで変更できます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-2.jpg"/></p>
 <p>BME280カードは、カードファームウェア（<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011008_BME280_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011008_BME280_Card</a>）を実行するATmaga168PAマイクロプロセッサを備えている。カードファームウェアはBME280（温度、湿度、圧力の3つのセンサーから）のデータを読み取り、ソフトウェアI2Cを使用してI2Cバスに書き込む。</p>
 <p>BME280カードはI2Cスレーブデバイスとして動作します。Wireライブラリ(<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>)を使用して、カードからのデータを読み取ることができます。データは0x30〜0x33Fの「センサ値」レジスタから取得可能です。各センサ値は4バイトを返します。次の図はセンサ値のフォーマットを示しています。各センサは次の図に示すように独自のデータフォーマットを持っています。</p>
 <h2 id="pins"><em><strong>ピン</strong></em><a class="headerlink" href="#pins" title="パーマリンク">¶</a></h2>
@@ -2346,13 +2378,13 @@
 </ul>
 <h2 id="i2c-and-uart-test-point"><em><strong>I2CとUARTテストポイント</strong></em><a class="headerlink" href="#i2c-and-uart-test-point" title="パーマリンク">¶</a></h2>
 <p>I2CおよびUARTテストポイントに直結型の抜き差しヘッダー（0.1”ピン間隔）をスolderできます。SALおよびSCLピンを持つ任意のI2Cデバイスに接続できます。また、RXおよびTXピンを持つシリアルポートを持つデバイスにも接続できます。VCCおよびGNDピンは、5Vで動作するデバイスを電源として使用できます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/test-point.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/test-point.png"/></p>
 <h2 id="updating-card-firmware"><em><strong>カードファームウェアの更新</strong></em><a class="headerlink" href="#updating-card-firmware" title="パーマリンク">¶</a></h2>
 <p>カードのファームウェアを更新したい場合があります。その場合、このセクションではその方法を示します。</p>
 <ul>
 <li>お問い合わせ BME280 card and solder the two UART 裏面にパッドを入れます。</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>拡張ボードのエッジコネクタのいずれかのスロットにBME280カードを差し込みます。</li>
 <li>拡張ボードをコンピュータにType-C USBケーブルで接続します。</li>
@@ -2391,7 +2423,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Senosrデータを読む</strong></em><a class="headerlink" href="#reading-senosr-data" title="パーマリンク">¶</a></h3>
 <p>Arduino IDE で File &gt; Examples &gt; LonganCards &gt; ReadSensor を選択してサンプルを開きます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-1.png"/></p>
+<p><img alt="BME280 カード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-1.png"/></p>
 <p>ReadSensorスケッチを例から読み込むのが難しい場合は、以下のコードをArduinoエディタにコピーして貼り付けてください。</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2470,18 +2502,18 @@ float getValue(int s)
 </code></pre></div>
 <p>Type-C USBケーブルをCarduinoのUSB接続端子に接続し、もう一方の端子をコンピュータに接続します。</p>
 <p>Arduino IDE で Tools &gt; Board を開き、Longen AVR Boards の Carduino 32U4 を選択します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-2.png"/></p>
+<p><img alt="BME280 カード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-2.png"/></p>
 <p>その後、Tools &gt; Port &gt; (Carduinoのシリアル/COMポート) で適切なポートを選択してください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-3.png"/></p>
+<p><img alt="BME280 カード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-3.png"/></p>
 <p>次に、スケッチ &gt; アップロードをクリックしてプログラムをアップロードします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-4.png"/></p>
+<p><img alt="BME280 カード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-4.png"/></p>
 <p>スケッチをCarduinoにコンパイルし、アップロードするには、ある程度の時間がかかります</p>
 <p>アップロード後に、ツール &gt; シリアルモニタをクリックしてシリアルモニタを開きます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-5.png"/></p>
+<p><img alt="BME280 カード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-5.png"/></p>
 <p>シリアルモニタで、ドロップダウンリストから115200baudを選択し、任意の数字または文字（例：1）を入力して「送信」ボタンをクリックします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-1.png"/></p>
+<p><img alt="BME280 カード — シリアルモニター" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-1.png"/></p>
 <p>まず、I2Cアドレス、デバイスID、センサー数、名前、SKU、バージョンなどのBME280カードのデバイス情報を出力します。 その後、温度、湿度、圧力、高度を継続的に出力します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-output.png"/></p>
+<p><img alt="BME280 カード — シリアルモニター" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-output.png"/></p>
 <p>各センサ読み取りに付随する単位のリストです。</p>
 <ul>
 <li>温度 - 摂氏温度(°C)</li>

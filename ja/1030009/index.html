@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed FD — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="CANBed FD (1030009) — Arduino IDE の設定、GPIO と DB9 のピン配置、CAN FD ライブラリ、Eagle ファイルを確認できます。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed FD · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>CANBed FD (1030009) · ピン配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030009/">
+    <meta property="og:title" content="CANBed FD (1030009) · ピン配置">
+    <meta property="og:description" content="CANBed FD (1030009) — Arduino IDE の設定、GPIO と DB9 のピン配置、CAN FD ライブラリ、Eagle ファイルを確認できます。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed FD (1030009) · ピン配置">
+    <meta name="twitter:description" content="CANBed FD (1030009) — Arduino IDE の設定、GPIO と DB9 のピン配置、CAN FD ライブラリ、Eagle ファイルを確認できます。">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/ja/images/1030009/db9.jpg">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/ja/images/1030009/db9.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030009", "name": "CANBed FD"}, "description": "CANBed FD (1030009) \u2014 Arduino IDE \u306e\u8a2d\u5b9a\u3001GPIO \u3068 DB9 \u306e\u30d4\u30f3\u914d\u7f6e\u3001CAN FD \u30e9\u30a4\u30d6\u30e9\u30ea\u3001Eagle \u30d5\u30a1\u30a4\u30eb\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002", "headline": "CANBed FD (1030009) \u00b7 \u30d4\u30f3\u914d\u7f6e", "image": "https://docs.longan-labs.cc/ja/images/1030009/db9.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030009/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030009/", "name": "CANBed FD", "position": 3}]}}, "name": "CANBed FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030009/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed FD · 製品ガイド
+              CANBed FD Pinout, Arduino Setup and Schematics
             
           </span>
         </div>
@@ -2513,7 +2526,26 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed FD</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030009/" data-lang-link="en">英語原文</a>
       
@@ -2521,7 +2553,7 @@
           
         </p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2590,7 +2622,7 @@
 <a href="../#can-bus">CAN バスの全モジュール、シールド、キットを見る</a></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="CANBed FD ICs" src="../images/recovered/1030009-Details_of_CANBed-12.jpg"/></p>
+<p><img alt="CANBed FD ICs" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-12.jpg"/></p>
 <ul>
 <li>Arduino Leonardo ブートローダー</li>
 <li>CAN-FD および CAN 2.0 での作業</li>
@@ -2648,7 +2680,7 @@
 <p class="admonition-title">注記</p>
 <p>輸送の利便性およびコスト削減の観点から、手でスolderする必要があります。スolderingアイロンがなければ、当社のエンジニアに代行してもらうことも可能です。注文後、info@longan-labs までメールでご連絡ください。</p>
 </div>
-<p><img alt="CANBed FD kit" src="../images/recovered/1030009-Details_of_CANBed-07.jpg"/></p>
+<p><img alt="CANBed FD kit" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-07.jpg"/></p>
 <ol>
 <li>CANBed-FD PCBA</li>
 <li>sub-D接続端子</li>
@@ -2659,7 +2691,7 @@
 <li>CAN バスの 120Ω 終端抵抗スイッチ</li>
 </ol>
 <h3 id="pin-out">ピン配置<a class="headerlink" href="#pin-out" title="パーマリンク">¶</a></h3>
-<p><img alt="CANBed FD pinout" src="../images/recovered/1030009-Details_of_CANBed-02.png"/></p>
+<p><img alt="CANBed FD pinout" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-02.png"/></p>
 <p><strong>1. GPIO · 9x2 I/O ピン配置</strong> </p>
 <p>Atmega32U4 の I/O は、ここからリストアウトされます。</p>
 <ul>
@@ -2676,7 +2708,7 @@
 <p>CANバスがデータを送信しているとき、これらの二つのLEDが点滅します。 </p>
 <p><strong>5. DB9コネクタまたはCANバス用ターミナル</strong></p>
 <p><strong>6. CAN バスの 120Ω 終端抵抗スイッチ</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed FD — CAN 終端抵抗" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>基板が CAN バスの端にある場合は、スイッチを 120Ω に設定します。CAN バスの詳細は <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a> をご覧ください。</p>
 <p><strong>7. UART用Grove接続端子</strong></p>
 <p>コードでSerial1を使用する</p>
@@ -2743,9 +2775,9 @@
 </table>
 <p>OBD を使用する場合、ハードウェアの変更は不要です。</p>
 <p>CAN Open を使用する場合は、まず下図に示す基板裏面のランドを確認します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CANBed FD — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>出荷時は OBD 側のランドが接続されています。刃物で OBD 側の接続を切り離し、CAN Open 側のランドをはんだで接続します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
+<p><img alt="CANBed FD — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started"><em><strong>はじめに</strong></em><a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>ここでは、Arduino IDEを用いてデモンストレーションを行う。本章を通じてCANBed FDの使い方を学べます。CANBed FD Devボードをコンピュータに接続するには、マイクロUSBケーブルが必要です。</p>
@@ -2805,7 +2837,7 @@
 <p>車両からデータを取得するには、CANBed を利用することができます。ここでは、車両の速度を計測します。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>

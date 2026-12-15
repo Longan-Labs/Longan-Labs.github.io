@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="IRduino — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="IRduino (1040001) · Eingestellt — IR-Tastencodes auslesen und den USB-Empfänger mit Arduino programmieren.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>IRduino · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>IRduino (1040001) · IR-Tastencodes - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1040001/">
+    <meta property="og:title" content="IRduino (1040001) · IR-Tastencodes">
+    <meta property="og:description" content="IRduino (1040001) · Eingestellt — IR-Tastencodes auslesen und den USB-Empfänger mit Arduino programmieren.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IRduino (1040001) · IR-Tastencodes">
+    <meta name="twitter:description" content="IRduino (1040001) · Eingestellt — IR-Tastencodes auslesen und den USB-Empfänger mit Arduino programmieren.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040001", "name": "IRduino"}, "description": "IRduino (1040001) \u00b7 Eingestellt \u2014 IR-Tastencodes auslesen und den USB-Empf\u00e4nger mit Arduino programmieren.", "headline": "IRduino (1040001) \u00b7 IR-Tastencodes", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1040001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#electronics", "name": "Elektronik", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1040001/", "name": "IRduino", "position": 3}]}}, "name": "IRduino", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1040001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              IRduino · Produkthandbücher
+              IRduino
             
           </span>
         </div>
@@ -2173,11 +2186,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Elektronik</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">IRduino</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1040001/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2195,7 +2227,7 @@
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Hier zeigen wir ein Beispiel, wie Sie IRduino verwenden können. Ich habe eine Fernbedienung in der Hand, und ich möchte meinen PC mit dieser Fernbedienung steuern. Ich bemerke auf der Fernbedienung Tasten für UP, DOWN, LEFT, RIGHT sowie eine OK-Taste, was zufällig mit den Pfeiltasten auf der Tastatur übereinstimmt. Dieses Beispiel zeigt, wie Ihr PC diese Tasten über IRduino und die Fernbedienung drückt, und die OK-Taste soll die SPACE-Taste aktivieren.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
+<p><img alt="IRduino" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
 <h2 id="specifications"><em><strong>Technische Daten</strong></em><a class="headerlink" href="#specifications" title="Permanentlink">¶</a></h2>
 <hr/>
 <ul>
@@ -2215,14 +2247,14 @@
 <p><a href="https://www.arduino.cc/">Arduino</a> ist eine open-source elektronische Plattform, die auf einfach zu bedienenden Hardware- und Softwarekomponenten basiert. Sie ist für alle Personen gedacht, die interaktive Projekte erstellen.</p>
 </div>
 <p>Sie können <a href="https://github.com/Longan-Labs/IRduino">Der Code bei Github</a> herunterladen, es ist eine Arduino-Bibliothek. Nach dem Herunterladen wird der Code in das Libraries-Verzeichnis von Arduino extrahiert. Wenn der Ordnername „-master“ enthält, entfernen Sie ihn, sonst können Kompile-Fehler auftreten.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
 <h2 id="read-key-value-of-a-remote"><em><strong>Wert der Fernbedienung lesen</strong></em><a class="headerlink" href="#read-key-value-of-a-remote" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>IRduino unterstützt fast alle IR-Entfernungen auf dem Markt, einschließlich RV-Entfernungen, Klimaanlagen-Entfernungen und sogar Ihre DVD-Entfernung. Öffnen Sie das Beispiel Get_IR_Code in dem Ordner der IRduino-Bibliothek. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
 <p><strong>Tool -&gt; Booards</strong> um Arduino Leonardo auszuwählen, dann die richtige COM-Schnittstelle. Schließlich wird der Code auf Ihr IRduino hochgeladen.</p>
 <p>Öffnen Sie den seriellen Monitor, drücken Sie eine Taste der Fernbedienung, dann erscheint etwas im Monitor:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
 <p>Wir können feststellen, dass Serial Monitor einen Char-Typ Daten gedruckt hatte, die von 0x00 bis 0xff sind. Ich hatte zwei Knöpfe drücken, so gibt es 2 Schlüsselwert auf dem obigen Bild, die 0x0A und 0x40 ist. Dann können wir auf diese Weise die Werte des Vier-Buttons:</p>
 <table>
 <thead>

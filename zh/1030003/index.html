@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II CAN 总线 GPS 开发套件 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="OBD-II CAN 总线 GPS 开发套件 (1030003) — 查阅 GPS 套件的引脚、Arduino IDE 配置和 OBD-II 示例代码。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN 总线 GPS 开发套件 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN 总线 GPS 开发套件 (1030003) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030003/">
+    <meta property="og:title" content="OBD-II CAN 总线 GPS 开发套件 (1030003) · Arduino">
+    <meta property="og:description" content="OBD-II CAN 总线 GPS 开发套件 (1030003) — 查阅 GPS 套件的引脚、Arduino IDE 配置和 OBD-II 示例代码。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN 总线 GPS 开发套件 (1030003) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN 总线 GPS 开发套件 (1030003) — 查阅 GPS 套件的引脚、Arduino IDE 配置和 OBD-II 示例代码。">
+    
+      <meta property="og:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+      <meta name="twitter:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030003", "name": "OBD-II CAN \u603b\u7ebf GPS \u5f00\u53d1\u5957\u4ef6"}, "description": "OBD-II CAN \u603b\u7ebf GPS \u5f00\u53d1\u5957\u4ef6 (1030003) \u2014 \u67e5\u9605 GPS \u5957\u4ef6\u7684\u5f15\u811a\u3001Arduino IDE \u914d\u7f6e\u548c OBD-II \u793a\u4f8b\u4ee3\u7801\u3002", "headline": "OBD-II CAN \u603b\u7ebf GPS \u5f00\u53d1\u5957\u4ef6 (1030003) \u00b7 Arduino", "image": "https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030003/", "name": "OBD-II CAN \u603b\u7ebf GPS \u5f00\u53d1\u5957\u4ef6", "position": 3}]}}, "name": "OBD-II CAN \u603b\u7ebf GPS \u5f00\u53d1\u5957\u4ef6", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030003/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II CAN 总线 GPS 开发套件 · 产品指南
+              OBD-II CAN 总线 GPS 开发套件
             
           </span>
         </div>
@@ -2429,11 +2442,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN 总线 GPS 开发套件</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030003/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2444,7 +2476,7 @@
 
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
+<p><a href=""><img alt="OBD-II CAN 总线 GPS 开发套件" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
 <p>OBD Ⅱ 从机允许您通过集成的OBD接口入侵车辆，并通过串行接口输出所有数据。它支持CAN总线协议，集成Micro SD卡槽。此外，借助内置的Atmega32U4（V2版本为RP2040），它与Arduino兼容。这意味着您可以像编程Arduino一样进行编程，然后将其插入车辆的OBD接口，即可通过Type-C USB端口获取输出数据，或者将所有数据存储到Micro SD卡（TF卡）中，非常简单。</p>
 <p>这个串行CAN总线模块基于<strong>MCP2551</strong>和<strong>MCP2515</strong>，可以提供从<strong>5kb/s</strong>到<strong>1Mb/s</strong>的CAN波特率。</p>
 <p>还有一件事，我们把 GPS 模块整合起来，你甚至可以追踪你的车 与这个奇妙的小模块。 很明显你会爱上它，快乐的黑客!</p>
@@ -2630,10 +2662,10 @@
 <li>塑料外壳 x 1</li>
 <li>螺丝刀 x 1</li>
 </ul>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
 <h3 id="pin-out">引脚定义<a class="headerlink" href="#pin-out" title="永久链接">¶</a></h3>
 <p><em><strong>基板</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
 <p><strong>1. OBD-II 接口：</strong> </p>
 <p>车载诊断（OBD）是汽车领域的一个术语，指车辆的自诊断和报告能力。OBD-II 在功能和标准化方面均优于 OBD-I。OBD-II 标准规定了诊断连接器的类型及其引脚布局。</p>
 <p><strong>2. 复位按钮：</strong></p>
@@ -2660,13 +2692,13 @@
 <p><strong>TF卡槽</strong></p>
 <p><strong>D. 120Ω 终端电阻</strong></p>
 <p>ISO 11898要求电缆的标称阻抗为120 Ω；因此，您应使用120 Ω的电阻进行终端电阻。如果在电缆上布置多个设备，只有电缆两端的设备需要终端电阻。图1展示了如何对高速网络进行终端电阻的示例。</p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="OBD-II CAN 总线 GPS 开发套件 — CAN 终端电阻" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>因此，如果你将此从机设备连接在 CAN 总线的末端，需要在两个焊盘之间焊接一个 120Ω 的电阻，否则直接留空。关于 CAN 总线协议的更多详情，请参考 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
 <p><strong>E.ICSP焊盘，用于烧写引导程序</strong></p>
 <p><em><strong>GPS板</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
 <p><strong>1. GPS 天线</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
 <p><strong>2.2x8针引脚</strong></p>
 <p><strong>3. GPS 模块</strong></p>
 <p><strong>4. 外部天线端口</strong></p>
@@ -2712,7 +2744,7 @@
 <p>完成之后，点击“确定”按钮以保存新的首选项设置。</p>
 <p>从 <strong>Tools -&gt; Board</strong> 菜单打开开发板管理器（Boards Manager）。</p>
 <p>从类型下拉菜单中选择 All。然后在顶部搜索栏输入 longan。输入过程中，你会看到 Longan RP2040 板的包。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
+<p><img alt="OBD-II CAN 总线 GPS 开发套件 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>点击 Longan Labs 的 Longan RP2040 板，然后点击安装按钮。</p>
 <p>安装完成后，关闭“板子管理器”窗口</p>
 <h2 id="assembly-and-hardware-connection"><em><strong>组装和硬件连接</strong></em><a class="headerlink" href="#assembly-and-hardware-connection" title="永久链接">¶</a></h2>
@@ -2721,13 +2753,13 @@
 <p>它在您获得开发板时已组装完成。如果您拆卸了它，可以通过以下步骤重新组装。</p>
 <p><em>步骤 1。</em><br/>
 请检查每个部分。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
 <p><em>步骤 2。</em><br/>
 将基板安装到底壳上。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
 <p><em>步骤 3。</em><br/>
 将GPS板插入基板上。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
 <div class="admonition attention">
 <p class="admonition-title">注意</p>
 <div class="codehilite"><pre><span></span><code>When inserting the GPS board, be careful to align the white triangles of the GPS and Base boards.
@@ -2735,12 +2767,12 @@
 </div>
 <p><em>步骤 4。</em><br/>
 关闭顶部盖板并用螺丝固定。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>读取车辆数据</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="永久链接">¶</a></h2>
 <p>我们可以用这个工具箱从车辆中获取数据，我们以车辆速度为例。 </p>
 <p>本例演示如何用我们的硬件读取车速和发动机转速，采用的是<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>。更深入的 OBD 问题目前超出我们的硬件支持范围，您可能需要查阅具体车型的通信协议。</p>
 <p>下图为 OBD 接口。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>将以下代码上传到开发板，然后打开串口监视器，即可获取汽车的当前速度。</p>
 <p><div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp_can.h"</span>
@@ -2874,7 +2906,7 @@
 <span class="c1">// END FILE</span>
 </code></pre></div>
 <p>打开你的串口监视器， </p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <h2 id="can-bus-usage">CAN 总线使用说明<a class="headerlink" href="#can-bus-usage" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="arduino-code"><em><strong>Arduino代码</strong></em><a class="headerlink" href="#arduino-code" title="永久链接">¶</a></h3>

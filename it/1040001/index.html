@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="IRduino — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="IRduino (1040001) · Fuori produzione — Leggi i codici del telecomando a infrarossi e programma il ricevitore USB con Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>IRduino · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>IRduino (1040001) · Codici a infrarossi - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/1040001/">
+    <meta property="og:title" content="IRduino (1040001) · Codici a infrarossi">
+    <meta property="og:description" content="IRduino (1040001) · Fuori produzione — Leggi i codici del telecomando a infrarossi e programma il ricevitore USB con Arduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IRduino (1040001) · Codici a infrarossi">
+    <meta name="twitter:description" content="IRduino (1040001) · Fuori produzione — Leggi i codici del telecomando a infrarossi e programma il ricevitore USB con Arduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040001", "name": "IRduino"}, "description": "IRduino (1040001) \u00b7 Fuori produzione \u2014 Leggi i codici del telecomando a infrarossi e programma il ricevitore USB con Arduino.", "headline": "IRduino (1040001) \u00b7 Codici a infrarossi", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/1040001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#electronics", "name": "Elettronica", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/1040001/", "name": "IRduino", "position": 3}]}}, "name": "IRduino", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/1040001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              IRduino · Guide dei prodotti
+              IRduino
             
           </span>
         </div>
@@ -2173,11 +2186,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Elettronica</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">IRduino</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../1040001/" data-lang-link="en">Originale inglese</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2195,7 +2227,7 @@
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
 <hr/>
 <p>Ecco un esempio per mostrare come utilizzare IRduino. Ho un telecomando in mano e voglio controllare il mio PC con questo telecomando. Noto che sul telecomando ci sono i tasti UP, DOWN, LEFT, RIGHT e un tasto OK; è molto coincidenza che sul tastiera ci siano anche i tasti a forma di freccia, quindi questo esempio illustra come far premere il PC questi tasti tramite IRduino e il telecomando, mentre il tasto OK controlla il tasto SPAZIO.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
+<p><img alt="IRduino" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
 <h2 id="specifications"><em><strong>Specifiche</strong></em><a class="headerlink" href="#specifications" title="Link permanente">¶</a></h2>
 <hr/>
 <ul>
@@ -2215,14 +2247,14 @@
 <p><a href="https://www.arduino.cc/">Arduino</a> è una piattaforma open-source basata su hardware e software facili da usare. È destinata a chi realizza progetti interattivi.</p>
 </div>
 <p>È possibile scaricare <a href="https://github.com/Longan-Labs/IRduino">il codice a Github</a>, è una libreria Arduino. Dopo il download, estrai il codice nella cartella "libraries" del tuo Arduino. Se il nome della cartella contiene "-master", rimuovila, altrimenti potrebbero verificarsi errori di compilazione.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
 <h2 id="read-key-value-of-a-remote"><em><strong>Leggi il valore della tastiera remota</strong></em><a class="headerlink" href="#read-key-value-of-a-remote" title="Link permanente">¶</a></h2>
 <hr/>
 <p>IRduino supporta quasi tutti i remota IR disponibili sul mercato, inclusi i remota RV, i remota per l'aria condizionata e persino il tuo remoto DVD. Apri l'esempio Get_IR_Code nella cartella esempi della libreria IRduino. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
 <p><strong>Strumenti -&gt; booards</strong> per selezionare Arduino Leonardo, poi la giusta COM. Infine, carica il codice sul tuo IRduino.</p>
 <p>Apri il monitor seriale, premi una chiave remota, poi potrai vedere qualcosa sul monitor:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
 <p>Possiamo scoprire che Serial Monitor aveva stampato un tipo di dati Char, che è da 0x00 a 0xff. Avevo premuto due pulsante, quindi c'è 2 valore chiave sull'immagine precedente, che è 0x0A e 0x40. Allora in questo modo possiamo i valori dei quattro pulsanti:</p>
 <table>
 <thead>

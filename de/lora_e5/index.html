@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="LoRa E5 — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="LoRa-E5 CAN FD · Eingestellt — LoRaWAN-Beispiel in STM32CubeIDE erstellen, Region einstellen und CAN-FD-Register prüfen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>LoRa E5 · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>LoRa-E5 CAN FD · LoRaWAN einrichten - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/lora_e5/">
+    <meta property="og:title" content="LoRa-E5 CAN FD · LoRaWAN einrichten">
+    <meta property="og:description" content="LoRa-E5 CAN FD · Eingestellt — LoRaWAN-Beispiel in STM32CubeIDE erstellen, Region einstellen und CAN-FD-Register prüfen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LoRa-E5 CAN FD · LoRaWAN einrichten">
+    <meta name="twitter:description" content="LoRa-E5 CAN FD · Eingestellt — LoRaWAN-Beispiel in STM32CubeIDE erstellen, Region einstellen und CAN-FD-Register prüfen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "LoRa-E5 CAN FD"}, "description": "LoRa-E5 CAN FD \u00b7 Eingestellt \u2014 LoRaWAN-Beispiel in STM32CubeIDE erstellen, Region einstellen und CAN-FD-Register pr\u00fcfen.", "headline": "LoRa-E5 CAN FD \u00b7 LoRaWAN einrichten", "image": "https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/lora_e5/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#electronics", "name": "Elektronik", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/lora_e5/", "name": "LoRa-E5 CAN FD", "position": 3}]}}, "name": "LoRa-E5 CAN FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/lora_e5/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              LoRa E5 · Produkthandbücher
+              LoRa E5
             
           </span>
         </div>
@@ -2695,13 +2708,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Elektronik</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">LoRa-E5 CAN FD</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../lora_e5/" data-lang-link="en">Englisches Original</a>
       
         <p>Die englische Einleitung nennt -116.5 dBm, die Tabelle 116.5 dBm. Prüfen Sie das Vorzeichen im Datenblatt des Moduls.</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2715,7 +2747,7 @@
 <p>Die Serienproduktion dieses Produkts wurde eingestellt. Diese Anleitung bleibt für bisherige Nutzer verfügbar.</p>
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
+<p><img alt="LoRa-E5 CAN FD" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
 <p>Das LoRa-E5 CAN FD Development Kit ist ein kompaktes Entwicklungstool, mit dem Sie die leistungsstarken Funktionen des <a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-p-4745.html">LoRa-E5 STM32WLE5JC</a> sowie die CAN FD- und RS485-Kommunikation nutzen können. Wir bieten außerdem einen einfachen wasserdichten Fall und eine Sonnenladefunktion an, mit der Sie leicht einen Sensorknoten außerhalb des Gebäudes einsetzen können.</p>
 <p>LoRa-E5 Dev Board mit dem LoRa-E5 STM32WLE5JC-Modul integriert, das das LoRaWAN-Protokoll auf globalen Frequenzbändern unterstützt. Es verfügt über alle GPIOs des LoRa-E5 und unterstützt verschiedene Datenprotokolle und Schnittstellen, einschließlich RS-485, Grove, männliche/frauenhafte Anschlüsse usw. Es ist die perfekte Wahl für schnelle Tests und rasche Prototypenentwicklung von LoRa-IoT-Projekten.</p>
 <p>Das LoRa-E5 Dev Board enthält das LoRa-E5 STM32WLE5JC-Modul. Der Originaltext beschreibt das Modul als erste Einchip-Lösung für LoRa-Funk und MCU und nennt für dieses Modul FCC und CE. Der ARM Cortex-M4-Kern und die Semtech SX126X-Funktechnik unterstützen LoRaWAN und LoRa in weltweiten Frequenzbändern sowie (G)FSK, BPSK, (G)MSK und LoRa-Modulation.</p>
@@ -2750,7 +2782,7 @@
 </ul>
 <h2 id="harware-overview"><strong>HARWARE ÜBERSICHT</strong><a class="headerlink" href="#harware-overview" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
+<p><img alt="LoRa-E5 CAN FD — Hardwareübersicht" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
 <p>1 - 2x9-Header</p>
 <p>2 - SWD-Schnittstelle</p>
 <p>3 - Typ-C USB-Konnektor</p>
@@ -2871,7 +2903,7 @@
 <p><strong>Schritt 3.</strong> Senden Sie „AT“ aus und Sie sehen die Antwort</p>
 </li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
 <h4 id="12-basic-at-commands"><em><strong>1.2 Grundlegende AT-Befehle</strong></em><a class="headerlink" href="#12-basic-at-commands" title="Permanentlink">¶</a></h4>
 <ul>
 <li>
@@ -2930,15 +2962,15 @@
 <ul>
 <li>Schritt 1: Laden Sie sich auf der TTN-Website <a href="https://www.thethingsnetwork.org">https://www.thethingsnetwork.org</a> ein und erstellen Sie ein Konto, dann navigieren Sie zu „Console“ und klicken Sie zuerst auf „APPLICATIONS“</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
 <ul>
 <li>Schritt 2: Eine Anwendung hinzufügen</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
 <ul>
 <li>Step3: Kopieren Sie die <code>APPLICATION EUIS</code> und klicken Sie auf "Gerät registrieren", um Ihr Gerät zu TTN hinzuzufügen</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
 <ul>
 <li>
 <p>Step4: AT-Befehl senden <code>AT+ID=DevEu</code>i um Ihre Device EUI zu erhalten, senden Sie den AT-Befehl <code>AT+KEY=APPKEY,"11223344556677889900112233445566"</code> um die App-Schlüssel zu setzen, und senden Sie den AT-Befehl <code>AT+ID=AppEui,"APPLICATION EUIS you copy just now"</code> Um die App EUI festzulegen, füllen Sie schließlich alle diese EUIs und Schlüssel zur Seite, um Ihr Gerät zu registrieren
@@ -2949,7 +2981,7 @@ Rx: +KEY: APPKEY 11223344556677889900112233445566
 Tx: AT+ID=AppEui,"70B3D57ED003F06A"
 Rx: +ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
 </code></pre></div>
-<img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
+<img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
 </li>
 <li>
 <p>Schritt 5: Registrieren Sie Ihr LoRaWAN-Gateway auf der TTN-Console, siehe die Anleitung in <a href="https://wiki.seeedstudio.com/The-Things-Indoor-Gateway/#step-2-gateway-registration-on-ttn-console">The Things Indoor Gateway Wiki-Seite: The Things Indoor Gateway Get Started mit SenseCAP</a></p>
@@ -2986,7 +3018,7 @@ Rx: +JOIN: Start
 +JOIN: Done
 </code></pre></div>
 <p>Wenn Sie <code>+JOIN: Network joined</code> in Ihrer seriellen Konsole sehen, gratulieren wir Ihnen – Ihr Gerät ist bereits mit TTN verbunden! Sie können den Status Ihres Geräts auch auf der „Übersicht“-Seite überprüfen.</p>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
 <ul>
 <li>Schritt 7: Geben Sie den folgenden AT-Befehl ein, um Daten an TTN zu senden</li>
 </ul>
@@ -3001,7 +3033,7 @@ Tx: AT+MSGHEX="00 11 22 33 44"
 Rx: +MSGHEX: Start
 +MSGHEX: Done
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
 <ul>
 <li>Schritt 8: Für weitere Informationen zu AT-Befehlen wenden Sie sich bitte an <a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">LoRa-E5 AT-Befehls-Spezifikation</a></li>
 </ul>
@@ -3130,7 +3162,7 @@ Rx: +MSGHEX: Start
 <p>Klicken Sie auf <code>Build Debug</code>, um dieses Beispiel zu verwenden, es sollte ohne Fehler funktionieren.</p>
 </li>
 </ul>
-<p><img alt="build" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
+<p><img alt="build" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
 <h4 id="24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region">2.4 Ändern Sie Ihr Gerät EUI, Anwendung EUI, Anwendung KEY und Ihre LoRawan-Region<a class="headerlink" href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" title="Permanentlink">¶</a></h4>
 <ul>
 <li>Folgen Sie bitte den Anweisungen in <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#13-connect-and-send-data-to-ttn">Leitfaden</a>, um Ihre TTN-Anwendung zu konfigurieren, erhalten Sie Ihre Application EUI und kopieren Sie sie in die Makrodefinition <code>LORAWAN_JOIN_EUI</code> in <code>LoRaWAN/App/se-identity.h</code>, zum Beispiel ist meine Application EUI <code>70 B3 D5 7E D0 03 F0 6A</code>:</li>
@@ -3157,7 +3189,7 @@ Rx: +MSGHEX: Start
 <span class="cm"> */</span>
 <span class="cp">#define LORAWAN_NWK_KEY                                    2B,7E,15,16,28,AE,D2,A6,AB,F7,15,88,09,CF,4F,3C</span>
 </code></pre></div>
-<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" src="../images/recovered/lora_e5-key.png"/></p>
+<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" loading="lazy" src="../images/recovered/lora_e5-key.png"/></p>
 <ul>
 <li>Die Standard-LoRaWAN-Region ist <code>EU868</code>. Sie können sie ändern, indem Sie die Makrodefinition <code>ACTIVE_REGION</code> in <code>LoRaWAN/App/lora_app.h</code> festlegen</li>
 </ul>
@@ -3167,19 +3199,19 @@ Rx: +MSGHEX: Start
 <span class="cm">/* Available: LORAMAC_REGION_AS923, LORAMAC_REGION_AU915, LORAMAC_REGION_EU868, LORAMAC_REGION_KR920, LORAMAC_REGION_IN865, LORAMAC_REGION_US915, LORAMAC_REGION_RU864 */</span>
 <span class="cp">#define ACTIVE_REGION                               LORAMAC_REGION_EU868</span>
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
 <ul>
 <li>Nach der Änderung bitte <strong>die Beispielanwendung neu zu bauen</strong> ausführen und das Programm auf Ihre LoRa-E5 übertragen. Öffnen Sie <code>STM32CubeProgrammer</code>, verbinden Sie den ST-LINK mit Ihrem PC, halten Sie <code>RESET Button</code> Ihres Geräts gedrückt, klicken Sie dann auf <code>Connect</code> und lösen Sie <code>RESET Button</code> ab:</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
 <ul>
 <li>Stellen Sie sicher, dass die Read Out Protection auf <code>AA</code> eingestellt ist, wenn sie als <code>BB</code> angezeigt wird, wählen Sie <code>AA</code> und klicken Sie auf <code>Apply</code>:</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
 <ul>
 <li>Gehe nun zur <code>Erasing &amp; Programming</code>-Seite, wählen Sie den Pfad Ihrer hex-Datei (mein Pfad ist <code>E:\en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node\STM32CubeIDE\LoRaWAN_End_Node_Debug.hex</code>), wählen Sie die Programmieroptionen wie in dem folgenden Bild dargestellt, dann klicken Sie auf <code>Start Programming</code>! Sobald die Programmierung abgeschlossen ist,</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
 <h4 id="25-connect-to-ttn">2.5 Mit TTN verbinden<a class="headerlink" href="#25-connect-to-ttn" title="Permanentlink">¶</a></h4>
 <ul>
 <li>Wenn Ihr LoRaWAN Gateway und TTN eingerichtet sind, schließt sich das LoRa-E5 nach einem Reset erfolgreich an! Jede 30 Sekunden wird ein Bestätigungspaket an TTN gesendet. Im Folgenden erscheint eine entsprechende Protokollausgabe am seriellen Port, wenn die Anbindung erfolgreich ist:</li>
@@ -3219,7 +3251,7 @@ MW_RADIO_VERSION:   V0.6.1
 
 ###### ========== MCPS-Confirm =============
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
 <ul>
 <li>Cheers! Sie haben bereits LoRa-E5 mit dem LoRaWAN-Netzwerk verbunden! Freuen uns auf Ihre Entwicklung von wunderbaren LoRaWAN-Endknoten-Anwendungen!</li>
 </ul>
@@ -3237,7 +3269,7 @@ MW_RADIO_VERSION:   V0.6.1
 <li>Grove 3.3V Ausgang</li>
 </ul>
 <p>Die in der folgenden Abbildung gezeigte Schaltung,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
 <ul>
 <li>Um die 3.3V-Stromversorgung für CAN/485 zu aktivieren, muss PA9 auf HIGH gesetzt werden.</li>
 <li>Um die 3.3V-Stromversorgung für den Grove zu aktivieren, muss PB10 auf HIGH gesetzt werden.</li>
@@ -3501,7 +3533,7 @@ MW_RADIO_VERSION:   V0.6.1
 <h2 id="tech-support"><em><strong>Technischer Support</strong></em><a class="headerlink" href="#tech-support" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Stellen Sie alle technischen Fragen bitte in unser <a href="http://forum.seeedstudio.com/">Forum</a> ein.</p>
-<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
+<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img loading="lazy" src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
 
 
 

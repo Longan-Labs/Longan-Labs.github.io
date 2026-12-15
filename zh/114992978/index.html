@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="串口 CAN FD 模块 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="串口 CAN FD 模块 (114992978) — 查看 Grove 模块的 AT 指令、CRC 校验方法和 Arduino 收发示例。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>串口 CAN FD 模块 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>串口 CAN FD 模块 (114992978) · GD32E103 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/114992978/">
+    <meta property="og:title" content="串口 CAN FD 模块 (114992978) · GD32E103">
+    <meta property="og:description" content="串口 CAN FD 模块 (114992978) — 查看 Grove 模块的 AT 指令、CRC 校验方法和 Arduino 收发示例。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="串口 CAN FD 模块 (114992978) · GD32E103">
+    <meta name="twitter:description" content="串口 CAN FD 模块 (114992978) — 查看 Grove 模块的 AT 指令、CRC 校验方法和 Arduino 收发示例。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "114992978", "name": "\u4e32\u53e3 CAN FD \u6a21\u5757"}, "description": "\u4e32\u53e3 CAN FD \u6a21\u5757 (114992978) \u2014 \u67e5\u770b Grove \u6a21\u5757\u7684 AT \u6307\u4ee4\u3001CRC \u6821\u9a8c\u65b9\u6cd5\u548c Arduino \u6536\u53d1\u793a\u4f8b\u3002", "headline": "\u4e32\u53e3 CAN FD \u6a21\u5757 (114992978) \u00b7 GD32E103", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/114992978/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/114992978/", "name": "\u4e32\u53e3 CAN FD \u6a21\u5757", "position": 3}]}}, "name": "\u4e32\u53e3 CAN FD \u6a21\u5757", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/114992978/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              串口 CAN FD 模块 · 产品指南
+              串口 CAN FD 模块
             
           </span>
         </div>
@@ -2507,13 +2520,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">串口 CAN FD 模块</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../114992978/" data-lang-link="en">英文原文</a>
       
         <p>英文参数表写的是 9600，命令说明写的是 9600kb/s。两处单位不一致，请核对所用固件的 UART 配置。</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2524,7 +2556,7 @@
 
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="串口 CAN FD 模块" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
 <p>该基于GD32E103的 Grove-CAN总线模块采用了全新设计，使用成本效益高且性能优越的GD32E103微控制器作为主控，并配合我们编写的固件，实现串口到CAN FD的功能。</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>Longan Labs CAN 总线产品一览</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="永久链接">¶</a></h3>
 <p><a href="../#can-bus">查看全部 CAN 总线模块、扩展板和套件</a></p>
@@ -2637,7 +2669,7 @@
 </div>
 <h2 id="partlist"><em><strong>配件清单</strong></em><a class="headerlink" href="#partlist" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -2654,7 +2686,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="串口 CAN FD 模块 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4针2.0mm Grove连接器</li>
 <li>电源和状态指示灯</li>
@@ -2664,8 +2696,8 @@
 </ol>
 <h3 id="120-terminal-resistor">120 终端电阻<a class="headerlink" href="#120-terminal-resistor" title="永久链接">¶</a></h3>
 <p>如需接入 120Ω 终端电阻，请按下图使用电烙铁焊接。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="串口 CAN FD 模块 — CAN 终端电阻" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="at-command"><em><strong>AT命令</strong></em><a class="headerlink" href="#at-command" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="send-and-recv-a-can-frame">发送和接收一个CAN帧<a class="headerlink" href="#send-and-recv-a-can-frame" title="永久链接">¶</a></h3>
@@ -2849,7 +2881,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω 终端电阻<a class="headerlink" href="#120-terminal-resistor_1" title="永久链接">¶</a></h3>
 <p>本例只有 2 个串口 CAN 总线设备，需接入 120Ω 电阻。背面有一个 P1 焊盘，按下图焊接 P1 即可接入 120Ω 电阻。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="串口 CAN FD 模块 — CAN 终端电阻" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">硬件连接<a class="headerlink" href="#hardware-connection" title="永久链接">¶</a></h3>
 <p>电路板上有4个引脚，它们是：</p>
 <table>
@@ -2884,9 +2916,9 @@
 </tbody>
 </table>
 <p>如果您从 Seeedstudio 获得的是 <a href="https://www.seeedstudio.com/Base-Shield-V2.html">基板扩展板</a>，连接非常简单，如下所示，</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>如果你没有基板扩展板，你需要一些杜邦线，并将 TX/RX 连接到 Arduino 的 IO 引脚，这里我们将 TX/RX 连接到 D2/D3：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注意</p>
 <p>mega和mega 2560上的并非所有引脚都支持中断切换，因此仅以下引脚可用于接收（RX）：10、11、12、13、14、15、50、51、52、53、A8（62）、A9（63）、A10（64）、A11（65）、A12（66）、A13（67）、A14（68）、A15（69）。</p>
@@ -2906,7 +2938,7 @@
 <h3 id="test-the-board">测试电路板<a class="headerlink" href="#test-the-board" title="永久链接">¶</a></h3>
 <p>这里我们提供一个示例，展示该电路板如何与 CAN 总线配合工作。 </p>
 <p>连接方式如下，这里我们使用 Seeeduino + 串行 CAN 总线模块作为接收端，以及 USB2Uart 模块 + 串行 CAN 总线模块作为发送端。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>如果你向 USB2Uart 模块发送发送帧的指令，打开 Arduino 串口监视器，你将从 CAN 总线获取数据。 </p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="永久链接">¶</a></h2>
 <hr/>

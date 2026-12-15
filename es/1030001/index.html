@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Módulo CAN serie — Consulta la distribución de pines, los pasos de configuración y ejemplos de código para tu dispositivo.">
+        <meta name="description" content="Módulo CAN serie (1030001) — Ajusta las velocidades UART y CAN, configura filtros y envía tramas CAN con Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Módulo CAN serie · Guías de productos - Longan Docs</title>
-      
-    
+  <title>Módulo CAN serie (1030001) · Comandos AT - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/es/1030001/">
+    <meta property="og:title" content="Módulo CAN serie (1030001) · Comandos AT">
+    <meta property="og:description" content="Módulo CAN serie (1030001) — Ajusta las velocidades UART y CAN, configura filtros y envía tramas CAN con Arduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Módulo CAN serie (1030001) · Comandos AT">
+    <meta name="twitter:description" content="Módulo CAN serie (1030001) — Ajusta las velocidades UART y CAN, configura filtros y envía tramas CAN con Arduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030001", "name": "M\u00f3dulo CAN serie"}, "description": "M\u00f3dulo CAN serie (1030001) \u2014 Ajusta las velocidades UART y CAN, configura filtros y env\u00eda tramas CAN con Arduino.", "headline": "M\u00f3dulo CAN serie (1030001) \u00b7 Comandos AT", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg", "inLanguage": "es", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/es/1030001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/", "name": "Gu\u00edas de productos", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/#can-bus", "name": "Bus CAN", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/1030001/", "name": "M\u00f3dulo CAN serie", "position": 3}]}}, "name": "M\u00f3dulo CAN serie", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/es/1030001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Módulo CAN serie · Guías de productos
+              Módulo CAN serie
             
           </span>
         </div>
@@ -2729,11 +2742,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guías de productos">
+      
+        
+          <a href="../">Guías de productos</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">Bus CAN</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Módulo CAN serie</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traducción automática. Comprueba las conexiones y los datos técnicos en el original en inglés.
       <a href="../../1030001/" data-lang-link="en">Original en inglés</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2744,7 +2776,7 @@
 
 <h2 id="introduction"><em><strong>Introducción</strong></em><a class="headerlink" href="#introduction" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="Módulo CAN serie" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>El bus serial CAN proporciona a su Arduino u otros microcontroladores la capacidad de comunicarse con el bus CAN, por ejemplo, para hackear su vehículo. El bus CAN es un bus industrial común debido a su larga distancia de transmisión, velocidad de comunicación media y alta fiabilidad. </p>
 <p>Este módulo de bus CAN serial se basa en <strong>MCP2551</strong> y <strong>MCP2515</strong>, que puede proporcionar velocidades hasta <strong>1Mb/s</strong>.</p>
 <div class="admonition note">
@@ -2908,7 +2940,7 @@
 </div>
 <h2 id="partlist"><em><strong>Lista de componentes</strong></em><a class="headerlink" href="#partlist" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Módulo CAN serie — Lista de componentes" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Características</strong></em><a class="headerlink" href="#features" title="Enlace permanente">¶</a></h2>
 <hr/>
 <ul>
@@ -2925,7 +2957,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Descripción del hardware</strong></em><a class="headerlink" href="#hardware-overview" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Módulo CAN serie — Descripción del hardware" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>Conector Grove de 4 pines de 2.0mm</li>
 <li>Indicador de alimentación y estado</li>
@@ -2935,8 +2967,8 @@
 </ol>
 <h3 id="120-terminal-resistor">Resistor terminal de 120 ohmios<a class="headerlink" href="#120-terminal-resistor" title="Enlace permanente">¶</a></h3>
 <p>Si necesitas el resistor terminal de 120Ω, necesitas un pico de soldadura, como se muestra a continuación:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="Módulo CAN serie — Terminación CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="work-at-33v"><em><strong>Trabajar en 3.3V</strong></em><a class="headerlink" href="#work-at-33v" title="Enlace permanente">¶</a></h2>
 <hr/>
 <p>El módulo está funcionando a 5V la mayor parte del tiempo. Si quieres que funcione en 3.3V IO, por favor intente:</p>
@@ -2944,10 +2976,10 @@
 <p>V1.3 trabaja bien en 3.3V IO y VCC.</p>
 <h3 id="v11-and-v12-verstion">V1.1 y V1.2<a class="headerlink" href="#v11-and-v12-verstion" title="Enlace permanente">¶</a></h3>
 <p>Hay un jumper en el lado posterior, conecte los contactos entre sí con un soldador. Y VCC debe conectarse a 5V. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h3 id="v10-version">Versión V1.0<a class="headerlink" href="#v10-version" title="Enlace permanente">¶</a></h3>
 <p>Por favor, intente según lo indicado a continuación, y tenga en cuenta que VCC debe conectarse a 5V. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
 <h2 id="at-command"><em><strong>Comando AT</strong></em><a class="headerlink" href="#at-command" title="Enlace permanente">¶</a></h2>
 <hr/>
 <p>Puedes lograr todas las funciones de este módulo de bus CAN serial con solo unos comandos AT.</p>
@@ -3258,7 +3290,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">Resistencia de terminación de 120Ω<a class="headerlink" href="#120-terminal-resistor_1" title="Enlace permanente">¶</a></h3>
 <p>Como sólo hay 2 dispositivos de autobús serie, necesita la resistencia de 120Ω, hay un P1 en el lado posterior, por favor la soldadora P1 para obtener la resistencia de 120Ω, como se muestra a continuación,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="Módulo CAN serie — Terminación CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">Conexiones de hardware<a class="headerlink" href="#hardware-connection" title="Enlace permanente">¶</a></h3>
 <p>Hay 4 pines en la placa, son:</p>
 <table>
@@ -3293,9 +3325,9 @@
 </tbody>
 </table>
 <p>Si obtienes un <a href="https://www.seeedstudio.com/Base-Shield-V2.html">Tarjeta base</a> de SeeedStudio, la conexión es sencilla, como a continuación,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>Si no tienes una base shield, necesitas algunos cables Dupont y conectas TX/RX a las salidas de tu Arduino, aquí conectamos TX/RX a D2/D3:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Nota</p>
 <p>No todos los pines del Mega y del Mega 2560 soportan interrupciones de cambio, por lo que solo se pueden usar los siguientes para RX: 10, 11, 12, 13, 14, 15, 50, 51, 52, 53, A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), A15 (69).</p>
@@ -3314,14 +3346,14 @@
 <h3 id="test-the-board">Prueba la placa<a class="headerlink" href="#test-the-board" title="Enlace permanente">¶</a></h3>
 <p>Aquí mostramos un ejemplo para ilustrar cómo funciona la placa con el bus CAN. </p>
 <p>La conexión como a continuación, aquí utilizamos el Seeeduino + módulo de bus CAN serial como receptor, y un módulo USB2Uart + módulo de bus CAN serial como emisor.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>Si envías el comando de envío de marco al módulo USB2Uart, abre el monitor serial de Arduino y obtendrás datos del bus CAN. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>Leer datos del vehículo</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="Enlace permanente">¶</a></h2>
 <p>Podemos utilizar el módulo de bus CAN serial para obtener datos de un vehículo, tomamos la velocidad del vehículo como ejemplo aquí. </p>
 <p>Este ejemplo muestra cómo leer la velocidad del vehículo y las revoluciones del motor con nuestro hardware mediante el <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">Protocolo de PID de OBD</a>. Nuestro soporte se centra en el hardware y por ahora no cubre las funciones avanzadas de OBD. Puede que necesites consultar el protocolo del vehículo.</p>
 <p>La siguiente imagen muestra el conector OBD.</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Hay que conectar 4 pines.</p>
 <table>
 <thead>
@@ -3527,20 +3559,20 @@ Si desea obtener otros datos mediante PIDs, puede referirse al ejemplo anterior,
 <p>Para las versiones V1.2 en adelante, puede programar el microcontrolador integrado (Atmega168PA) con Arduino IDE.</p>
 <p>Primero, necesitas una placa USB a serie, algo como el <a href="https://www.longan-labs.cc/1016006.html">Tarjeta de programación</a></p>
 <p>Aquí vamos a tomar la Tarjeta de Programador como un ejemplo:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <p>Entonces, tenemos que configurar tu Arduino IDE. </p>
 <p>Inicia el Arduino IDE.</p>
 <p>Copie y pegue el enlace a continuación en la opción URLs del administrador de <strong>Placas adicionales</strong> en <strong>Preferencias de Arduino IDE</strong> (<strong>File &gt; Preferences</strong>).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Las placas Longan AVR incluidas en el paquete ofrecen soporte para tarjeta Longan, Carduino 328 y Carduino 32U4.</p>
 <p>Una vez finalizado, haz clic en el botón <strong>OK</strong> para guardar las nuevas configuraciones.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="Módulo CAN serie — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>En el menú <strong>Tools -&gt; Board</strong>, abre el gestor de tarjetas (Boards Manager).</p>
 <p>Selecciona <strong>Todos</strong> en el menú desplegable de Tipo. Luego escribe <strong>longan</strong> en la barra de búsqueda superior. Mientras escribas, verás los <strong>Paquete AVR de Longan</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="Módulo CAN serie — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>Haga clic en <strong>Longan AVR por Longan Labs</strong> y luego en el botón <strong>Install</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="Módulo CAN serie — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>Una vez instalado, cierre la ventana de <strong>Gestor de Placas</strong>.</p>
 <p>Luego podrás encontrar <em><strong>Módulo CAN serie</strong></em> en la lista de placas.</p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Enlace permanente">¶</a></h2>

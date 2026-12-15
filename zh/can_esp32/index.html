@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Wio ESP32 CAN 开发套件 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="Wio ESP32 CAN 开发套件 · 已停产 — 为 ESP32-C3 配置 Arduino IDE，运行 LoRa 和 CAN FD 通信示例。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Wio ESP32 CAN 开发套件 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>Wio ESP32 CAN 开发套件 · LoRa · CAN FD - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/can_esp32/">
+    <meta property="og:title" content="Wio ESP32 CAN 开发套件 · LoRa · CAN FD">
+    <meta property="og:description" content="Wio ESP32 CAN 开发套件 · 已停产 — 为 ESP32-C3 配置 Arduino IDE，运行 LoRa 和 CAN FD 通信示例。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wio ESP32 CAN 开发套件 · LoRa · CAN FD">
+    <meta name="twitter:description" content="Wio ESP32 CAN 开发套件 · 已停产 — 为 ESP32-C3 配置 Arduino IDE，运行 LoRa 和 CAN FD 通信示例。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "Wio ESP32 CAN \u5f00\u53d1\u5957\u4ef6"}, "description": "Wio ESP32 CAN \u5f00\u53d1\u5957\u4ef6 \u00b7 \u5df2\u505c\u4ea7 \u2014 \u4e3a ESP32-C3 \u914d\u7f6e Arduino IDE\uff0c\u8fd0\u884c LoRa \u548c CAN FD \u901a\u4fe1\u793a\u4f8b\u3002", "headline": "Wio ESP32 CAN \u5f00\u53d1\u5957\u4ef6 \u00b7 LoRa \u00b7 CAN FD", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/can_esp32/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/can_esp32/", "name": "Wio ESP32 CAN \u5f00\u53d1\u5957\u4ef6", "position": 3}]}}, "name": "Wio ESP32 CAN \u5f00\u53d1\u5957\u4ef6", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/can_esp32/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Wio ESP32 CAN 开发套件 · 产品指南
+              Wio ESP32 CAN 开发套件
             
           </span>
         </div>
@@ -2295,11 +2308,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Wio ESP32 CAN 开发套件</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../can_esp32/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2315,7 +2347,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png"/></p>
+<p><img alt="Wio ESP32 CAN 开发套件" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png"/></p>
 <p>Wio ESP32 CAN Dev Kit 基于 ESP32C3 和 Wio-E5 STM32WLE5JC 模块，支持 CAN FD,CAN2.0 通信。它支持工业标准，提供防水箱，并具有高度的扩展性和兼容性。 这是汽车黑客化和长距离传感器网络管理的理想。</p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
@@ -2335,7 +2367,7 @@
 <li>LoRa 通信距离: 10km 在野外</li>
 </ul>
 <h2 id="part-list"><em><strong>配件清单</strong></em><a class="headerlink" href="#part-list" title="永久链接">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/2.png"/></p>
 <ul>
 <li>Wio ESP32 CAN开发板 x 1</li>
 <li>2.4G ESP32 的无线天线 </li>
@@ -2350,13 +2382,13 @@
 <p>启动 Arduino IDE，导航到 <strong>File &gt; Preferences</strong>，并将 <strong>额外的板子管理器URL</strong> 填入以下内容，</p>
 <div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_board.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_board.png"/></p>
 <p>导航至 <strong>Tools &gt; Board &gt; Boards Manager</strong>，在搜索框中输入关键词 <strong>"esp32"</strong>，选择 <strong>esp32</strong> 的最新版本并安装它。</p>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_esp32c3.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_esp32c3.png"/></p>
 <p>在野猪安顿好后，请在编译您的代码时选择 XIAO_ESP32C2 。 </p>
 <h2 id="usage-for-lora"><em><strong>LoRa 使用量</strong></em><a class="headerlink" href="#usage-for-lora" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/l/o/lora-e5_size-08_1.png"/></p>
+<p><img alt="" loading="lazy" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/l/o/lora-e5_size-08_1.png"/></p>
 <p>该套件使用<a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-Tape-Reel-p-5302.html?queryID=2cbb30b1280192454046b598f1688680&amp;objectID=5302&amp;indexName=bazaar_retailer_products">Wio-E5无线模块</a>作为LoRa控制器，我们已经为此提供了详细的教程。</p>
 <p>请参考 <a href="https://wiki.seeedstudio.com/LoRa-E5_STM32WLE5JC_Module/">Wio-E5无线模块的维基页面</a>。</p>
 <h2 id="usage-for-can-fd"><em><strong>CAN FD 的用法</strong></em><a class="headerlink" href="#usage-for-can-fd" title="永久链接">¶</a></h2>

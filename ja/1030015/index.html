@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II RF 開発キット — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="OBD-II RF 開発キット (1030015) · 生産終了 — RF 送信機とシリアル受信機の使い方、CAN 通信速度とフィルターの設定を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II RF 開発キット · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>OBD-II RF 開発キット (1030015) · AT コマンド - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030015/">
+    <meta property="og:title" content="OBD-II RF 開発キット (1030015) · AT コマンド">
+    <meta property="og:description" content="OBD-II RF 開発キット (1030015) · 生産終了 — RF 送信機とシリアル受信機の使い方、CAN 通信速度とフィルターの設定を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II RF 開発キット (1030015) · AT コマンド">
+    <meta name="twitter:description" content="OBD-II RF 開発キット (1030015) · 生産終了 — RF 送信機とシリアル受信機の使い方、CAN 通信速度とフィルターの設定を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030015", "name": "OBD-II RF \u958b\u767a\u30ad\u30c3\u30c8"}, "description": "OBD-II RF \u958b\u767a\u30ad\u30c3\u30c8 (1030015) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 RF \u9001\u4fe1\u6a5f\u3068\u30b7\u30ea\u30a2\u30eb\u53d7\u4fe1\u6a5f\u306e\u4f7f\u3044\u65b9\u3001CAN \u901a\u4fe1\u901f\u5ea6\u3068\u30d5\u30a3\u30eb\u30bf\u30fc\u306e\u8a2d\u5b9a\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "OBD-II RF \u958b\u767a\u30ad\u30c3\u30c8 (1030015) \u00b7 AT \u30b3\u30de\u30f3\u30c9", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030015/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030015/", "name": "OBD-II RF \u958b\u767a\u30ad\u30c3\u30c8", "position": 3}]}}, "name": "OBD-II RF \u958b\u767a\u30ad\u30c3\u30c8", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030015/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II RF 開発キット · 製品ガイド
+              OBD-II RF 開発キット
             
           </span>
         </div>
@@ -2541,11 +2554,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II RF 開発キット</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030015/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2561,7 +2593,7 @@
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
+<p><a href=""><img alt="OBD-II RF 開発キット" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
 <p>通常、車両にはOBD-IIインターフェースが設けられており、ユーザーはCANバスインターフェースを介して車速、エンジン回転数、オイル温度などのデータを読み取ることができます。私たちはOBD-II関連の製品も開発しており、OBD-II CANバスGPSデベイスキットなどがあり、OBD-IIから読み取ったデータをSDカードに保存できます。</p>
 <p>OBDを使用する際には、通常、OBD-IIケーブルを車に接続する必要があります。配線は簡単ですが、ケーブルを隠すのは難しいため、このような問題を解決するために、本OBD-II RF Dev Kitを設計しました </p>
 <p>このキットには二つの部品が含まれており、これらを送信側と受信側と呼びます。送信側は車両のOBD-IIインターフェースに挿入され、CANバスインターフェースとRF通信を統合しており、CANバスから読み取ったデータをRFを介して遠隔端へ送信できます。受信側はシリアルRFモジュールで、受信端からデータをシリアルポートを介してマイクロコントローラに送信できます。</p>
@@ -2701,7 +2733,7 @@
 <li>受信モジュール</li>
 <li>Groveケーブル</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="パーマリンク">¶</a></h2>
 <hr/>
 <h3 id="arduino-code">Arduino コード<a class="headerlink" href="#arduino-code" title="パーマリンク">¶</a></h3>
@@ -2725,13 +2757,13 @@
 <h3 id="hardware-connection">ハードウェアの接続<a class="headerlink" href="#hardware-connection" title="パーマリンク">¶</a></h3>
 <p>まず、AAAバッテリーShieldをLongan Core 01に挿入し、その後、I2C_LCDをAAAバッテリーShieldのI2Cポートに挿入し、OBD-II RF Dev Kitに取り付けられたシリアルRFモジュールをA0ポートに接続します</p>
 <p>以下に示す通り</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
 <p>送信側については、以下の通り、車両のOBD-IIインターフェースに接続してください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
 <h3 id="upload-the-code">コードをアップロードしてください<a class="headerlink" href="#upload-the-code" title="パーマリンク">¶</a></h3>
 <p><a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library">OBD-II RF開発キット用のArduinoライブラリ</a>を提供していますが、まずライブラリをインストールする必要があります。<a href="https://github.com/SparkingStudio/I2C_LCD/raw/master/resources/I2C_LCD_Library.zip">I2C_LCD用のライブラリ</a>もインストールしてください。その後、<a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library/blob/main/examples/obd_demo2/obd_demo2.ino">デモ用コード</a>をダウンロードし、Longan Core 01にアップロードしてください。</p>
 <p>異常が起きなければ、LCDに速度とエンジン速度の値が表示されるはずです。以下に示すように。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
 <p>他のパラメータを読む場合は、<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-II_PIDs</a> を参照してください</p>
 <h2 id="at-command"><em><strong>AT コマンド</strong></em><a class="headerlink" href="#at-command" title="パーマリンク">¶</a></h2>
 <hr/>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="シリアル CAN FD モジュール — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="シリアル CAN FD モジュール (114992978) — Grove モジュールの AT コマンド、CRC の確認方法、Arduino の使用例を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>シリアル CAN FD モジュール · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>シリアル CAN FD モジュール (114992978) · GD32E103 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/114992978/">
+    <meta property="og:title" content="シリアル CAN FD モジュール (114992978) · GD32E103">
+    <meta property="og:description" content="シリアル CAN FD モジュール (114992978) — Grove モジュールの AT コマンド、CRC の確認方法、Arduino の使用例を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="シリアル CAN FD モジュール (114992978) · GD32E103">
+    <meta name="twitter:description" content="シリアル CAN FD モジュール (114992978) — Grove モジュールの AT コマンド、CRC の確認方法、Arduino の使用例を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "114992978", "name": "\u30b7\u30ea\u30a2\u30eb CAN FD \u30e2\u30b8\u30e5\u30fc\u30eb"}, "description": "\u30b7\u30ea\u30a2\u30eb CAN FD \u30e2\u30b8\u30e5\u30fc\u30eb (114992978) \u2014 Grove \u30e2\u30b8\u30e5\u30fc\u30eb\u306e AT \u30b3\u30de\u30f3\u30c9\u3001CRC \u306e\u78ba\u8a8d\u65b9\u6cd5\u3001Arduino \u306e\u4f7f\u7528\u4f8b\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "\u30b7\u30ea\u30a2\u30eb CAN FD \u30e2\u30b8\u30e5\u30fc\u30eb (114992978) \u00b7 GD32E103", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/114992978/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/114992978/", "name": "\u30b7\u30ea\u30a2\u30eb CAN FD \u30e2\u30b8\u30e5\u30fc\u30eb", "position": 3}]}}, "name": "\u30b7\u30ea\u30a2\u30eb CAN FD \u30e2\u30b8\u30e5\u30fc\u30eb", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/114992978/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              シリアル CAN FD モジュール · 製品ガイド
+              シリアル CAN FD モジュール
             
           </span>
         </div>
@@ -2507,13 +2520,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">シリアル CAN FD モジュール</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../114992978/" data-lang-link="en">英語原文</a>
       
         <p>英語版の表には 9600、コマンド説明には 9600kb/s と記載されています。ファームウェアの UART 設定をご確認ください。</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2524,7 +2556,7 @@
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="シリアル CAN FD モジュール" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
 <p>このGrove-CANバスモジュール（GD32E103ベース）は新設計を採用し、コスト効率かつ高性能なGD32E103マイコンをメイン制御として使用し、自作のファームウェアと協働することで、シリアルポートをCAN FDに変換します。</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>Longan Labs CAN バス製品一覧</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="パーマリンク">¶</a></h3>
 <p><a href="../#can-bus">CAN バスの全モジュール、シールド、キットを見る</a></p>
@@ -2637,7 +2669,7 @@
 </div>
 <h2 id="partlist"><em><strong>部品一覧</strong></em><a class="headerlink" href="#partlist" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
 <ul>
@@ -2654,7 +2686,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>ハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="シリアル CAN FD モジュール — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4ピン2.0mm Grove接続器</li>
 <li>電源および状態を示すLEDインジケータ</li>
@@ -2664,8 +2696,8 @@
 </ol>
 <h3 id="120-terminal-resistor">120端子抵抗<a class="headerlink" href="#120-terminal-resistor" title="パーマリンク">¶</a></h3>
 <p>120Ωの端子抵抗が必要な場合は、スoldering ironが必要です。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="シリアル CAN FD モジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="at-command"><em><strong>AT コマンド</strong></em><a class="headerlink" href="#at-command" title="パーマリンク">¶</a></h2>
 <hr/>
 <h3 id="send-and-recv-a-can-frame">CANフレームの送信と受信<a class="headerlink" href="#send-and-recv-a-can-frame" title="パーマリンク">¶</a></h3>
@@ -2849,7 +2881,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω 終端抵抗<a class="headerlink" href="#120-terminal-resistor_1" title="パーマリンク">¶</a></h3>
 <p>CANバスデバイスが2つしかないため、120Ωの抵抗が必要です。裏面にP1がありますので、P1にスolderをはめることで120Ωの抵抗を取得してください。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="シリアル CAN FD モジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">ハードウェアの接続<a class="headerlink" href="#hardware-connection" title="パーマリンク">¶</a></h3>
 <p>ボードには4本のピンがあります。それらは以下の通りです。</p>
 <table>
@@ -2884,9 +2916,9 @@
 </tbody>
 </table>
 <p><a href="https://www.seeedstudio.com/Base-Shield-V2.html">ベースシールド</a>をSeeedStudioから購入した場合、接続は以下の通り簡単です。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>ベースシールドがなければ、ダプンケーブルが必要で、TX/RXをArduinoのIOに接続します。ここではTX/RXをD2/D3に接続しています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>メガおよびメガ2560のピンには変更インテリプトをサポートするものがないため、RXに使用できるピンは以下の通りです：10、11、12、13、14、15、50、51、52、53、A8（62）、A9（63）、A10（64）、A11（65）、A12（66）、A13（67）、A14（68）、A15（69）。</p>
@@ -2906,7 +2938,7 @@
 <h3 id="test-the-board">ボードをテストします<a class="headerlink" href="#test-the-board" title="パーマリンク">¶</a></h3>
 <p>ここでは、ボードがCANバスとどのように動作するかを例として示します。 </p>
 <p>以下の接続方法です。ここではSeeeduino + シリアルCANバスモジュールを受信側、USB2Uartモジュール + シリアルCANバスモジュールを送信側とします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>USB2Uartモジュールにフレーム送信コマンドを送信し、Arduinoのシリアルモニタをオープンすると、CANバスからのデータを取得できます。 </p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="パーマリンク">¶</a></h2>
 <hr/>

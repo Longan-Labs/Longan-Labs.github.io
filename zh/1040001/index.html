@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="IRduino — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="IRduino (1040001) · 已停产 — 读取红外遥控器键值，用 Arduino 编写 USB 接收器程序。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>IRduino · 产品指南 - Longan Docs</title>
-      
-    
+  <title>IRduino (1040001) · 红外遥控码 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040001/">
+    <meta property="og:title" content="IRduino (1040001) · 红外遥控码">
+    <meta property="og:description" content="IRduino (1040001) · 已停产 — 读取红外遥控器键值，用 Arduino 编写 USB 接收器程序。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IRduino (1040001) · 红外遥控码">
+    <meta name="twitter:description" content="IRduino (1040001) · 已停产 — 读取红外遥控器键值，用 Arduino 编写 USB 接收器程序。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040001", "name": "IRduino"}, "description": "IRduino (1040001) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u8bfb\u53d6\u7ea2\u5916\u9065\u63a7\u5668\u952e\u503c\uff0c\u7528 Arduino \u7f16\u5199 USB \u63a5\u6536\u5668\u7a0b\u5e8f\u3002", "headline": "IRduino (1040001) \u00b7 \u7ea2\u5916\u9065\u63a7\u7801", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040001/", "name": "IRduino", "position": 3}]}}, "name": "IRduino", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              IRduino · 产品指南
+              IRduino
             
           </span>
         </div>
@@ -2173,11 +2186,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">IRduino</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040001/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2195,7 +2227,7 @@
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
 <p>这里我们以一个例子来展示如何使用IRduino。我手上有一个电视遥控器，我想用它来控制我的电脑。我发现遥控器上有上、下、左、右键以及一个确认键，这恰好与键盘上的方向键对应，因此这个例子是通过IRduino让电脑模拟按下这些方向键，而确认键则控制空格键。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
+<p><img alt="IRduino" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
 <h2 id="specifications"><em><strong>技术规格</strong></em><a class="headerlink" href="#specifications" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -2215,14 +2247,14 @@
 <p><a href="https://www.arduino.cc/">Arduino</a> 是一个基于易用硬件和软件的开源电子平台，旨在为所有制作互动项目的用户服务。</p>
 </div>
 <p>你可以下载<a href="https://github.com/Longan-Labs/IRduino">Github 的代码</a>，它是一个Arduino库。下载代码后，将其解压到你的Arduino的libraries文件夹中。如果文件夹名称中包含“-master”，请将其删除，否则可能会导致编译错误。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
 <h2 id="read-key-value-of-a-remote"><em><strong>读取远程设备的键值</strong></em><a class="headerlink" href="#read-key-value-of-a-remote" title="永久链接">¶</a></h2>
 <hr/>
 <p>IRduino 可以支持市场上几乎所有的红外遥控器，包括RV遥控器、空调遥控器，甚至你的DVD遥控器。在 IRduino 库的示例文件夹中打开 Get_IR_Code 示例。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
 <p><strong>工具 -&gt; 板子</strong> 选择Arduino Leonardo，然后选择正确的COM端口，最后将代码上传到你的IRduino。</p>
 <p>打开串口监视器，按下远程按键，你将在监视器上看到相应内容：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
 <p>我们可以发现，串行监视器已经打印了一个 Char 类型数据，从 0x00 到 0xff. 我按了两个按钮，所以上面的图像上有 2 键值，即 0x0A 和 0x40. 这样我们就能得出四个按钮的数值:</p>
 <table>
 <thead>

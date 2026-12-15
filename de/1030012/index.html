@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CAN FD Shield — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="CAN FD Shield (1030012) — DB9- und Arduino-Pins prüfen, die CAN-FD-Bibliothek installieren und das Fahrzeugdatenbeispiel testen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CAN FD Shield · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>CAN FD Shield (1030012) · Pinbelegung - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1030012/">
+    <meta property="og:title" content="CAN FD Shield (1030012) · Pinbelegung">
+    <meta property="og:description" content="CAN FD Shield (1030012) — DB9- und Arduino-Pins prüfen, die CAN-FD-Bibliothek installieren und das Fahrzeugdatenbeispiel testen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CAN FD Shield (1030012) · Pinbelegung">
+    <meta name="twitter:description" content="CAN FD Shield (1030012) — DB9- und Arduino-Pins prüfen, die CAN-FD-Bibliothek installieren und das Fahrzeugdatenbeispiel testen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030012", "name": "CAN FD Shield"}, "description": "CAN FD Shield (1030012) \u2014 DB9- und Arduino-Pins pr\u00fcfen, die CAN-FD-Bibliothek installieren und das Fahrzeugdatenbeispiel testen.", "headline": "CAN FD Shield (1030012) \u00b7 Pinbelegung", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1030012/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#can-bus", "name": "CAN-Bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1030012/", "name": "CAN FD Shield", "position": 3}]}}, "name": "CAN FD Shield", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1030012/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CAN FD Shield · Produkthandbücher
+              CAN FD Shield
             
           </span>
         </div>
@@ -2251,11 +2264,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN-Bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CAN FD Shield</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1030012/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2264,7 +2296,7 @@
 
   <h1>CAN FD Shield</h1>
 
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg"/></p>
+<p><img alt="CAN FD Shield" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg"/></p>
 <p><strong>CAN-BUS</strong> ist ein allgemeiner industrieller Bus aufgrund seiner langen Strecken, mittleren Kommunikationsgeschwindigkeit und hoher Zuverlässigkeit. Er ist auf modernen Maschinen, wie beispielsweise einem Fahrzeugdiagnosebus, verbreitet.</p>
 <p>Dieser CAN-FD Shield verwendet einen <strong>MCP2517</strong> CAN-Bus-Controller mit SPI-Schnittstelle und einen <strong>MCP2542</strong> CAN-Transceiver, um Ihrer Arduino CAN-BUS (CAN-FD)-Fähigkeiten zu verleihen. Mit einem <strong>OBD-II</strong> Umwandlungs-Kabel hinzugefügt und der OBD-II-Bibliothek importiert, sind Sie bereit, ein Onboard-Diagnosegerät oder einen Datenspeicher zu erstellen.</p>
 <div class="admonition note">
@@ -2399,7 +2431,7 @@
 </div>
 <h2 id="hardware-overview">Hardwareübersicht<a class="headerlink" href="#hardware-overview" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/hardware_overview.png"/></p>
+<p><img alt="CAN FD Shield — Hardwareübersicht" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/hardware_overview.png"/></p>
 <ol>
 <li><strong>DB9-Schnittstelle</strong> - Um mit dem OBDII-Interface über einen DBG-OBD-Kabel zu verbinden.</li>
 <li><strong>V_OBD</strong> - Er erhält die Spannung vom OBDII-Interface (aus DB9)</li>
@@ -2484,13 +2516,13 @@
 <p class="admonition-title">Hinweis</p>
 <p>Bild zeigt eine andere Platine, aber das spielt keine Rolle, der Betrieb ist gleich.</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CAN FD Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>Standardmäßig sind die Lötpads auf der OBD-Seite verbunden. Trennen Sie die Verbindung auf der OBD-Seite mit einer Klinge und verbinden Sie die Pads auf der CAN Open-Seite mit dem Lötkolben.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
+<p><img alt="CAN FD Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
+<img alt="CAN FD Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
+<img alt="CAN FD Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
 <h3 id="pin-map">Pin-Belegung<a class="headerlink" href="#pin-map" title="Permanentlink">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/pin_map.png"/></p>
+<p><img alt="CAN FD Shield — Pinbelegung" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/pin_map.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Hinweis</p>
 <ul>
@@ -2498,9 +2530,9 @@
 </ul>
 </div>
 <p><strong>Abmessungen</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
 <h2 id="getting-started">Erste Schritte<a class="headerlink" href="#getting-started" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Hier ist ein einfaches Beispiel, um Ihnen zu zeigen, wie CAN-BUS Shield funktioniert. In diesem Beispiel benötigen wir 2 Stück CAN-BUS Shields sowie Longan Core 01.</p>
@@ -2535,7 +2567,7 @@
 </table>
 <p><strong>Schritt 2 · Hardware anschließen</strong></p>
 <p>Legen Sie jeden CAN-BUS-Schild in Longan Core 01 ein und verbinden Sie den 2 CAN-BUS-Schild über 2 Überbrückungsdrähte. Gezeigt wie unten Bilder.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
+<p><img alt="CAN FD Shield — Anschlüsse" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Hinweis</p>
 <p>CAN_H bis CAN_H, CAN_L bis CAN_L</p>
@@ -2553,12 +2585,12 @@
 <p>Öffnen Sie das Beispiel <strong>CANFD_RECV_INT</strong> (<strong>File &gt; Examples &gt; Longan_CANFD &gt; CANFD_RECV_INT</strong>) und laden Sie es auf die <strong>Slaver</strong> hoch.</p>
 <p><strong>STEP4: Ergebnis anzeigen</strong></p>
 <p>Öffnen Sie den Serial Monitor von Arduino IDE (<strong>Slaver</strong>), Sie erhalten die von der Masterseite gesendeten Daten.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/serial_data.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/serial_data.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>Fahrzeugdaten auslesen</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="Permanentlink">¶</a></h2>
 <p>Wir können CANFD Shield verwenden, um Daten von einem Fahrzeug zu erhalten, wir nehmen die Fahrzeuggeschwindigkeit für ein Beispiel hier. </p>
 <p>Dieses Beispiel zeigt, wie Sie mit unserer Hardware die Fahrzeuggeschwindigkeit und die Motordrehzahl auslesen. Es verwendet das <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-PID-Protokoll</a>. Unser Support konzentriert sich auf die Hardware und deckt weiterführende OBD-Fragen derzeit nicht ab. Eventuell benötigen Sie die Protokollbeschreibung des Fahrzeugs.</p>
 <p>Die folgende Abbildung zeigt den OBD-Anschluss.</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Schließen Sie 4 Pins an.</p>
 <table>
 <thead>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="PIR Sensor Card (1011003) · Discontinued — Check the PIR field of view, pinout and motion detection example.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>PIR Sensor Card - Longan Docs</title>
-      
-    
+  <title>PIR Sensor Card (1011003) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1011003/">
+    <meta property="og:title" content="PIR Sensor Card (1011003) · I2C">
+    <meta property="og:description" content="PIR Sensor Card (1011003) · Discontinued — Check the PIR field of view, pinout and motion detection example.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PIR Sensor Card (1011003) · I2C">
+    <meta name="twitter:description" content="PIR Sensor Card (1011003) · Discontinued — Check the PIR field of view, pinout and motion detection example.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011003", "name": "PIR Sensor Card"}, "description": "PIR Sensor Card (1011003) \u00b7 Discontinued \u2014 Check the PIR field of view, pinout and motion detection example.", "headline": "PIR Sensor Card (1011003) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1011003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#cards", "name": "Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1011003/", "name": "PIR Sensor Card", "position": 3}]}}, "name": "PIR Sensor Card", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1011003/"}</script>
   
   
     
@@ -2185,6 +2198,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">PIR Sensor Card</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2198,7 +2230,7 @@
 <p>We offer small-batch production for orders of <strong>100 units or more</strong>. Email <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> for a quote.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg" /></p>
+<p><img alt="PIR Sensor Card" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg"/></p>
 <p>This Longan PIR sensor card allows you to sense the motion of any object in its range. The sensor integrates an ADC converter (Analog-to-Digital Converter) and outputs HIGH, when anyone moves in its detecting range.</p>
 <p>It features S16-L221D 6-pin SMD pyroelectric infrared sensor which measures only 3.6×3.6mm.</p>
 <h2 id="specifications"><em><strong>Specifications</strong></em><a class="headerlink" href="#specifications" title="Permanent link">&para;</a></h2>
@@ -2211,10 +2243,10 @@
 <li>Detecting distance - 3-5m</li>
 <li>Detecting angle - 80 degrees</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/field-of-view.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/field-of-view.png"/></p>
 <h2 id="i2c-address"><em><strong>I2C Address</strong></em><a class="headerlink" href="#i2c-address" title="Permanent link">&para;</a></h2>
 <p>The default I2C address is printed on the back side of the card which is 0x03. However, you can change it to a different address with the card firmware (Read our wiki for how to change the default I2C address of a card.).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/i2c-address.png" /></p>
+<p><img alt="PIR Sensor Card — I2C Address" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanent link">&para;</a></h2>
 <p>The edge connector (gold fingers) has total of 30 contacts (each side has 15 contacts).</p>
 <p>On the front side of the PIR Sensor card, a white arrow is printed near the edge connector indicates the pin #1. You can find some pin numbers printed on the edge connector itself (1, 15, and 29). You can count the pin numbers starting with 1 and count by twos from right to left would be 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, and 29. Notice that all the counts are odd numbers.</p>

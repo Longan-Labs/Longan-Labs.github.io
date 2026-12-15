@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="シリアル CAN バスモジュール — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="シリアル CAN バスモジュール (1030001) — UART と CAN の通信速度や受信フィルターを設定し、Arduino で CAN フレームを送信します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>シリアル CAN バスモジュール · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>シリアル CAN バスモジュール (1030001) · AT コマンド - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030001/">
+    <meta property="og:title" content="シリアル CAN バスモジュール (1030001) · AT コマンド">
+    <meta property="og:description" content="シリアル CAN バスモジュール (1030001) — UART と CAN の通信速度や受信フィルターを設定し、Arduino で CAN フレームを送信します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="シリアル CAN バスモジュール (1030001) · AT コマンド">
+    <meta name="twitter:description" content="シリアル CAN バスモジュール (1030001) — UART と CAN の通信速度や受信フィルターを設定し、Arduino で CAN フレームを送信します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030001", "name": "\u30b7\u30ea\u30a2\u30eb CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb"}, "description": "\u30b7\u30ea\u30a2\u30eb CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb (1030001) \u2014 UART \u3068 CAN \u306e\u901a\u4fe1\u901f\u5ea6\u3084\u53d7\u4fe1\u30d5\u30a3\u30eb\u30bf\u30fc\u3092\u8a2d\u5b9a\u3057\u3001Arduino \u3067 CAN \u30d5\u30ec\u30fc\u30e0\u3092\u9001\u4fe1\u3057\u307e\u3059\u3002", "headline": "\u30b7\u30ea\u30a2\u30eb CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb (1030001) \u00b7 AT \u30b3\u30de\u30f3\u30c9", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030001/", "name": "\u30b7\u30ea\u30a2\u30eb CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb", "position": 3}]}}, "name": "\u30b7\u30ea\u30a2\u30eb CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              シリアル CAN バスモジュール · 製品ガイド
+              シリアル CAN バスモジュール
             
           </span>
         </div>
@@ -2729,11 +2742,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">シリアル CAN バスモジュール</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030001/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2744,7 +2776,7 @@
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="シリアル CAN バスモジュール" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>シリアルCANバスは、Arduinoまたは他のMCUにCANバスとの通信機能を提供し、自動車のハッキングなどに利用できます。CANバスは、長距離通信、中程度の通信速度、高い信頼性という点で工業分野で一般的に使用されています。 </p>
 <p>このシリアルCANバスモジュールは<strong>MCP2551</strong>および<strong>MCP2515</strong>に基づいており、最大<strong>1Mb/s</strong>の速度を提供できます。</p>
 <div class="admonition note">
@@ -2908,7 +2940,7 @@
 </div>
 <h2 id="partlist"><em><strong>部品一覧</strong></em><a class="headerlink" href="#partlist" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="シリアル CAN バスモジュール — 部品一覧" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
 <ul>
@@ -2925,7 +2957,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>ハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="シリアル CAN バスモジュール — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4ピン2.0mm Grove接続器</li>
 <li>電源および状態を示すLEDインジケータ</li>
@@ -2935,8 +2967,8 @@
 </ol>
 <h3 id="120-terminal-resistor">120端子抵抗<a class="headerlink" href="#120-terminal-resistor" title="パーマリンク">¶</a></h3>
 <p>120Ωの端子抵抗が必要な場合は、スoldering ironが必要です。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="シリアル CAN バスモジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="work-at-33v"><em><strong>3.3Vでの作業</strong></em><a class="headerlink" href="#work-at-33v" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>ほとんどのモジュールは5Vでほとんどの時間働いています。 3.3V IO で動作させたい場合は、以下の手順でお試しください。</p>
@@ -2944,10 +2976,10 @@
 <p>V1.3 は 3.3V IO および VCC でよく働きます。</p>
 <h3 id="v11-and-v12-verstion">V1.1とV1.2の検証<a class="headerlink" href="#v11-and-v12-verstion" title="パーマリンク">¶</a></h3>
 <p>裏面にジャンパーコネクタがあります。ピンをスoldering ironを使って接続してください。また、VCCは5Vに接続する必要があります。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h3 id="v10-version">V1.0 版<a class="headerlink" href="#v10-version" title="パーマリンク">¶</a></h3>
 <p>以下の手順を試してください。また、VCC は 5V に接続する必要があります。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
 <h2 id="at-command"><em><strong>AT コマンド</strong></em><a class="headerlink" href="#at-command" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>数件のATコマンドで、このシリアルCANバスモジュルの完全な機能を実現できます。</p>
@@ -3258,7 +3290,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω 終端抵抗<a class="headerlink" href="#120-terminal-resistor_1" title="パーマリンク">¶</a></h3>
 <p>CANバスデバイスが2つしかないため、120Ωの抵抗が必要です。裏面にP1がありますので、P1にスolderをはめることで120Ωの抵抗を取得してください。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="シリアル CAN バスモジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">ハードウェアの接続<a class="headerlink" href="#hardware-connection" title="パーマリンク">¶</a></h3>
 <p>ボードには4本のピンがあります。それらは以下の通りです。</p>
 <table>
@@ -3293,9 +3325,9 @@
 </tbody>
 </table>
 <p><a href="https://www.seeedstudio.com/Base-Shield-V2.html">ベースシールド</a>をSeeedStudioから購入した場合、接続は以下の通り簡単です。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>ベースシールドがなければ、ダプンケーブルが必要で、TX/RXをArduinoのIOに接続します。ここではTX/RXをD2/D3に接続しています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>メガおよびメガ2560のピンには変更インテリプトをサポートするものがないため、RXに使用できるピンは以下の通りです：10、11、12、13、14、15、50、51、52、53、A8（62）、A9（63）、A10（64）、A11（65）、A12（66）、A13（67）、A14（68）、A15（69）。</p>
@@ -3314,14 +3346,14 @@
 <h3 id="test-the-board">ボードをテストします<a class="headerlink" href="#test-the-board" title="パーマリンク">¶</a></h3>
 <p>ここでは、ボードがCANバスとどのように動作するかを例として示します。 </p>
 <p>以下の接続方法です。ここではSeeeduino + シリアルCANバスモジュールを受信側、USB2Uartモジュール + シリアルCANバスモジュールを送信側とします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>USB2Uartモジュールにフレーム送信コマンドを送信し、Arduinoのシリアルモニタをオープンすると、CANバスからのデータを取得できます。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>車両データの読み取り</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="パーマリンク">¶</a></h2>
 <p>シリアルCANバスモジュールを使用して車両からのデータを取得できます。ここでは車両の速度を例に取ります。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>
@@ -3527,20 +3559,20 @@ PIDで他のデータを取得したい場合は、上記の例を参照し、�
 <p>V1.2以降では、Arduino IDEを使用して搭載されたMCU（Atmega168PA）をプログラムできます。</p>
 <p>まず、USBからシリアルボードが必要です。<a href="https://www.longan-labs.cc/1016006.html">書き込み用カード</a>のようなものが必要です。</p>
 <p>ここではProgrammer Cardを例に取ります。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <p>次に、Arduino IDEをセットアップする必要があります。 </p>
 <p>Arduino IDE を起動します。</p>
 <p>以下のリンクを<strong>追加ボード</strong>マネージャーのURLオプションに<strong>Arduino IDEの好み</strong>（<strong>File &gt; Preferences</strong>）に貼り付ける。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Longan AVRボードがパッケージに含まれているものは、Longan Card、Carduino 328、Carduino 32U4に対応しています。</p>
 <p>完了後、<strong>OK</strong>ボタンをクリックして新しい設定を保存する。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="シリアル CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p><strong>Tools -&gt; Board</strong> メニューからボードマネージャー（Boards Manager）を開きます。</p>
 <p>タイプのドロップダウンメニューから<strong>すべて</strong>を選択し、上部の検索バーに<strong>longan</strong>を入力してください。入力中に<strong>Longan AVRのパッケージ</strong>が表示されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="シリアル CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p><strong>Longan Labs による Longan AVR</strong>をクリックし、その後<strong>Install</strong>ボタンをクリックする。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="シリアル CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>インストール後、<strong>ボードマネージャー</strong>ウィンドウを閉じてください。</p>
 <p>その後、ボードリストに<em><strong>シリアル CAN バスモジュール</strong></em>が見つかります。</p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="パーマリンク">¶</a></h2>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Serielles CAN-Bus-Modul — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="Serielles CAN-Bus-Modul (1030001) — UART- und CAN-Bitraten einstellen, Empfangsfilter setzen und CAN-Frames mit Arduino senden.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Serielles CAN-Bus-Modul · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>Serielles CAN-Bus-Modul (1030001) · AT-Befehle - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1030001/">
+    <meta property="og:title" content="Serielles CAN-Bus-Modul (1030001) · AT-Befehle">
+    <meta property="og:description" content="Serielles CAN-Bus-Modul (1030001) — UART- und CAN-Bitraten einstellen, Empfangsfilter setzen und CAN-Frames mit Arduino senden.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Serielles CAN-Bus-Modul (1030001) · AT-Befehle">
+    <meta name="twitter:description" content="Serielles CAN-Bus-Modul (1030001) — UART- und CAN-Bitraten einstellen, Empfangsfilter setzen und CAN-Frames mit Arduino senden.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030001", "name": "Serielles CAN-Bus-Modul"}, "description": "Serielles CAN-Bus-Modul (1030001) \u2014 UART- und CAN-Bitraten einstellen, Empfangsfilter setzen und CAN-Frames mit Arduino senden.", "headline": "Serielles CAN-Bus-Modul (1030001) \u00b7 AT-Befehle", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1030001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#can-bus", "name": "CAN-Bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1030001/", "name": "Serielles CAN-Bus-Modul", "position": 3}]}}, "name": "Serielles CAN-Bus-Modul", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1030001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Serielles CAN-Bus-Modul · Produkthandbücher
+              Serielles CAN-Bus-Modul
             
           </span>
         </div>
@@ -2729,11 +2742,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN-Bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Serielles CAN-Bus-Modul</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1030001/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2744,7 +2776,7 @@
 
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="Serielles CAN-Bus-Modul" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>Der Serial CAN-BUS ermöglicht es Ihrem Arduino oder anderen MCU, mit dem CAN-Bus zu kommunizieren, beispielsweise um ein Fahrzeug zu hacken. CAN-Bus ist ein häufig verwendeter industrieller Bus aufgrund seiner langen Reichweite, mittleren Kommunikationsgeschwindigkeit und hoher Zuverlässigkeit. </p>
 <p>Dieser serielle CAN-Bus-Modul basiert auf <strong>MCP2551</strong> und <strong>MCP2515</strong>, welches eine Geschwindigkeit von bis zu <strong>1Mb/s</strong> bietet.</p>
 <div class="admonition note">
@@ -2908,7 +2940,7 @@
 </div>
 <h2 id="partlist"><em><strong>Teileliste</strong></em><a class="headerlink" href="#partlist" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — Teileliste" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Merkmale</strong></em><a class="headerlink" href="#features" title="Permanentlink">¶</a></h2>
 <hr/>
 <ul>
@@ -2925,7 +2957,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Hardwareübersicht</strong></em><a class="headerlink" href="#hardware-overview" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — Hardwareübersicht" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4-poliger 2.0mm Grove-Anschluss</li>
 <li>Leistung- und Status-LED-Anzeige</li>
@@ -2935,8 +2967,8 @@
 </ol>
 <h3 id="120-terminal-resistor">120 Terminalwiderstand<a class="headerlink" href="#120-terminal-resistor" title="Permanentlink">¶</a></h3>
 <p>Wenn Sie einen 120Ω-Terminalwiderstand benötigen, benötigen Sie einen Schraubstift, wie unten dargestellt:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — CAN-Abschluss" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="work-at-33v"><em><strong>Arbeiten bei 3.3V</strong></em><a class="headerlink" href="#work-at-33v" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Das Modul arbeitet die meiste Zeit mit 5V. Wenn Sie möchten, dass es bei 3.3V IO funktioniert, versuchen Sie es bitte:</p>
@@ -2944,10 +2976,10 @@
 <p>V1.3 funktioniert gut bei 3.3V IO und VCC.</p>
 <h3 id="v11-and-v12-verstion">V1.1 und V1.2 Vers<a class="headerlink" href="#v11-and-v12-verstion" title="Permanentlink">¶</a></h3>
 <p>Es gibt einen Jumper auf der Rückseite; verbinden Sie die Leiterbahnen mithilfe eines Schalters. Und VCC muss an 5V angeschlossen werden. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h3 id="v10-version">Version V1.0<a class="headerlink" href="#v10-version" title="Permanentlink">¶</a></h3>
 <p>Bitte versuchen Sie wie unten beschrieben, und beachten Sie, dass VCC auf 5V angeschlossen werden muss. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
 <h2 id="at-command"><em><strong>AT-Befehl</strong></em><a class="headerlink" href="#at-command" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Sie können die vollständige Funktion dieses Serial-CAN-Bus-Moduls mit nur wenigen AT-Befehlen erreichen.</p>
@@ -3258,7 +3290,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω-Abschlusswiderstand<a class="headerlink" href="#120-terminal-resistor_1" title="Permanentlink">¶</a></h3>
 <p>Da es nur 2 serielles kann bus-Gerät, es braucht den 120Ω Widerstand, es ist ein P1 auf der Rückseite, bitte löten Sie P1, um den 120Ω Widerstand, wie unten gezeigt,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — CAN-Abschluss" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">Hardwareanschluss<a class="headerlink" href="#hardware-connection" title="Permanentlink">¶</a></h3>
 <p>Auf der Platine befinden sich 4 Pins, sie sind:</p>
 <table>
@@ -3293,9 +3325,9 @@
 </tbody>
 </table>
 <p>Wenn Sie ein <a href="https://www.seeedstudio.com/Base-Shield-V2.html">Grundplatine</a> von Seeedstudio erhalten haben, ist die Verbindung einfach, wie unten dargestellt,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>Wenn Sie kein Basis-Board besitzen, benötigen Sie einige Dupont-Kabel und verbinden TX/RX mit den IO-Pins Ihres Arduino, hier verbinden wir TX/RX mit D2/D3:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Hinweis</p>
 <p>Nicht alle Pins auf dem Mega und dem Mega 2560 unterstützen Change-Interrupte, daher können nur die folgenden Pins für RX verwendet werden: 10, 11, 12, 13, 14, 15, 50, 51, 52, 53, A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), A15 (69).</p>
@@ -3314,14 +3346,14 @@
 <h3 id="test-the-board">Platine prüfen<a class="headerlink" href="#test-the-board" title="Permanentlink">¶</a></h3>
 <p>Hier zeigen wir ein Beispiel, wie das Board mit dem CAN-Bus arbeitet. </p>
 <p>Die Verbindung wie unten dargestellt, hier verwenden wir ein Seeeduino mit seriellen CAN-Bus-Modul als Empfänger und ein USB2Uart-Modul mit seriellen CAN-Bus-Modul als Sender.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>Wenn Sie den Befehl zum Senden eines Frames an das USB2Uart-Modul senden, öffnen Sie den Arduino-Seriellen-Editor und erhalten Sie Daten aus dem CAN-Bus. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>Fahrzeugdaten auslesen</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="Permanentlink">¶</a></h2>
 <p>Mit dem Serial CAN-Bus-Modul können wir Daten aus einem Fahrzeug erhalten. Als Beispiel wird hier die Fahrzeuggeschwindigkeit genommen. </p>
 <p>Dieses Beispiel zeigt, wie Sie mit unserer Hardware die Fahrzeuggeschwindigkeit und die Motordrehzahl auslesen. Es verwendet das <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-PID-Protokoll</a>. Unser Support konzentriert sich auf die Hardware und deckt weiterführende OBD-Fragen derzeit nicht ab. Eventuell benötigen Sie die Protokollbeschreibung des Fahrzeugs.</p>
 <p>Die folgende Abbildung zeigt den OBD-Anschluss.</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Schließen Sie 4 Pins an.</p>
 <table>
 <thead>
@@ -3527,20 +3559,20 @@ Wenn Sie andere Daten über PIDs erhalten möchten, können Sie sich an das obig
 <p>Für V1.2 und danach können Sie die On-Board-MCU (Atmega168PA) mit Arduino IDE programmieren.</p>
 <p>Zunächst benötigen Sie eine USB zu Serial-Platine, etwas wie das <a href="https://www.longan-labs.cc/1016006.html">Programmierkarte</a></p>
 <p>Hier nehmen wir die Programmer Card als Beispiel:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <p>Dann müssen wir Ihre Arduino IDE einrichten. </p>
 <p>Starten Sie die Arduino IDE.</p>
 <p>Kopieren und Einfügen des Links unten in den <strong>Zusätzliche Boards</strong> Manager-URLs-Option in der <strong>Arduino IDE-Einstellungen</strong> (<strong>File &gt; Preferences</strong>).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Das Longan AVR-Board-Set umfasst Unterstützung für Longan-Card, Carduino 328, Carduino 32U4.</p>
 <p>Sobald dies abgeschlossen ist, klicken Sie auf die Schaltfläche <strong>OK</strong>, um die neuen Einstellungen zu speichern.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>Öffnen Sie im Menü <strong>Tools -&gt; Board</strong> den Boardverwalter (Boards Manager).</p>
 <p>Wählen Sie <strong>alle</strong> im Dropdown-Menü für den Typ aus. Geben Sie dann <strong>longan</strong> in die obere Suchleiste ein. Während Sie tippen, sehen Sie die <strong>Longan AVR Paket</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>Klicken Sie auf <strong>Longan AVR von Longan Labs</strong> und dann auf die <strong>Install</strong>-Schaltfläche.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="Serielles CAN-Bus-Modul — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>Nach der Installation schließen Sie das Fenster <strong>Boardsleiter</strong>.</p>
 <p>Dann finden Sie <em><strong>Serielles CAN-Bus-Modul</strong></em> in der Liste der Boards.</p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Permanentlink">¶</a></h2>

@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed RP2040 Pinout, Arduino Setup and Schematics - Longan Docs</title>
-      
-    
+  <title>CANBed RP2040 (1030018) Pinout, Arduino Setup and Schematics - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030018/">
+    <meta property="og:title" content="CANBed RP2040 (1030018) Pinout, Arduino Setup and Schematics">
+    <meta property="og:description" content="Set up CANBed RP2040 with Arduino IDE or MicroPython. Find GPIO and DB9 pinouts, MCP2515 examples and Eagle files for V1.0 and V1.1.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed RP2040 (1030018) Pinout, Arduino Setup and Schematics">
+    <meta name="twitter:description" content="Set up CANBed RP2040 with Arduino IDE or MicroPython. Find GPIO and DB9 pinouts, MCP2515 examples and Eagle files for V1.0 and V1.1.">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/images/1030018/main.png">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/images/1030018/main.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030018", "name": "CANBed RP2040"}, "description": "Set up CANBed RP2040 with Arduino IDE or MicroPython. Find GPIO and DB9 pinouts, MCP2515 examples and Eagle files for V1.0 and V1.1.", "headline": "CANBed RP2040 (1030018) Pinout, Arduino Setup and Schematics", "image": "https://docs.longan-labs.cc/images/1030018/main.png", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030018/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030018/", "name": "CANBed RP2040", "position": 3}]}}, "name": "CANBed RP2040", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030018/"}</script>
   
   
     
@@ -2723,6 +2736,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed RP2040</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2739,7 +2771,7 @@
 </nav>
 
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><a href="https://longan-labs.cc/products/1030018"><img alt="CANBed RP2040 development board" src="../images/1030018/main.png" /></a></p>
+<p><a href="https://longan-labs.cc/products/1030018"><img alt="CANBed RP2040 development board" src="../images/1030018/main.png"/></a></p>
 <p>CANBed 2040 is a CAN Bus development board based on RP2040, which has <strong>2MB</strong> of Flash and <strong>264KB</strong> of RAM. The operating frequency is up to <strong>133MHz</strong>, which is suitable for most embedded applications.</p>
 <p>CANBed 2040 uses <strong>MCP2515</strong> as CAN controller and <strong>MCP2551</strong> as CAN receiver, which are high-performance CAN Bus chip, work at CAN 2.0 protocols. There is a Micro USB connector on the board, through which you can program the board or supply power to the board. There are one I2C, one UART, one SPI interface, 3 analog input interfaces and 8 digital IO on the board.</p>
 <p>We use a flexible way for CAN interface. You can use 4PIN Terminal or DB9 connector. DB9 connector uses OBD-II mode by default. You can also configure CAN Open mode on the hardware. The voltage input range of the CAN interface is 9-28V, which can provide a stable 3.3V/1A output.</p>
@@ -2800,7 +2832,7 @@
 <a href="../#can-bus">Browse all CAN bus modules, shields and kits</a></p>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-14.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-14.jpg"/></p>
 <ul>
 <li>Powerful RP2040 processor</li>
 <li>CAN V2.0B at up to 1 Mb/s</li>
@@ -2858,7 +2890,7 @@
 <p class="admonition-title">Note</p>
 <p>For transportation considerations, the plug-in components of the kit are not soldered by default. After you receive the kit, you need to do some soldering work. If necessary, you can also contact <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#108;&#111;&#110;&#103;&#97;&#110;&#45;&#108;&#97;&#98;&#115;&#46;&#99;&#99;">&#105;&#110;&#102;&#111;&#64;&#108;&#111;&#110;&#103;&#97;&#110;&#45;&#108;&#97;&#98;&#115;&#46;&#99;&#99;</a> after purchasing the board, then we can send it to you after the board is soldered well.</p>
 </div>
-<p><img alt="CANBed RP2040 kit" src="../images/recovered/1030018-Details_of_CANBed-09.jpg" /></p>
+<p><img alt="CANBed RP2040 kit" loading="lazy" src="../images/recovered/1030018-Details_of_CANBed-09.jpg"/></p>
 <ul>
 <li>CANBed RP2040 PCBA</li>
 <li>sub-D connector</li>
@@ -2869,7 +2901,7 @@
 <li>Switch for 120Ω terminal resistor</li>
 </ul>
 <h3 id="pin-out">Pin out<a class="headerlink" href="#pin-out" title="Permanent link">&para;</a></h3>
-<p><a href="../images/recovered/1030018-Details_of_CANBed-04.png"><img alt="CANBed RP2040 pinout" src="../images/recovered/1030018-Details_of_CANBed-04.png" /></a></p>
+<p><a href="../images/recovered/1030018-Details_of_CANBed-04.png"><img alt="CANBed RP2040 pinout" loading="lazy" src="../images/recovered/1030018-Details_of_CANBed-04.png"/></a></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p><a href="../images/recovered/1030018-Details_of_CANBed-04.png">Click</a> to get larger image.</p>
@@ -2888,7 +2920,7 @@
 <p>When CAN Bus is transmitting data, these two leds blink. </p>
 <p><strong>5. DB9 connector or Terminal for CAN Bus</strong></p>
 <p><strong>6. Switch for the 120Ω terminal resistor for CAN Bus</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif" /></p>
+<p style="text-align:center"><img alt="CANBed RP2040 — CAN termination" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 
 <p>If you use this board on the end of the CAN bus, please put this switch to 120Ω. For more detail about the CAN bus protocol, please refer to the
 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
@@ -2961,9 +2993,9 @@
 <p class="admonition-title">Note</p>
 <p>The picture shows another board, but it doesn't matter, the operation method is the same.</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg" /></p>
+<p><img alt="CANBed RP2040 — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>These pads are connected to the OBD side by default. We have to prepare a knife to disconnect the OBD side, and then use an electric soldering iron to solder the CAN Open side of the pads.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png" /></p>
+<p><img alt="CANBed RP2040 — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started-with-arduino-ide"><em><strong>Getting Started with Arduino IDE</strong></em><a class="headerlink" href="#getting-started-with-arduino-ide" title="Permanent link">&para;</a></h2>
 <hr />
 <p>Here we use the Arduino IDE as a demonstration, through this chapter you can learn how to get started with CANBed 2040.
@@ -2979,7 +3011,7 @@ You need a micro USB cable to connect the CANBed RP2040 to the computer.</p>
 <p>Once done, click OK button to save the new preference settings.</p>
 <p>Now open the Boards Manager by navigating to the <strong>Tools -&gt; Board</strong> menu.</p>
 <p>Select All from the Type drop-down menu. Then type longan in the top search bar. While typing, you will see the Longan RP2040 Boards package.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png" /></p>
+<p><img alt="CANBed RP2040 — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>Click on the Longan RP2040 Boards by Longan Labs and then click on Install button.</p>
 <p>Once installed, close the Boards Manager window.</p>
 <p><span id="download-the-install-the-library"></span></p>
@@ -3129,7 +3161,7 @@ CAN.sendMsgBuf(0x00, 0, 8, stmp); //send out the message 'stmp' to the bus and t
 <p>We can use CANBed RP2040 to get data from a vehicle, we take the vehicle speed for an example here. </p>
 <p>You can use our products to read data from cars. Here we provide a simple example by which you can read the speed and revs from a car. This is the <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-based PIDs protocol</a>. Regarding the deeper technology of OBD, we can't provide support at present. You may need to have some understanding of the car's protocol. After all, we are more of a hardware supplier.</p>
 <p>The interface of OBD is as follows,</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png" /></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>There're 4 pins we need to connect.</p>
 <table>
 <thead>
@@ -3265,7 +3297,7 @@ If you want to get other data by PIDs, you can refer to the above example, and r
 <h2 id="getting-started-with-micropython"><em><strong>Getting Started with MicroPython</strong></em><a class="headerlink" href="#getting-started-with-micropython" title="Permanent link">&para;</a></h2>
 <h3 id="what-is-micropython">What is MicroPython<a class="headerlink" href="#what-is-micropython" title="Permanent link">&para;</a></h3>
 <p><a href="https://github.com/micropython/micropython/wiki">MicroPython</a> is a Python interpreter (with partial native code compilation feature). It provides a subset of Python 3.5 features, implemented for embedded processors and constrained systems. Read more about the differences to CPython <a href="https://github.com/micropython/micropython/wiki/Differences">here</a>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/MicroPython-Logo.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/MicroPython-Logo.png"/></p>
 <h3 id="how-to-use">How to Use<a class="headerlink" href="#how-to-use" title="Permanent link">&para;</a></h3>
 <p>As the CANBed 2040 uses the same chip as the Raspberry Pi Pico (RP2040), please to to <a href="https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf">Getting Started with Pico</a> for details.</p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Permanent link">&para;</a></h2>

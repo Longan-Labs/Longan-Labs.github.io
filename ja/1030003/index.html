@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II CAN バス GPS 開発キット — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="OBD-II CAN バス GPS 開発キット (1030003) — GPS キットのピン配置、Arduino IDE の設定、OBD-II のサンプルコードを紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN バス GPS 開発キット · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN バス GPS 開発キット (1030003) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030003/">
+    <meta property="og:title" content="OBD-II CAN バス GPS 開発キット (1030003) · Arduino">
+    <meta property="og:description" content="OBD-II CAN バス GPS 開発キット (1030003) — GPS キットのピン配置、Arduino IDE の設定、OBD-II のサンプルコードを紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN バス GPS 開発キット (1030003) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN バス GPS 開発キット (1030003) — GPS キットのピン配置、Arduino IDE の設定、OBD-II のサンプルコードを紹介します。">
+    
+      <meta property="og:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+      <meta name="twitter:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030003", "name": "OBD-II CAN \u30d0\u30b9 GPS \u958b\u767a\u30ad\u30c3\u30c8"}, "description": "OBD-II CAN \u30d0\u30b9 GPS \u958b\u767a\u30ad\u30c3\u30c8 (1030003) \u2014 GPS \u30ad\u30c3\u30c8\u306e\u30d4\u30f3\u914d\u7f6e\u3001Arduino IDE \u306e\u8a2d\u5b9a\u3001OBD-II \u306e\u30b5\u30f3\u30d7\u30eb\u30b3\u30fc\u30c9\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "OBD-II CAN \u30d0\u30b9 GPS \u958b\u767a\u30ad\u30c3\u30c8 (1030003) \u00b7 Arduino", "image": "https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030003/", "name": "OBD-II CAN \u30d0\u30b9 GPS \u958b\u767a\u30ad\u30c3\u30c8", "position": 3}]}}, "name": "OBD-II CAN \u30d0\u30b9 GPS \u958b\u767a\u30ad\u30c3\u30c8", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030003/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II CAN バス GPS 開発キット · 製品ガイド
+              OBD-II CAN バス GPS 開発キット
             
           </span>
         </div>
@@ -2429,11 +2442,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN バス GPS 開発キット</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030003/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2444,7 +2476,7 @@
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
+<p><a href=""><img alt="OBD-II CAN バス GPS 開発キット" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
 <p>OBD Ⅱのスレーバーは、統合されたOBD端子を使って自動車をハッキングし、シリアルインターフェース経由ですべてのデータを出力できます。CANバスプロトコルをサポートし、マイクロSDカードスロットを内蔵しています。さらに、内部にAtmega32U4（V2ではRP2040）を搭載しているため、Arduinoと互換性があります。つまり、Arduinoのようにコードを書くことができ、車のOBD端子に差し込み、Type C USBポートからデータ出力が可能であり、あるいはすべてのデータをマイクロSDカード（TFカード）に保存することもできます。簡単です。</p>
 <p>このシリアルCANバスモジュールは<strong>MCP2551</strong>および<strong>MCP2515</strong>に基づいており、CANのビットレートを<strong>5kb/s</strong>から<strong>1Mb/s</strong>まで提供できます。</p>
 <p>さらに、GPSモジュールを統合し、この素晴らしい小さなモジュールで車を追跡することもできます。 きっと大好きな、幸せにハッキングしてもらえるはず!</p>
@@ -2630,10 +2662,10 @@
 <li>プラスチックケース×1</li>
 <li>スcrewドライバー x 1</li>
 </ul>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
 <h3 id="pin-out">ピン配置<a class="headerlink" href="#pin-out" title="パーマリンク">¶</a></h3>
 <p><em><strong>ベースボード</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
 <p><strong>1.OBD-II接続端子：</strong> </p>
 <p>オンボード診断（OBD）は、自動車の自己診断および報告機能を指す用語です。OBD-IIはOBD-Iに比べて機能性と標準化の面で進化しています。OBD-II標準では診断接続器のタイプおよびピン配置が規定されています。</p>
 <p><strong>2.Resetボタン:</strong></p>
@@ -2660,13 +2692,13 @@
 <p><strong>C.TFカードスロット</strong></p>
 <p><strong>D. 120Ω 終端抵抗</strong></p>
 <p>ISO 11898では、インピーダンスが120 Ωであるケーブルが必要とされ、そのため、終端抵抗として120 Ωの抵抗を使用してください。ケーブルに複数のデバイスを接続する場合、ケーブルの端部にあるデバイスのみに終端抵抗を設ける必要があります。図1は高速ネットワークを終端する方法の例を示しています。</p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="OBD-II CAN バス GPS 開発キット — CAN 終端抵抗" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>なので、最後にこのスレーブを使うと CAN バス, あなたは、はんだにする必要があります 120Ω resister between the two pad, if not just leave them alone. CANバスプロトコルの詳細については、こちらを参照してください。 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
 <p><strong>ブートローダーを焼くためのE.ICSPピン</strong></p>
 <p><em><strong>GPSボード</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
 <p><strong>1.GPSアンテナ</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
 <p><strong>2.2x8Pinヘッダー</strong></p>
 <p><strong>3. GPSモジュール</strong></p>
 <p><strong>4. 外部アンテナ ポート</strong></p>
@@ -2712,7 +2744,7 @@
 <p>設定が完了したら、OKボタンをクリックして新しい設定を保存してください。</p>
 <p><strong>Tools -&gt; Board</strong> メニューからボードマネージャー（Boards Manager）を開きます。</p>
 <p>Typeドロップダウンメニューから「All」を選択し、上部の検索バーに「longan」と入力してください。入力中にはLongan RP2040 Boardsパッケージが表示されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
+<p><img alt="OBD-II CAN バス GPS 開発キット — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>Longan LabsのLongan RP2040 Boardsをクリックし、その後Installボタンをクリックしてください。</p>
 <p>インストール後、ボードマネージャーのウィンドウを閉じます。</p>
 <h2 id="assembly-and-hardware-connection"><em><strong>組立およびハードウェア接続</strong></em><a class="headerlink" href="#assembly-and-hardware-connection" title="パーマリンク">¶</a></h2>
@@ -2721,13 +2753,13 @@
 <p>開発ボードを受け取った際に組み立てられます。分解した場合、以下の手順に従って再組み立てることができます。</p>
 <p><em>ステップ1.</em><br/>
 各部品を確認してください。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
 <p><em>ステップ2。</em><br/>
 ベースボードを下方のハウジングに取り付けます。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
 <p><em>ステップ3。</em><br/>
 GPSボードをベースボードに挿入してください。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
 <div class="admonition attention">
 <p class="admonition-title">注意</p>
 <div class="codehilite"><pre><span></span><code>When inserting the GPS board, be careful to align the white triangles of the GPS and Base boards.
@@ -2735,12 +2767,12 @@ GPSボードをベースボードに挿入してください。</p>
 </div>
 <p><em>ステップ4.</em><br/>
 トップカバーを閉じ、ネジで固定します。</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>車両データの読み取り</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="パーマリンク">¶</a></h2>
 <p>このキットを使って車両からのデータを取得できます。ここでは車両の速度を例に取ります。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>開発ボードに以下のコードをアップロードし、シリアルモニタをオープンしてください。これにより、現在の車の速度を取得できます。</p>
 <p><div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp_can.h"</span>
@@ -2874,7 +2906,7 @@ PIDで他のデータを取得したい場合は、上記の例を参照し、�
 <span class="c1">// END FILE</span>
 </code></pre></div>
 <p>シリアルモニタを開いてください </p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <h2 id="can-bus-usage">CANバスの使用方法<a class="headerlink" href="#can-bus-usage" title="パーマリンク">¶</a></h2>
 <hr/>
 <h3 id="arduino-code"><em><strong>Arduino コード</strong></em><a class="headerlink" href="#arduino-code" title="パーマリンク">¶</a></h3>

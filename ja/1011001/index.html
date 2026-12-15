@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="温度センサーカード — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="温度センサーカード (1011001) · 生産終了 — I2C アドレスを確認し、Carduino で LM75A の温度を読み取ります。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>温度センサーカード · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>温度センサーカード (1011001) · LM75A - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1011001/">
+    <meta property="og:title" content="温度センサーカード (1011001) · LM75A">
+    <meta property="og:description" content="温度センサーカード (1011001) · 生産終了 — I2C アドレスを確認し、Carduino で LM75A の温度を読み取ります。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="温度センサーカード (1011001) · LM75A">
+    <meta name="twitter:description" content="温度センサーカード (1011001) · 生産終了 — I2C アドレスを確認し、Carduino で LM75A の温度を読み取ります。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011001", "name": "\u6e29\u5ea6\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9"}, "description": "\u6e29\u5ea6\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9 (1011001) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 I2C \u30a2\u30c9\u30ec\u30b9\u3092\u78ba\u8a8d\u3057\u3001Carduino \u3067 LM75A \u306e\u6e29\u5ea6\u3092\u8aad\u307f\u53d6\u308a\u307e\u3059\u3002", "headline": "\u6e29\u5ea6\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9 (1011001) \u00b7 LM75A", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1011001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#cards", "name": "Cards \u30b7\u30ea\u30fc\u30ba", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1011001/", "name": "\u6e29\u5ea6\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9", "position": 3}]}}, "name": "\u6e29\u5ea6\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1011001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              温度センサーカード · 製品ガイド
+              温度センサーカード
             
           </span>
         </div>
@@ -2263,11 +2276,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards シリーズ</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">温度センサーカード</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1011001/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2282,7 +2314,7 @@
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
+<p><img alt="温度センサーカード" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
 <p>温度センサーカードには LM75A を搭載しています。内蔵のバンドギャップ温度センサーとシグマデルタ A/D 変換により温度をデジタル値に変換し、二線式 I2C バスに対応します。カードの表面には次の部品があります。</p>
 <ul>
 <li>LM75A デジタル温度センサー</li>
@@ -2301,7 +2333,7 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C アドレス</strong></em><a class="headerlink" href="#i2c-address" title="パーマリンク">¶</a></h2>
 <p>工場出荷時の温度カードは、0x01のI2Cアドレスをデフォルトで設定します。 工場出荷時のデフォルトI2Cアドレスはカードの裏面に印刷されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
+<p><img alt="温度センサーカード — I2C アドレス" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>ピン</strong></em><a class="headerlink" href="#pins" title="パーマリンク">¶</a></h2>
 <p>カードエッジコネクタには片面に 15 個ずつ、合計 30 個の金めっき接点があります。</p>
 <p>Temperature card の表面にある白い矢印はピン #1 を示します。端子には 1、15、29 の番号が印刷されています。右から左へ 1 から奇数順に数えます。原文にある番号の例は 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29 です。</p>
@@ -2320,7 +2352,7 @@
 </ul>
 <h3 id="i2c-bus-and-uart-test-point"><em><strong>I2CバスおよびUARTテストポイント</strong></em><a class="headerlink" href="#i2c-bus-and-uart-test-point" title="パーマリンク">¶</a></h3>
 <p>I2Cバステストポイントにヘッダー(ストレート、0.1)ピン間隔を遮断できます。 The I2C bus requires two wires to communicate with the device, a serial data line (SDA)およびシリアルクロックライン()SCL). I2Cインターフェースにはない追加RX、TX、VCC、GNDがあります。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
 <h2 id="how-to-use"><em><strong>使い方</strong></em><a class="headerlink" href="#how-to-use" title="パーマリンク">¶</a></h2>
 <p>Temperature card は、以下の Longan 基板のカードエッジコネクタに挿入できます。</p>
 <ul>
@@ -2349,7 +2381,7 @@
 </ul>
 <h3 id="reading-temperature"><em><strong>読書温度</strong></em><a class="headerlink" href="#reading-temperature" title="パーマリンク">¶</a></h3>
 <p>サンプルコードは、<strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>上でクリックすることでArduino IDEにロードできる。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
 <p>ReadSensorスケッチを例から読み込むのが難しい場合は、以下のコードをArduinoエディタにコピーして貼り付けてください。</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2428,20 +2460,20 @@ float getValue(int s)
 </code></pre></div>
 <p>Type-C USBケーブルをCarduinoのUSB接続端子に接続し、もう一方の端子をコンピュータに接続します。</p>
 <p>次に、Arduino IDEにCarduinoを使用させるように指示してください。これを行うには、「Longen AVR Boards」の下にある<strong>Tools &gt; Board &gt; Carduino 32U4</strong>をクリックしてください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
 <p>その後、<strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong> に適切なポートを選択してください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
 <p>次に、<strong>Sketch &gt; Upload</strong> をクリックしてプログラムをアップロードします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
 <p>スケッチをCarduinoにコンパイルし、アップロードするには、ある程度の時間がかかります</p>
 <p>アップロード後、<strong>Tools &gt; Serial Monitor</strong> をクリックしてシリアルモニタをオープンします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
 <p>シリアルモニターで 115200 ボーを選択します。任意の数字または文字（例 1）を入力し、<strong>Send</strong> をクリックします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
 <p>まず、I2Cアドレス、デバイスID、センサー数、名前、SKU、バージョンなどの温度カードのデバイス情報を出力します。 温度を継続的に出力します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
+<p><img alt="温度センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
 <p>ATmega 168Pモジュールの青いLEDは、CarduinoがI2C通信プロトコルを使って温度を読み取る際、急速かつ連続的に点滅する。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
 
 
 

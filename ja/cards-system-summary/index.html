@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Cards システムの概要 — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="Cards システムの概要 · 生産終了 — Longan Cards のカードとベースボードを比較し、電源、I2C、SPI、UART のピンを確認できます。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Cards システムの概要 · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>Cards システムの概要 · I2C · SPI · UART - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/cards-system-summary/">
+    <meta property="og:title" content="Cards システムの概要 · I2C · SPI · UART">
+    <meta property="og:description" content="Cards システムの概要 · 生産終了 — Longan Cards のカードとベースボードを比較し、電源、I2C、SPI、UART のピンを確認できます。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cards システムの概要 · I2C · SPI · UART">
+    <meta name="twitter:description" content="Cards システムの概要 · 生産終了 — Longan Cards のカードとベースボードを比較し、電源、I2C、SPI、UART のピンを確認できます。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "Cards \u30b7\u30b9\u30c6\u30e0\u306e\u6982\u8981"}, "description": "Cards \u30b7\u30b9\u30c6\u30e0\u306e\u6982\u8981 \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 Longan Cards \u306e\u30ab\u30fc\u30c9\u3068\u30d9\u30fc\u30b9\u30dc\u30fc\u30c9\u3092\u6bd4\u8f03\u3057\u3001\u96fb\u6e90\u3001I2C\u3001SPI\u3001UART \u306e\u30d4\u30f3\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002", "headline": "Cards \u30b7\u30b9\u30c6\u30e0\u306e\u6982\u8981 \u00b7 I2C \u00b7 SPI \u00b7 UART", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/cards-system-summary/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#cards", "name": "Cards \u30b7\u30ea\u30fc\u30ba", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/cards-system-summary/", "name": "Cards \u30b7\u30b9\u30c6\u30e0\u306e\u6982\u8981", "position": 3}]}}, "name": "Cards \u30b7\u30b9\u30c6\u30e0\u306e\u6982\u8981", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/cards-system-summary/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Cards システムの概要 · 製品ガイド
+              Cards システムの概要
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards シリーズ</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Cards システムの概要</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../cards-system-summary/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png"/></p>
+<p><img alt="Cards システムの概要" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png"/></p>
 <p><strong>'Longan Cards'</strong>はLongan Labsが開発した独自のオープンソース開発プラットフォームです。プラグアンドプレイ型開発プラットフォームとして、Longanカードは短時間でさまざまなプロトタイプやアプリケーションを迅速に構築できます。Longanカードプラットフォームと遊びやすいArduinoライブラリや多くのサンプルコードが用意されています。</p>
 <blockquote>
 <p><strong><em>NOTE:</em></strong> Longan カードの多くは I2C 通信に対応しています。</p>
@@ -2327,7 +2359,7 @@
 <li>Pi Hap</li>
 </ul>
 <p>I2C通信プロトコルをサポートするすべてのカードには、バック側に記載された一意のファクトリーデフォルトI2Cアドレスがあります。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/i2c-address.png"/></p>
+<p><img alt="Cards システムの概要 — I2C アドレス" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/i2c-address.png"/></p>
 <h2 id="cards-and-boards"><em><strong>カードおよびボード</strong></em><a class="headerlink" href="#cards-and-boards" title="パーマリンク">¶</a></h2>
 <p>以下の表は各Longanカードのタイプ、I2Cアドレス、通信プロトコルを示しています。</p>
 <table>
@@ -2537,7 +2569,7 @@
 <p>Temperature card の表面にある白い矢印はピン #1 を示します。端子には 1、15、29 の番号が印刷されています。右から左へ 1 から奇数順に数えます。原文にある番号の例は 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29 です。</p>
 <p>Temperature card の裏面には端子番号 2、16、30 が印刷されています。左から右へ 2 から偶数順に数えます。順番は 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 です。</p>
 <p>各Longanカードのゴールドフィンガーは、以下の図に示したピンのすべてまたは一部を露出しています</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/pins.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/pins.png"/></p>
 <h3 id="gpio-pins"><em><strong>GPIOピン</strong></em><a class="headerlink" href="#gpio-pins" title="パーマリンク">¶</a></h3>
 <p>こののはCarduino用の汎用入出力ピンセットです。GPIOはデジタル、アナログ、I2C、SPI、UARTピンを含みます。ほとんどのピンはPWM出力が可能です。また、すべてのピンはインタラプトピンとして使用できます。</p>
 <ul>
@@ -2585,7 +2617,7 @@
 <li>Pi Hap</li>
 </ul>
 <p>プラグインする際、カードに印刷された白い矢印は、ボードの端子スロット近くの白い矢印に向けられるべきです。プラグイン後、ボードのI2Cバスラインを通じてCarduinoと通信し、またボードの共通電源バスに接続されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/1016007-AAA-battery-card-switch-on.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/1016007-AAA-battery-card-switch-on.jpg"/></p>
 <h2 id="i2c-in-depth"><em><strong>I2Cの詳細</strong></em><a class="headerlink" href="#i2c-in-depth" title="パーマリンク">¶</a></h2>
 <p>Longanカード(すべてのセンサー、アクチュエータ、通信カード)の一部は、Carduinoと通信するためにI2Cインターフェイスを使用します。 読み取り/書き込みデータにI2Cを使用し、同じI2Cレジスタを共有します。 これにより、すべてのセンサーカードからデータを読み込むために単一のコードを使うことができます。 続いて、ロングランカードの典型的なI2Cレジスタマップが表示されます。</p>
 <table>

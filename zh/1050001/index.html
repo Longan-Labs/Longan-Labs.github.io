@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Squama Ethernet — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="Squama Ethernet (1050001) · 已停产 — 安装 Arduino Ethernet 库，运行 W5500 Web 服务器示例。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Squama Ethernet · 产品指南 - Longan Docs</title>
-      
-    
+  <title>Squama Ethernet (1050001) · W5500 网络服务器 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1050001/">
+    <meta property="og:title" content="Squama Ethernet (1050001) · W5500 网络服务器">
+    <meta property="og:description" content="Squama Ethernet (1050001) · 已停产 — 安装 Arduino Ethernet 库，运行 W5500 Web 服务器示例。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Squama Ethernet (1050001) · W5500 网络服务器">
+    <meta name="twitter:description" content="Squama Ethernet (1050001) · 已停产 — 安装 Arduino Ethernet 库，运行 W5500 Web 服务器示例。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1050001", "name": "Squama Ethernet"}, "description": "Squama Ethernet (1050001) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u5b89\u88c5 Arduino Ethernet \u5e93\uff0c\u8fd0\u884c W5500 Web \u670d\u52a1\u5668\u793a\u4f8b\u3002", "headline": "Squama Ethernet (1050001) \u00b7 W5500 \u7f51\u7edc\u670d\u52a1\u5668", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1050001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1050001/", "name": "Squama Ethernet", "position": 3}]}}, "name": "Squama Ethernet", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1050001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Squama Ethernet · 产品指南
+              Squama Ethernet
             
           </span>
         </div>
@@ -2417,11 +2430,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Squama Ethernet</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1050001/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2437,7 +2469,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg"/></a></p>
+<p><a href=""><img alt="Squama Ethernet" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg"/></a></p>
 <p>Squama 是一系列产品。这一系列产品有标准外观，一般尺寸为 62x30mm. 该系列集成了一个 MCU 和外围功能，具有通信功能，适合与 IOT 相关的应用。</p>
 <p>Squama Ethernet 是 Squama 系列中的首款产品。Squama Ethernet 集成了基于 <strong>Cortex M0+ 单倍体</strong> 的高性能微控制器和一个以太网控制芯片 <strong>W5500</strong>，用户可利用它开发以太网应用。</p>
 <p><strong>WS2812 LED</strong> 和用户按钮也集成在板子上，可方便一些交互。更重要的是，Squama Ethernet 支持 <strong>PoE</strong>（以太网供电），使布线更简洁。仅需一根网线即可完成信号传输和供电。</p>
@@ -2482,9 +2514,9 @@
 <li>5针引脚（公头和母头）</li>
 <li>8针引脚（公头和母头）</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/partlist.jpg"/></p>
+<p><img alt="Squama Ethernet — 配件清单" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/partlist.jpg"/></p>
 <h3 id="hardware-overview_1">硬件概览<a class="headerlink" href="#hardware-overview_1" title="永久链接">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/hw.jpg"/></p>
+<p><img alt="Squama Ethernet — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/hw.jpg"/></p>
 <p><strong>1. LED 指标:</strong> </p>
 <ul>
 <li>R：复位（红色）</li>
@@ -2503,7 +2535,7 @@
 <p><strong>B. 重置按钮</strong></p>
 <p><strong>C. ATSAMD21G18 芯片</strong></p>
 <h3 id="pin-output">引脚输出<a class="headerlink" href="#pin-output" title="永久链接">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/pinout.png"/></p>
+<p><img alt="Squama Ethernet — 引脚定义" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/pinout.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注意</p>
 <p>RX/TX 在代码中使用 Serial1</p>
@@ -2516,22 +2548,22 @@
 <div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/Longan-Labs/Longan-SAMD-Boards/master/package_longan_m0_boards_index.json
 </code></pre></div>
 <p>输入longan以安装最新的Longan SAMD开发板</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
+<p><img alt="Squama Ethernet — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
 <p>然后你可以选择Squama以太网板，</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ide.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ide.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="install-ethernet-library">安装 Ethernet 库<a class="headerlink" href="#install-ethernet-library" title="永久链接">¶</a></h3>
 <p><a href="https://github.com/arduino-libraries/Ethernet">Arduino Ethernet 库</a> 与 Squama Ethernet dev board 兼容良好。</p>
 <p>我们先来安装库，打开你的 Arduino IDE，Sketch &gt; Include Library &gt; Manage Libraries...</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
 <p>输入以太网，您将找到该库，请确保您运行的是V2.0.0或更高版本。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
 <h3 id="connect-cable">连接线缆<a class="headerlink" href="#connect-cable" title="永久链接">¶</a></h3>
 <p>这里需要一根网线和一根TypeC线。将Squama Ethernet Dev Board通过网线连接到路由器，通过TypeC线连接到计算机。</p>
 <h3 id="run-example-code-webserver">运行示例代码( WebServer)<a class="headerlink" href="#run-example-code-webserver" title="永久链接">¶</a></h3>
 <p>我们以 WebServer 为例。 首先打开 WebServer 的代码。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
 <p>代码中的一些部分可能需要修改。如果您的路由器限制了MAC地址到互联网，那么就需要修改MAC地址。并且代码第28行的IPAddress需要修改为与您的网关地址相同的网段。我的网关地址是192.168.31.1，因此我将我的IPAddress改为192.168.31.177。如果您使用的是Windows操作系统电脑，可以通过win+R &gt; cmd &gt; ipconfig获取您的网关地址。</p>
 <div class="highlight"><pre><span></span><code><span class="c1">// Enter a MAC address and IP address for your controller below.</span>
 <span class="c1">// The IP address will be dependent on your local network:</span>
@@ -2541,9 +2573,9 @@
 <span class="nf">IPAddress</span><span class="w"> </span><span class="nf">ip</span><span class="p">(</span><span class="mi">192</span><span class="p">,</span><span class="w"> </span><span class="mi">168</span><span class="p">,</span><span class="w"> </span><span class="mi">31</span><span class="p">,</span><span class="w"> </span><span class="mi">177</span><span class="p">);</span>
 </code></pre></div>
 <p>代码上传成功后，打开串口监视器。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
 <p>打开网页浏览器并输入串口监视器上显示的地址，即可获取Squama Ethernet发送的数据。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
 <p>该库还包含许多实用示例，包括以下内容，此处不再详细介绍。</p>
 <ul>
 <li>AdvancedChatServer</li>
@@ -2562,7 +2594,7 @@
 <h3 id="use-the-ws2812b-on-the-board">使用板上的 WS2812B<a class="headerlink" href="#use-the-ws2812b-on-the-board" title="永久链接">¶</a></h3>
 <p>我们已经将库添加到示例中。</p>
 <p>在 Arduino IDE 中选择 File &gt; Examples &gt; Adafruit DMA neopixel library &gt; strandtest 来打开示例。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
 <h3 id="use-the-usr-button-on-the-board">使用板上的USR按钮<a class="headerlink" href="#use-the-usr-button-on-the-board" title="永久链接">¶</a></h3>
 <div class="highlight"><pre><span></span><code><span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinBtn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">11</span><span class="p">;</span>
 <span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinLed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">13</span><span class="p">;</span>

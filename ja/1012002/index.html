@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="ブザーカード — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="ブザーカード (1012002) · 生産終了 — BUZ_CARD と BUZ_MCU の違い、Carduino で音を鳴らす方法を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>ブザーカード · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>ブザーカード (1012002) · Carduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1012002/">
+    <meta property="og:title" content="ブザーカード (1012002) · Carduino">
+    <meta property="og:description" content="ブザーカード (1012002) · 生産終了 — BUZ_CARD と BUZ_MCU の違い、Carduino で音を鳴らす方法を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ブザーカード (1012002) · Carduino">
+    <meta name="twitter:description" content="ブザーカード (1012002) · 生産終了 — BUZ_CARD と BUZ_MCU の違い、Carduino で音を鳴らす方法を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1012002", "name": "\u30d6\u30b6\u30fc\u30ab\u30fc\u30c9"}, "description": "\u30d6\u30b6\u30fc\u30ab\u30fc\u30c9 (1012002) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 BUZ_CARD \u3068 BUZ_MCU \u306e\u9055\u3044\u3001Carduino \u3067\u97f3\u3092\u9cf4\u3089\u3059\u65b9\u6cd5\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "\u30d6\u30b6\u30fc\u30ab\u30fc\u30c9 (1012002) \u00b7 Carduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1012002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#cards", "name": "Cards \u30b7\u30ea\u30fc\u30ba", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1012002/", "name": "\u30d6\u30b6\u30fc\u30ab\u30fc\u30c9", "position": 3}]}}, "name": "\u30d6\u30b6\u30fc\u30ab\u30fc\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1012002/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              ブザーカード · 製品ガイド
+              ブザーカード
             
           </span>
         </div>
@@ -2297,11 +2310,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards シリーズ</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">ブザーカード</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1012002/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2316,7 +2348,7 @@
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png"/></p>
+<p><img alt="ブザーカード" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png"/></p>
 <p>バザーカードは、音や音楽をしたり、何か面白いときに警告したりすることができます。 カードのブザーカードは、Carduino上の単一のI/Oピンを使用することで動作します。</p>
 <h2 id="specifications"><em><strong>仕様</strong></em><a class="headerlink" href="#specifications" title="パーマリンク">¶</a></h2>
 <ul>
@@ -2346,17 +2378,17 @@
 </ul>
 <h3 id="buz_card-mode"><em><strong>BUZ_CARDモード</strong></em><a class="headerlink" href="#buz_card-mode" title="パーマリンク">¶</a></h3>
 <p>BUZ_CARDモードでは、ブザー基板をCarduinoのピン11で制御できます。これはArduino Leonardoのデジタルピン5と同等です。このモードを有効にするには、ブザー基板のスイッチをGAME BOARD位置に滑動してください。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png"/></p>
 <p>次の図では、BUZ_CARD モードを詳細に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png"/></p>
 <p>スイッチをGAME BOARD位置に滑らせると、BUZとBUZ_CARDが接続されます。また、BUZ_CARDはCarduinoピン11（Arduino Leonardoのデジタルピン5、これはPWMピンです）に接続されます。スケッチを書く際には、デジタルピン5を出力として初期化してください。</p>
 <h3 id="buz_mcu-mode"><em><strong>BUZ_MCUモード</strong></em><a class="headerlink" href="#buz_mcu-mode" title="パーマリンク">¶</a></h3>
 <p>BUZ_MCUモードでは、ブザーをATmega 168P（Arduino Miniのデジタルピン9）に接続し、CarduinoをブザーカードとI2C通信プロトコルを使って通信できるようにします。ブザーカードのスイッチをNORMAL位置に切り替えます。 </p>
 <p>次の図では、BUZ_MCUモードを詳細に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png"/></p>
 <p>スイッチをNORMAL位置に滑らせると、BUZとBUZ_MCUが接続されます。また、BUZ_MCUはATmega 168P（Arduino Miniのデジタルピン9、これはPWMピンです）に接続されます。</p>
 <p>ブザーカードのI2Cアドレス（0x42）は、カードの裏面に記載されている。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png"/></p>
 <h2 id="how-to-use"><em><strong>使い方</strong></em><a class="headerlink" href="#how-to-use" title="パーマリンク">¶</a></h2>
 <p>Buzzer card は、以下の Longan 基板のカードエッジコネクタに挿入できます。</p>
 <ul>
@@ -2402,11 +2434,11 @@ void loop(){
 <p>Type-C USBケーブルをCarduinoのUSB接続端子に接続し、もう一方の端子をコンピュータに接続します。</p>
 <p>ブザー基板のスイッチをGAME BOARD位置に滑動してください。</p>
 <p>次に、Carduino を使用するArduino IDEに指示します。 これを行うには、 <strong>Tools &gt; Board &gt; Carduino 32U4</strong> とりどり <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png"/></p>
+<p><img alt="ブザーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png"/></p>
 <p>その後、<strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>の適切なポートを選択してください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png"/></p>
+<p><img alt="ブザーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png"/></p>
 <p>その後、<strong>Sketch &gt; Upload</strong>をクリックしてプログラムをアップロードします</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png"/></p>
+<p><img alt="ブザーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png"/></p>
 <p>Carduino へのコンパイルと書き込みには少し時間がかかります。完了するとブザーが 1000 Hz のビープ音を繰り返します。</p>
 
 

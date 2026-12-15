@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="1030011 · 产品指南 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="Serial CAN Lite (1030011) — 对比 STM8S Lite 版和标准版，通过 AT 指令设置 CAN 速率、掩码和过滤器。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -22,10 +22,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>1030011 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>Serial CAN Lite (1030011) · AT 指令 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -67,6 +65,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030011/">
+    <meta property="og:title" content="Serial CAN Lite (1030011) · AT 指令">
+    <meta property="og:description" content="Serial CAN Lite (1030011) — 对比 STM8S Lite 版和标准版，通过 AT 指令设置 CAN 速率、掩码和过滤器。">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Serial CAN Lite (1030011) · AT 指令">
+    <meta name="twitter:description" content="Serial CAN Lite (1030011) — 对比 STM8S Lite 版和标准版，通过 AT 指令设置 CAN 速率、掩码和过滤器。">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030011", "name": "Serial CAN Lite"}, "description": "Serial CAN Lite (1030011) \u2014 \u5bf9\u6bd4 STM8S Lite \u7248\u548c\u6807\u51c6\u7248\uff0c\u901a\u8fc7 AT \u6307\u4ee4\u8bbe\u7f6e CAN \u901f\u7387\u3001\u63a9\u7801\u548c\u8fc7\u6ee4\u5668\u3002", "headline": "Serial CAN Lite (1030011) \u00b7 AT \u6307\u4ee4", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030011/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030011/", "name": "Serial CAN Lite", "position": 2}]}}, "name": "Serial CAN Lite", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030011/"}</script>
   
   
     
@@ -142,7 +152,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1030011 · 产品指南
+              Serial CAN Lite
             
           </span>
         </div>
@@ -2175,22 +2185,36 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Serial CAN Lite</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030011/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
 
 
 
-  <h1>1030011 · 产品指南</h1>
+  <h1>Serial CAN Lite</h1>
 
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="串口 CAN 总线模块" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>串行CAN Lite模块为您的Arduino或其他MCU提供了与CAN总线通信的能力，例如破解您的车辆。CAN总线是一种常见的工业总线，因其传输距离远、通信速度适中且可靠性高而被广泛使用。 </p>
 <p>该串行 CAN 总线模块基于 <strong>MCP2551</strong> 和 <strong>MCP2515</strong>，可提供最高 <strong>1Mb/s</strong> 的传输速度。</p>
 <p>这个模块是更便宜的版本 <a href="https://www.longan-labs.cc/1030001.html">串口 CAN 总线模块</a>,区别在于机上 MCU. 用户更便宜 <strong>STM8S</strong> MCU while there's Atmega168PA in the Serial CAN Bus Module. The 2 modules shares the same AT command and usage.</p>
@@ -2306,7 +2330,7 @@
 </div>
 <h2 id="partlist"><em><strong>配件清单</strong></em><a class="headerlink" href="#partlist" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Serial CAN Lite — 配件清单" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -2323,7 +2347,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Serial CAN Lite — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4针2.0mm Grove连接器</li>
 <li>电源和状态指示灯</li>
@@ -2335,7 +2359,7 @@
 <hr/>
 <p>该模块大部分时间在 5V 工作。如果你想在 3.3V IO 工作，请尝试:</p>
 <p>背面有一个跳线焊盘，请用电烙铁将两端焊接连通。VCC 必须接 5V。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h2 id="at-command"><em><strong>AT命令</strong></em><a class="headerlink" href="#at-command" title="永久链接">¶</a></h2>
 <hr/>
 <p>仅使用几个AT命令即可实现该串行CAN总线模块的全部功能。</p>

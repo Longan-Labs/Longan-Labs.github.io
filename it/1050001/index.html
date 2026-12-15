@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Squama Ethernet — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="Squama Ethernet (1050001) · Fuori produzione — Installa la libreria Ethernet di Arduino ed esegui l’esempio di server web W5500.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Squama Ethernet · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>Squama Ethernet (1050001) · Server web W5500 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/1050001/">
+    <meta property="og:title" content="Squama Ethernet (1050001) · Server web W5500">
+    <meta property="og:description" content="Squama Ethernet (1050001) · Fuori produzione — Installa la libreria Ethernet di Arduino ed esegui l’esempio di server web W5500.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Squama Ethernet (1050001) · Server web W5500">
+    <meta name="twitter:description" content="Squama Ethernet (1050001) · Fuori produzione — Installa la libreria Ethernet di Arduino ed esegui l’esempio di server web W5500.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1050001", "name": "Squama Ethernet"}, "description": "Squama Ethernet (1050001) \u00b7 Fuori produzione \u2014 Installa la libreria Ethernet di Arduino ed esegui l\u2019esempio di server web W5500.", "headline": "Squama Ethernet (1050001) \u00b7 Server web W5500", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/1050001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#electronics", "name": "Elettronica", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/1050001/", "name": "Squama Ethernet", "position": 3}]}}, "name": "Squama Ethernet", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/1050001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Squama Ethernet · Guide dei prodotti
+              Squama Ethernet
             
           </span>
         </div>
@@ -2417,11 +2430,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Elettronica</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Squama Ethernet</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../1050001/" data-lang-link="en">Originale inglese</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2437,7 +2469,7 @@
 </div>
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg"/></a></p>
+<p><a href=""><img alt="Squama Ethernet" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/main.jpg"/></a></p>
 <p>Squama è una serie di prodotti. Questa serie di prodotti ha un aspetto standard, con una dimensione generale di 62x30mm. La serie integra un MCU e periferiche con funzione di comunicazione, che è adatto per applicazioni IoT correlate.</p>
 <p>Squama Ethernet è il primo prodotto della serie Squama. Squama Ethernet integra un microcontrollore ad alte prestazioni basato su <strong>Cortex M0+</strong> e un chip di controllo Ethernet <strong>W5500</strong>, che può essere utilizzato dagli utenti per sviluppare applicazioni Ethernet.</p>
 <p><strong>WS2812 LED</strong> e i pulsanti utente sono anche integrati sulla scheda, il che può facilitare alcune interazioni. Più importante, Squama Ethernet supporta <strong>PoE</strong> (Power Over Ethernet), il che rende la connessione più semplice. Basta un cavo di rete per completare la trasmissione dei segnali e l'alimentazione.</p>
@@ -2482,9 +2514,9 @@
 <li>5pin header (maschio e femmina)</li>
 <li>8pin header (maschio e femmina)</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/partlist.jpg"/></p>
+<p><img alt="Squama Ethernet — Elenco dei componenti" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/partlist.jpg"/></p>
 <h3 id="hardware-overview_1">Panoramica hardware<a class="headerlink" href="#hardware-overview_1" title="Link permanente">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/hw.jpg"/></p>
+<p><img alt="Squama Ethernet — Panoramica hardware" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/hw.jpg"/></p>
 <p><strong>1. Indicatori LED:</strong> </p>
 <ul>
 <li>R: Reset (rosso)</li>
@@ -2503,7 +2535,7 @@
 <p><strong>B. Pulsante di reset</strong></p>
 <p><strong>C. chip ATSAMD21G18</strong></p>
 <h3 id="pin-output">PIN DI USCITA<a class="headerlink" href="#pin-output" title="Link permanente">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/pinout.png"/></p>
+<p><img alt="Squama Ethernet — Piedinatura" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/pinout.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Nota</p>
 <p>Il RX/TX usa Serial1 nel codice</p>
@@ -2516,22 +2548,22 @@
 <div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/Longan-Labs/Longan-SAMD-Boards/master/package_longan_m0_boards_index.json
 </code></pre></div>
 <p>Inserisci longan per installare la nuova scheda Longan SAMD</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
+<p><img alt="Squama Ethernet — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
 <p>Poi è possibile selezionare la scheda Squama Ethernet,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ide.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ide.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="Link permanente">¶</a></h2>
 <hr/>
 <h3 id="install-ethernet-library">Installa la libreria Ethernet<a class="headerlink" href="#install-ethernet-library" title="Link permanente">¶</a></h3>
 <p>Il <a href="https://github.com/arduino-libraries/Ethernet">Libreria Arduino Ethernet</a> funziona bene con il board di sviluppo Squama Ethernet.</p>
 <p>Iniziamo col installare la libreria: apri l'IDE Arduino, Sketch &gt; Includi Libreria &gt; Gestisci Librerie...</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
 <p>Input ethernet, troverai la libreria, assicurati di essere in versione V2.0.0 o successiva</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
 <h3 id="connect-cable">Collegamento cavo<a class="headerlink" href="#connect-cable" title="Link permanente">¶</a></h3>
 <p>Qui hai bisogno di un cavo di rete e di un cavo Type-C. Collega il board di sviluppo Ethernet Squama al router tramite il cavo di rete e al computer tramite il cavo Type-C</p>
 <h3 id="run-example-code-webserver">Esegui codice Esempio (WebServer)<a class="headerlink" href="#run-example-code-webserver" title="Link permanente">¶</a></h3>
 <p>Prendiamo WebServer come esempio. Prima aprire il codice di WebServer.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
 <p>Alcune parti del codice potrebbero necessitare di modifiche. Se il tuo router limita l'indirizzo MAC alla rete Internet, allora è necessario modificare l'indirizzo MAC. E l'indirizzo IPAddress sulla linea 28 del codice deve essere modificato per corrispondere allo stesso segmento dell'indirizzo gateway. Il mio indirizzo gateway è 192.168.31.1, quindi ho modificato il mio IPAddress a 192.168.31.177. Se utilizzi un computer con sistema operativo Windows, puoi ottenere l'indirizzo gateway attraverso win+R &gt; cmd &gt; ipconfig.</p>
 <div class="highlight"><pre><span></span><code><span class="c1">// Enter a MAC address and IP address for your controller below.</span>
 <span class="c1">// The IP address will be dependent on your local network:</span>
@@ -2541,9 +2573,9 @@
 <span class="nf">IPAddress</span><span class="w"> </span><span class="nf">ip</span><span class="p">(</span><span class="mi">192</span><span class="p">,</span><span class="w"> </span><span class="mi">168</span><span class="p">,</span><span class="w"> </span><span class="mi">31</span><span class="p">,</span><span class="w"> </span><span class="mi">177</span><span class="p">);</span>
 </code></pre></div>
 <p>Dopo il caricamento del codice, apri il Serial Monitor.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
 <p>Apri il browser web e inserisci l'indirizzo visualizzato sul Serial Monitor, così puoi ricevere i dati inviati da Squama Ethernet.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
 <p>La libreria contiene inoltre molti esempi pratici, tra cui i seguenti, non li illustreremo qui.</p>
 <ul>
 <li>AdvancedChatServer</li>
@@ -2562,7 +2594,7 @@
 <h3 id="use-the-ws2812b-on-the-board">Usare il WS2812B sul circuito stampato<a class="headerlink" href="#use-the-ws2812b-on-the-board" title="Link permanente">¶</a></h3>
 <p>Abbiamo già aggiunto la libreria agli esempi.</p>
 <p>In Arduino IDE apri l’esempio da File &gt; Examples &gt; Adafruit DMA neopixel library &gt; strandtest.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
 <h3 id="use-the-usr-button-on-the-board">Usare il pulsante USR sul circuito stampato<a class="headerlink" href="#use-the-usr-button-on-the-board" title="Link permanente">¶</a></h3>
 <div class="highlight"><pre><span></span><code><span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinBtn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">11</span><span class="p">;</span>
 <span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinLed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">13</span><span class="p">;</span>

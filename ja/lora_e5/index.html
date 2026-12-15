@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="LoRa E5 — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="LoRa-E5 CAN FD · 生産終了 — STM32CubeIDE での LoRaWAN サンプルのビルド、地域設定、CAN FD レジスターを解説します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>LoRa E5 · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>LoRa-E5 CAN FD · LoRaWAN の設定 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/lora_e5/">
+    <meta property="og:title" content="LoRa-E5 CAN FD · LoRaWAN の設定">
+    <meta property="og:description" content="LoRa-E5 CAN FD · 生産終了 — STM32CubeIDE での LoRaWAN サンプルのビルド、地域設定、CAN FD レジスターを解説します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LoRa-E5 CAN FD · LoRaWAN の設定">
+    <meta name="twitter:description" content="LoRa-E5 CAN FD · 生産終了 — STM32CubeIDE での LoRaWAN サンプルのビルド、地域設定、CAN FD レジスターを解説します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "LoRa-E5 CAN FD"}, "description": "LoRa-E5 CAN FD \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 STM32CubeIDE \u3067\u306e LoRaWAN \u30b5\u30f3\u30d7\u30eb\u306e\u30d3\u30eb\u30c9\u3001\u5730\u57df\u8a2d\u5b9a\u3001CAN FD \u30ec\u30b8\u30b9\u30bf\u30fc\u3092\u89e3\u8aac\u3057\u307e\u3059\u3002", "headline": "LoRa-E5 CAN FD \u00b7 LoRaWAN \u306e\u8a2d\u5b9a", "image": "https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/lora_e5/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#electronics", "name": "\u96fb\u5b50\u30e2\u30b8\u30e5\u30fc\u30eb", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/lora_e5/", "name": "LoRa-E5 CAN FD", "position": 3}]}}, "name": "LoRa-E5 CAN FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/lora_e5/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              LoRa E5 · 製品ガイド
+              LoRa E5
             
           </span>
         </div>
@@ -2695,13 +2708,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">電子モジュール</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">LoRa-E5 CAN FD</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../lora_e5/" data-lang-link="en">英語原文</a>
       
         <p>英語版の概要では受信感度が -116.5 dBm、仕様表では 116.5 dBm です。符号はモジュールのデータシートでご確認ください。</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2715,7 +2747,7 @@
 <p>この製品の通常生産は終了しました。引き続きご利用の方向けに本ガイドを公開しています。</p>
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
+<p><img alt="LoRa-E5 CAN FD" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
 <p>LoRa-E5 CAN FD開発キットは、<a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-p-4745.html">LoRa-E5 STM32WLE5JC</a>の高性能を活用し、CAN FDおよびRS485通信を実現するためのコンパクトな開発ツールセットです。簡単な防水ケースおよび太陽光充電インターフェースを提供しており、屋外に設置するセンサーノードを簡単に構築できます。</p>
 <p>LoRa-E5 Dev Board は、グローバル周波数帯で LoRaWAN プロトコルをサポートする LoRa-E5 STM32WLE5JC モジュールを内蔵したものです。LoRa-E5 のすべての GPIO を露出しており、RS-485、Grove、マレ/フェムールヘッダーなど、さまざまなデータプロトコルおよびインターフェースをサポートします。LoRa IoT プロジェクトの迅速なテストおよびプロトタイピングに最適です。</p>
 <p>LoRa-E5 Dev Board は LoRa-E5 STM32WLE5JC モジュールを搭載しています。原文ではこのモジュールを LoRa 無線と MCU を一体化した世界初のシングルチップ製品と説明し、モジュールについて FCC と CE の認証に言及しています。ARM Cortex-M4 コアと Semtech SX126X の無線技術を使用し、世界各地の周波数帯で LoRaWAN と LoRa、変調方式 (G)FSK、BPSK、(G)MSK、LoRa に対応しています。</p>
@@ -2750,7 +2782,7 @@
 </ul>
 <h2 id="harware-overview"><strong>ハードウェア概要</strong><a class="headerlink" href="#harware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
+<p><img alt="LoRa-E5 CAN FD — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
 <p>1 - 2x9 ヘッダー</p>
 <p>2 - SWDインターフェイス</p>
 <p>3 - タイプC USBのconnnector</p>
@@ -2871,7 +2903,7 @@
 <p><strong>ステップ3。</strong>で「AT」を送信してみてください。応答が表示されます</p>
 </li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
 <h4 id="12-basic-at-commands"><em><strong>1.2 コマンドのATの基本</strong></em><a class="headerlink" href="#12-basic-at-commands" title="パーマリンク">¶</a></h4>
 <ul>
 <li>
@@ -2930,15 +2962,15 @@
 <ul>
 <li>ステップ1: TTNウェブサイト<a href="https://www.thethingsnetwork.org">https://www.thethingsnetwork.org</a>にログインし、アカウントを作成し、「コンソール」にアクセスして、まず「APPLICATIONS」をクリックしてください</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
 <ul>
 <li>ステップ2:アプリケーションを追加する</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
 <ul>
 <li>Step3: コピーする <code>APPLICATION EUIS</code> デバイスを登録するボタンをクリックし、デバイスをデバイスに追加します TTN</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
 <ul>
 <li>
 <p>Step4: AT コマンドを送信する <code>AT+ID=DevEu</code>i でデバイスEUIを取得するには、ATコマンドを送信してください <code>AT+KEY=APPKEY,"11223344556677889900112233445566"</code> App Key を設定し、AT コマンドを送信 <code>AT+ID=AppEui,"APPLICATION EUIS you copy just now"</code> App EUI を設定するには、EUIs と Key をすべてのページに埋めて、デバイスを登録します。
@@ -2949,7 +2981,7 @@ Rx: +KEY: APPKEY 11223344556677889900112233445566
 Tx: AT+ID=AppEui,"70B3D57ED003F06A"
 Rx: +ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
 </code></pre></div>
-<img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
+<img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
 </li>
 <li>
 <p>ステップ5：TTNコンソールにLoRaWANゲートウェイを登録してください。<a href="https://wiki.seeedstudio.com/The-Things-Indoor-Gateway/#step-2-gateway-registration-on-ttn-console">The Things Indoor Gateway Wikiページ：The Things Indoor Gateway SenseCAPで始める</a>に示されている手順を参照してください。</p>
@@ -2986,7 +3018,7 @@ Rx: +JOIN: Start
 +JOIN: Done
 </code></pre></div>
 <p>シリアルコンソールに<code>+JOIN: Network joined</code>が表示された場合、おめでとうございます。あなたのデバイスはすでにTTNに接続されています！「概要」ページでデバイスの状態を確認できます。</p>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
 <ul>
 <li>ステップ7: TTNにデータを送信するために、次のATコマンドを入力します。</li>
 </ul>
@@ -3001,7 +3033,7 @@ Tx: AT+MSGHEX="00 11 22 33 44"
 Rx: +MSGHEX: Start
 +MSGHEX: Done
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
 <ul>
 <li>ステップ8：ATコマンドについての詳細は<a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">LoRa-E5 ATコマンド仕様</a>を参照してください</li>
 </ul>
@@ -3130,7 +3162,7 @@ Rx: +MSGHEX: Start
 <p><code>Build Debug</code>をクリックしてください。エラーが発生しないはずです</p>
 </li>
 </ul>
-<p><img alt="build" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
+<p><img alt="build" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
 <h4 id="24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region">2.4 デバイスEUI、アプリケーションEUI、アプリケーションKEY、およびLoRawan地域を変更<a class="headerlink" href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" title="パーマリンク">¶</a></h4>
 <ul>
 <li>是非ご確認下さい。 <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#13-connect-and-send-data-to-ttn">ガイドガイド</a> ここでは、TTNアプリケーションをセットアップし、アプリケーションEUIを取得し、マクロ定義にコピーします。 <code>LORAWAN_JOIN_EUI</code> in <code>LoRaWAN/App/se-identity.h</code> , たとえば, 私のアプリケーション EUI は <code>70 B3 D5 7E D0 03 F0 6A</code> :</li>
@@ -3157,7 +3189,7 @@ Rx: +MSGHEX: Start
 <span class="cm"> */</span>
 <span class="cp">#define LORAWAN_NWK_KEY                                    2B,7E,15,16,28,AE,D2,A6,AB,F7,15,88,09,CF,4F,3C</span>
 </code></pre></div>
-<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" src="../images/recovered/lora_e5-key.png"/></p>
+<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" loading="lazy" src="../images/recovered/lora_e5-key.png"/></p>
 <ul>
 <li>デフォルトの LoRaWAN リージョンは <code>EU868</code> で、<code>ACTIVE_REGION</code> のマクロ定義を <code>LoRaWAN/App/lora_app.h</code> に設定することで変更できます</li>
 </ul>
@@ -3167,19 +3199,19 @@ Rx: +MSGHEX: Start
 <span class="cm">/* Available: LORAMAC_REGION_AS923, LORAMAC_REGION_AU915, LORAMAC_REGION_EU868, LORAMAC_REGION_KR920, LORAMAC_REGION_IN865, LORAMAC_REGION_US915, LORAMAC_REGION_RU864 */</span>
 <span class="cp">#define ACTIVE_REGION                               LORAMAC_REGION_EU868</span>
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
 <ul>
 <li>変更後、<strong>例を再構築する</strong> を実行し、LoRa-E5にプログラムしてください。<code>STM32CubeProgrammer</code> を開き、PCにST-LINKを接続し、デバイスの<code>RESET Button</code> を保持した状態で、<code>Connect</code> をクリックして<code>RESET Button</code> を離してください：</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
 <ul>
 <li>読み出し保護が<code>AA</code>であることを確認してください。<code>BB</code>として表示されている場合は、<code>AA</code>を選択し<code>Apply</code>をクリックしてください</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
 <ul>
 <li>次に、<code>Erasing &amp; Programming</code>ページに移動し、Hexファイルのパス（私のパスは<code>E:\en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node\STM32CubeIDE\LoRaWAN_End_Node_Debug.hex</code>）を選択し、以下の画像のようにプログラミングオプションを設定した後、<code>Start Programming</code>をクリックしてください！ プログラミングが完了すると、</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
 <h4 id="25-connect-to-ttn">2.5 TTNに接続<a class="headerlink" href="#25-connect-to-ttn" title="パーマリンク">¶</a></h4>
 <ul>
 <li>LoRaWANゲートウェイとTTNが設定されている場合、LoRa-E5はリセット後に正常に参加します！参加確認パケットは30秒ごとにTTNに送信されます。参加が成功した場合、シリアルポートから以下のログが出力されます：</li>
@@ -3219,7 +3251,7 @@ MW_RADIO_VERSION:   V0.6.1
 
 ###### ========== MCPS-Confirm =============
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
 <ul>
 <li>おめでとうございます！LoRa-E5がLoRaWANネットワークに接続されています！素晴らしいLoRaWANエンドノードアプリケーションの開発を楽しみにしています！</li>
 </ul>
@@ -3237,7 +3269,7 @@ MW_RADIO_VERSION:   V0.6.1
 <li>Grove 3.3V 出力</li>
 </ul>
 <p>以下の回路図が示されている</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
 <ul>
 <li>CAN/485の3.3V電源を有効にするには、PA9をHIGHに設定してください</li>
 <li>Groveの3.3V電源を有効にするには、PB10をHIGHに設定してください</li>
@@ -3501,7 +3533,7 @@ MW_RADIO_VERSION:   V0.6.1
 <h2 id="tech-support"><em><strong>技術サポート</strong></em><a class="headerlink" href="#tech-support" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>技術的な問題については、私たちの<a href="http://forum.seeedstudio.com/">フォーラム</a>にご提出ください。</p>
-<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
+<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img loading="lazy" src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
 
 
 

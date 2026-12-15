@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed M4 — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="CANBed M4 (1030013) · Eingestellt — DB9-Belegung, Arduino-IDE-Einrichtung, SAME51G19A-Bootloader und CAN-FD-Beispiel nachschlagen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed M4 · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>CANBed M4 (1030013) · Bootloader einrichten - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1030013/">
+    <meta property="og:title" content="CANBed M4 (1030013) · Bootloader einrichten">
+    <meta property="og:description" content="CANBed M4 (1030013) · Eingestellt — DB9-Belegung, Arduino-IDE-Einrichtung, SAME51G19A-Bootloader und CAN-FD-Beispiel nachschlagen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed M4 (1030013) · Bootloader einrichten">
+    <meta name="twitter:description" content="CANBed M4 (1030013) · Eingestellt — DB9-Belegung, Arduino-IDE-Einrichtung, SAME51G19A-Bootloader und CAN-FD-Beispiel nachschlagen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030013", "name": "CANBed M4"}, "description": "CANBed M4 (1030013) \u00b7 Eingestellt \u2014 DB9-Belegung, Arduino-IDE-Einrichtung, SAME51G19A-Bootloader und CAN-FD-Beispiel nachschlagen.", "headline": "CANBed M4 (1030013) \u00b7 Bootloader einrichten", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1030013/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#can-bus", "name": "CAN-Bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1030013/", "name": "CANBed M4", "position": 3}]}}, "name": "CANBed M4", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1030013/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed M4 · Produkthandbücher
+              CANBed M4
             
           </span>
         </div>
@@ -2429,11 +2442,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN-Bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed M4</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1030013/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2449,7 +2481,7 @@
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030013.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030013.html"><img alt="CANBed M4" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png"/></a></p>
 <p>Der CAN-Bus ist ein häufig verwendeter industrieller Bus aufgrund seiner langen Reichweite, mittleren Kommunikationsgeschwindigkeit und hoher Zuverlässigkeit. Er ist üblicherweise in modernen Maschinen, wie beispielsweise einem Fahrzeugdiagnosebus, vorhanden. Dieser CANBed M4 ist das neueste Board der CANBed-Familie und verfügt über den MCU ATSAME51G19A und den CAN-Transceiver MCP2542FD, um die CAN-FD-Fähigkeit zu erreichen. </p>
 <p>Klicken Sie, um ein <a href="https://www.longan-labs.cc/2020011.html">DB9-auf-OBD-II-Kabel</a> zu erhalten.</p>
 <h3 id="canbed-family">CANBed-Familie<a class="headerlink" href="#canbed-family" title="Permanentlink">¶</a></h3>
@@ -2657,7 +2689,7 @@
 </div>
 <h2 id="features"><em><strong>Merkmale</strong></em><a class="headerlink" href="#features" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="CANBed M4 ICs" src="../images/recovered/1030013-Details_of_CANBed-13.jpg"/></p>
+<p><img alt="CANBed M4 ICs" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-13.jpg"/></p>
 <ul>
 <li>CAN-FD und CAN2.0</li>
 <li>ATSAME51G19A 32bit Cortex M4 Kern</li>
@@ -2717,7 +2749,7 @@
 <p class="admonition-title">Hinweis</p>
 <p>Angesichts der bequemen Transportierung und Kostenreduktion müssen einige Materialien manuell geschweißt werden. Wenn Sie kein Schweißgerät besitzen, können Sie auch unsere Ingenieure bitten, dies für Sie zu erledigen. Nachdem Sie eine Bestellung aufgeben, senden Sie eine E-Mail an info@longan-labs.</p>
 </div>
-<p><img alt="CANBed M4 kit" src="../images/recovered/1030013-Details_of_CANBed-08.jpg"/></p>
+<p><img alt="CANBed M4 kit" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-08.jpg"/></p>
 <ol>
 <li>CANBed M4 PCBA</li>
 <li>sub-D-Stecker</li>
@@ -2727,7 +2759,7 @@
 <li>3x3 2.54-Header x 1</li>
 </ol>
 <h3 id="pin-out">Pinbelegung<a class="headerlink" href="#pin-out" title="Permanentlink">¶</a></h3>
-<p><a href="../images/recovered/1030013-Details_of_CANBed-03.png"><img alt="CANBed M4 pinout" src="../images/recovered/1030013-Details_of_CANBed-03.png"/></a></p>
+<p><a href="../images/recovered/1030013-Details_of_CANBed-03.png"><img alt="CANBed M4 pinout" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-03.png"/></a></p>
 <p><strong>1.9x2 IO Pin OUT:</strong> </p>
 <p>Der IO von Atsame51 ist hier aufgeführt. </p>
 <p><strong>2.ATSAME51G19A:</strong></p>
@@ -2796,7 +2828,7 @@
 </tbody>
 </table>
 <p><strong>7. Schalter für den 120Ω-Abschlusswiderstand des CAN-Busses</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed M4 — CAN-Abschluss" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>Befindet sich die Platine an einem Ende des CAN-Busses, stellen Sie den Schalter auf 120Ω. Weitere Informationen zum CAN-Bus finden Sie in <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a>.</p>
 <p><strong>8. Grove-Stecker für UART</strong></p>
 <p><strong>9. Grove-Stecker für I2C</strong></p>
@@ -2860,9 +2892,9 @@
 </table>
 <p>Für OBD sind keine Änderungen an der Hardware nötig.</p>
 <p>Für CAN Open suchen Sie zunächst die unten abgebildeten Lötpads auf der Rückseite der Platine.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CANBed M4 — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>Standardmäßig sind die Lötpads auf der OBD-Seite verbunden. Trennen Sie die Verbindung auf der OBD-Seite mit einer Klinge und verbinden Sie die Pads auf der CAN Open-Seite mit dem Lötkolben.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
+<p><img alt="CANBed M4 — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started-with-arduino-ide"><em><strong>Erste Schritte mit der Arduino IDE</strong></em><a class="headerlink" href="#getting-started-with-arduino-ide" title="Permanentlink">¶</a></h2>
 <hr/>
 <h3 id="arduino-ide-setup"><em><strong>Arduino IDE einrichten</strong></em><a class="headerlink" href="#arduino-ide-setup" title="Permanentlink">¶</a></h3>
@@ -2905,15 +2937,15 @@
 <p>Öffnen Sie die J-Flash-Software und klicken Sie auf die Auswahl des MCU.</p>
 </li>
 </ol>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/1.png"/></p>
 <p>6. Finden von SAME51G19A</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/2.png"/></p>
 <p>7. Auf die Bootloader-Datei zeigen</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/3.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/3.png"/></p>
 <p>8. Schließen Sie die SWD-Schnittstelle an die Platine an. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/4.jpg"/></p>
 <p>9. Klicken Sie auf „Gerät programmieren“, wenn alles korrekt ist, haben Sie die Platine nun gespeichert. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/5.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/5.png"/></p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Permanentlink">¶</a></h2>
 <hr/>
 <div class="admonition tip">

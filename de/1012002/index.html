@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Summerkarte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="Summerkarte (1012002) · Eingestellt — BUZ_CARD und BUZ_MCU vergleichen und Töne mit Carduino abspielen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Summerkarte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>Summerkarte (1012002) · Carduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1012002/">
+    <meta property="og:title" content="Summerkarte (1012002) · Carduino">
+    <meta property="og:description" content="Summerkarte (1012002) · Eingestellt — BUZ_CARD und BUZ_MCU vergleichen und Töne mit Carduino abspielen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Summerkarte (1012002) · Carduino">
+    <meta name="twitter:description" content="Summerkarte (1012002) · Eingestellt — BUZ_CARD und BUZ_MCU vergleichen und Töne mit Carduino abspielen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1012002", "name": "Summerkarte"}, "description": "Summerkarte (1012002) \u00b7 Eingestellt \u2014 BUZ_CARD und BUZ_MCU vergleichen und T\u00f6ne mit Carduino abspielen.", "headline": "Summerkarte (1012002) \u00b7 Carduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1012002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1012002/", "name": "Summerkarte", "position": 3}]}}, "name": "Summerkarte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1012002/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Summerkarte · Produkthandbücher
+              Summerkarte
             
           </span>
         </div>
@@ -2297,11 +2310,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Summerkarte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1012002/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2316,7 +2348,7 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png"/></p>
+<p><img alt="Summerkarte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png"/></p>
 <p>Die Buzzer-Karte ermöglicht es, Geräusche und Musik zu erzeugen oder Warnungen bei interessanten Ereignissen auszustellen. Die Buzzer-Karte arbeitet mit einem einzigen I/O-Pin auf einer Carduino.</p>
 <h2 id="specifications"><em><strong>Technische Daten</strong></em><a class="headerlink" href="#specifications" title="Permanentlink">¶</a></h2>
 <ul>
@@ -2346,17 +2378,17 @@
 </ul>
 <h3 id="buz_card-mode"><em><strong>BUZ_CARD-Modus</strong></em><a class="headerlink" href="#buz_card-mode" title="Permanentlink">¶</a></h3>
 <p>Der BUZ_CARD-Modus ermöglicht es, Ihre Buzzer-Karte mit dem Carduino-Pin 11 zu steuern, der dem Arduino-Leonardo-Digitalpin 5 entspricht. Um diesen Modus zu aktivieren, müssen Sie den Schalter auf der Buzzer-Karte in die GAME BOARD-Stellung schalten. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png"/></p>
 <p>Die folgende Abbildung zeigt den Modus BUZ_CARD im Detail.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png"/></p>
 <p>Wenn Sie den Schalter in die GAME BOARD-Stellung schalten, verbinden sich BUZ und BUZ_CARD miteinander. Außerdem verbindet sich BUZ_CARD mit dem Carduino-Pin 11 (Arduino-Leonardo-Digitalpin 5, dieser ist auch ein PWM-Pin). Wenn Sie ein Sketch schreiben, initialisieren Sie den digitalen Pin 5 als Ausgang.</p>
 <h3 id="buz_mcu-mode"><em><strong>BUZ_MCU-Modus</strong></em><a class="headerlink" href="#buz_mcu-mode" title="Permanentlink">¶</a></h3>
 <p>BUZ_MCU-Modus verbindet den Lautsprecher mit dem ATmega 168P (Arduino Mini digitaler Pin 9) und ermöglicht es, Ihre Carduino-Platine, um die Buzzer-Karte über das I2C-Kommunikationsprotokoll zu steuern. Schalten Sie den Schalter auf der Buzzer-Karte in die NORMAL-Position. </p>
 <p>Die folgende Abbildung zeigt den Modus BUZ_MCU im Detail.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png"/></p>
 <p>Wenn Sie den Schalter in die NORMAL-Position schalten, verbinden sich BUZ und BUZ_MCU miteinander. Außerdem verbindet sich BUZ_MCU mit dem ATmega 168P (Arduino Mini digitaler Pin 9, dieser ist auch ein PWM-Pin).</p>
 <p>Die I2C-Adresse der Buzzer-Karte, die 0x42 ist, befindet sich auf der Rückseite der Karte.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png"/></p>
 <h2 id="how-to-use"><em><strong>Verwendung</strong></em><a class="headerlink" href="#how-to-use" title="Permanentlink">¶</a></h2>
 <p>Stecken Sie Buzzer card in den Kartensteckplatz einer der folgenden Longan-Platinen.</p>
 <ul>
@@ -2402,11 +2434,11 @@ void loop(){
 <p>Verbinden Sie den Type-C-USB-Kabel mit dem USB-Anschluss des Carduino und das andere Ende mit Ihrem Computer.</p>
 <p>Schalten Sie den Schalter auf der Buzzer-Karte in die GAME BOARD-Stellung.</p>
 <p>Als nächstes sagen Sie der Arduino IDE, dass sie die Carduino verwenden soll. Um dies zu tun, klicken <strong>Tools &gt; Board &gt; Carduino 32U4</strong> unter <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png"/></p>
+<p><img alt="Summerkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png"/></p>
 <p>Danach wählen Sie den richtigen Port in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong> aus.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png"/></p>
+<p><img alt="Summerkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png"/></p>
 <p>Laden Sie das Programm dann durch Klicken auf <strong>Sketch &gt; Upload</strong> hoch.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png"/></p>
+<p><img alt="Summerkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png"/></p>
 <p>Das Kompilieren und Hochladen auf den Carduino dauert einen Moment. Danach gibt der Summer wiederholt Signaltöne mit 1000 Hz aus.</p>
 
 

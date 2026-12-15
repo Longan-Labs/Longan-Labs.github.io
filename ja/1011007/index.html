@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="回転角センサーカード — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="回転角センサーカード (1011007) · 生産終了 — 回転式ポテンショメーターの読み取りとファームウェアの更新手順を解説します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>回転角センサーカード · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>回転角センサーカード (1011007) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1011007/">
+    <meta property="og:title" content="回転角センサーカード (1011007) · I2C">
+    <meta property="og:description" content="回転角センサーカード (1011007) · 生産終了 — 回転式ポテンショメーターの読み取りとファームウェアの更新手順を解説します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="回転角センサーカード (1011007) · I2C">
+    <meta name="twitter:description" content="回転角センサーカード (1011007) · 生産終了 — 回転式ポテンショメーターの読み取りとファームウェアの更新手順を解説します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011007", "name": "\u56de\u8ee2\u89d2\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9"}, "description": "\u56de\u8ee2\u89d2\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9 (1011007) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 \u56de\u8ee2\u5f0f\u30dd\u30c6\u30f3\u30b7\u30e7\u30e1\u30fc\u30bf\u30fc\u306e\u8aad\u307f\u53d6\u308a\u3068\u30d5\u30a1\u30fc\u30e0\u30a6\u30a7\u30a2\u306e\u66f4\u65b0\u624b\u9806\u3092\u89e3\u8aac\u3057\u307e\u3059\u3002", "headline": "\u56de\u8ee2\u89d2\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9 (1011007) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1011007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#cards", "name": "Cards \u30b7\u30ea\u30fc\u30ba", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1011007/", "name": "\u56de\u8ee2\u89d2\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9", "position": 3}]}}, "name": "\u56de\u8ee2\u89d2\u30bb\u30f3\u30b5\u30fc\u30ab\u30fc\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1011007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              回転角センサーカード · 製品ガイド
+              回転角センサーカード
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards シリーズ</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">回転角センサーカード</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1011007/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
+<p><img alt="回転角センサーカード" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
 <p>ロータリーアングルカードは0と1023とCarduinoでデジタル出力を生成します。 電位差計の角度範囲は、値の線形変化で300度です。 ロータリーアングルカードは、アナログの電位計読み取りを内部のADCコンバーターを使用してデジタルに変換します。 出力範囲は0-1023で、I2Cで読み込むことができます。</p>
 <h2 id="specifications"><em><strong>仕様</strong></em><a class="headerlink" href="#specifications" title="パーマリンク">¶</a></h2>
 <ul>
@@ -2315,10 +2347,10 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C アドレス</strong></em><a class="headerlink" href="#i2c-address" title="パーマリンク">¶</a></h2>
 <p>初期 I2C アドレス 0x07 はカード裏面に印刷されています。カードのファームウェアで変更できます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
 <p>回転式角度カードにカード ファームウェアを動かす ATmaga168PA マイクロプロセッサがあります(<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card</a>). カードファームウェアは、Potentiometer からデータを読み込み、ソフトウェア I2C を使用して I2C バスに書き込みます。</p>
 <p>ロータリーアングルカードはI2Cスレーブデバイスとして動作します。Wireライブラリ(<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>)を使用してカードからのデータを読み取ることができます。データは0x30アドレスの「センサ値」レジスタから取得可能です。センサ値は4バイトを返します。次の図はセンサ値のフォーマットを示しています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
 <h2 id="pins"><em><strong>ピン</strong></em><a class="headerlink" href="#pins" title="パーマリンク">¶</a></h2>
 <p>カードエッジコネクタには片面に 15 個ずつ、合計 30 個の金めっき接点があります。</p>
 <p>Rotary Angle card の表面にある白い矢印はピン #1 を示します。端子には 1、15、29 の番号が印刷されています。右から左へ 1 から奇数順に数えます。原文にある番号の例は 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29 です。</p>
@@ -2340,7 +2372,7 @@
 <ul>
 <li>ロータリーアングルカードを取り出し、裏面の二つのUART端子をスolderしてください。</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>
 <p>ローティング角度カードを拡張ボードのエッジコンネクタスロットのいずれかに差し込みます。</p>
@@ -2393,7 +2425,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Senosrデータを読む</strong></em><a class="headerlink" href="#reading-senosr-data" title="パーマリンク">¶</a></h3>
 <p>サンプルコードは、<strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>上でクリックすることでArduino IDEにロードできる。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
+<p><img alt="回転角センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
 <p>ReadSensorスケッチを例から読み込むのが難しい場合は、以下のコードをArduinoエディタにコピーして貼り付けてください。</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2471,16 +2503,16 @@ float getValue(int s)
 // END FILE
 </code></pre></div>
 <p>まず、Arduino IDE を Carduino で使うように伝えます。 これを行うには、 <strong>Tools &gt; Board &gt; Carduino 32U4</strong> とりどり <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
+<p><img alt="回転角センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
 <p>次に、<strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>で適切なポートを選択してください。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
+<p><img alt="回転角センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
 <p>その後、<strong>Sketch &gt; Upload</strong>をクリックしてプログラムをアップロードします</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
+<p><img alt="回転角センサーカード — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
 <p>スケッチをCarduinoにコンパイルし、アップロードするには、ある程度の時間がかかります</p>
 <p>アップロード後、<strong>Tools &gt; Serial Monitor</strong> をクリックしてシリアルモニタをオープンします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
+<p><img alt="回転角センサーカード — シリアルモニター" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
 <p>シリアルモニターで 115200 ボーを選択します。任意の数字または文字（例 1）を入力し、<strong>Send</strong> をクリックします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
+<p><img alt="回転角センサーカード — シリアルモニター" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
 <p>まず、Rotary Angleカードのデバイス情報（I2Cアドレス、デバイスID、センサー数、名前長、名前、SKU、バージョンなど）が表示されます。次に、ポテンショメータのねじを時計回りに回します。シリアルモニタは0〜1023の範囲のポテンショメータの読み取り値を出力します。（ねじを時計回りに回すと値が増加し、反時計回りに回すと値が減少します。）</p>
 <p>CarduinoからI2C通信プロトコルを使ってセンサデータを読み取る際、ATmega 168PAモジュールの青いLEDが連続して速く点滅します。</p>
 <h2 id="resources"><em><strong>関連資料</strong></em><a class="headerlink" href="#resources" title="パーマリンク">¶</a></h2>

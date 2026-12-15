@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Tarjeta de ángulo de giro — Consulta la distribución de pines, los pasos de configuración y ejemplos de código para tu dispositivo.">
+        <meta name="description" content="Tarjeta de ángulo de giro (1011007) · Descatalogado — Lee el potenciómetro giratorio y actualiza el firmware de la tarjeta.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Tarjeta de ángulo de giro · Guías de productos - Longan Docs</title>
-      
-    
+  <title>Tarjeta de ángulo de giro (1011007) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/es/1011007/">
+    <meta property="og:title" content="Tarjeta de ángulo de giro (1011007) · I2C">
+    <meta property="og:description" content="Tarjeta de ángulo de giro (1011007) · Descatalogado — Lee el potenciómetro giratorio y actualiza el firmware de la tarjeta.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tarjeta de ángulo de giro (1011007) · I2C">
+    <meta name="twitter:description" content="Tarjeta de ángulo de giro (1011007) · Descatalogado — Lee el potenciómetro giratorio y actualiza el firmware de la tarjeta.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011007", "name": "Tarjeta de \u00e1ngulo de giro"}, "description": "Tarjeta de \u00e1ngulo de giro (1011007) \u00b7 Descatalogado \u2014 Lee el potenci\u00f3metro giratorio y actualiza el firmware de la tarjeta.", "headline": "Tarjeta de \u00e1ngulo de giro (1011007) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg", "inLanguage": "es", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/es/1011007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/", "name": "Gu\u00edas de productos", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/#cards", "name": "Serie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/1011007/", "name": "Tarjeta de \u00e1ngulo de giro", "position": 3}]}}, "name": "Tarjeta de \u00e1ngulo de giro", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/es/1011007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Tarjeta de ángulo de giro · Guías de productos
+              Tarjeta de ángulo de giro
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guías de productos">
+      
+        
+          <a href="../">Guías de productos</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Serie Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Tarjeta de ángulo de giro</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traducción automática. Comprueba las conexiones y los datos técnicos en el original en inglés.
       <a href="../../1011007/" data-lang-link="en">Original en inglés</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Fabricamos lotes pequeños a partir de 100 unidades. Solicita un presupuesto en <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Introducción</strong></em><a class="headerlink" href="#introduction" title="Enlace permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
+<p><img alt="Tarjeta de ángulo de giro" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
 <p>La tarjeta Rotary Angle produce salida digital entre 0 y 1023 con Carduino. El rango angular del potenciómetro es de 300 grados con un cambio lineal de valor. La tarjeta Rotary Angle convierte la lectura analógica del potenciómetro a digital utilizando el convertidor ADC interno. La salida varía de 0-1023 y se puede leer a través de I2C.</p>
 <h2 id="specifications"><em><strong>Especificaciones</strong></em><a class="headerlink" href="#specifications" title="Enlace permanente">¶</a></h2>
 <ul>
@@ -2315,10 +2347,10 @@
 </ul>
 <h2 id="i2c-address"><em><strong>Dirección I2C</strong></em><a class="headerlink" href="#i2c-address" title="Enlace permanente">¶</a></h2>
 <p>La dirección I2C predeterminada, 0x07, está impresa en el reverso de la tarjeta. Puedes cambiarla mediante el firmware de la tarjeta.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
 <p>La tarjeta de ángulo giratorio tiene un microprocesador ATmaga168PA que ejecuta el firmware de la tarjeta (<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card</a>). El firmware de la tarjeta lee datos del potenciómetro y los escribe en el bus I2C utilizando I2C software.</p>
 <p>La tarjeta de ángulo giratorio funciona como un dispositivo esclavo I2C. Puede utilizar la biblioteca Wire (<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>) para leer datos de la tarjeta. Los datos se pueden obtener del registro 'Valor del sensor' en 0x30. El valor del sensor devuelve 4 bytes. El siguiente gráfico muestra el formato del valor del sensor.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
 <h2 id="pins"><em><strong>Pines</strong></em><a class="headerlink" href="#pins" title="Enlace permanente">¶</a></h2>
 <p>El conector de borde tiene 30 contactos dorados, 15 en cada cara.</p>
 <p>En el anverso (Rotary Angle card), la flecha blanca señala el pin #1. Los contactos 1, 15 y 29 están numerados. Desde el 1, cuenta los impares de derecha a izquierda. El original cita como ejemplos 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2340,7 +2372,7 @@
 <ul>
 <li>Toma la tarjeta de ángulo giratorio y solder los dos pines UART en el lado posterior.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>
 <p>Introduzca la tarjeta de ángulo giratorio en una de las ranuras de conector de borde del panel de extensión.</p>
@@ -2393,7 +2425,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Leer datos de Senosr</strong></em><a class="headerlink" href="#reading-senosr-data" title="Enlace permanente">¶</a></h3>
 <p>El código de ejemplo puede cargarse en su Arduino IDE haciendo clic en <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
 <p>Si tiene problemas para cargar el esquema ReadSensor de los ejemplos, puede copiar y pegar el código a continuación en el editor de Arduino.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2471,16 +2503,16 @@ float getValue(int s)
 // END FILE
 </code></pre></div>
 <p>Primero, indique al IDE de Arduino que se utilice el Carduino. Para ello, haga clic en <strong>Tools &gt; Board &gt; Carduino 32U4</strong> bajo <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
 <p>A continuación, seleccione la puerto adecuado en <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
 <p>Luego suba el programa haciendo clic en <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
 <p>Tendrá que pasar algún tiempo para compilar y subir el esquema al Carduino.</p>
 <p>Una vez subido, abre el Monitor Serial haciendo clic en <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Monitor serie" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
 <p>En el monitor serie, selecciona 115200 baudios. Introduce un número o carácter, por ejemplo 1, y pulsa <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
+<p><img alt="Tarjeta de ángulo de giro — Monitor serie" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
 <p>Primero, mostrará la información del dispositivo de tu tarjeta de ángulo giratorio, como la dirección I2C, el identificador del dispositivo, el número de sensores, la longitud del nombre, el nombre, el SKU y la versión. Ahora gira el cono del potenciómetro en sentido horario. El monitor serial mostrará las lecturas del potenciómetro entre 0 y 1023. (Girar el cono en sentido horario aumenta los valores y girar en sentido antihorario los disminuye.)</p>
 <p>El LED azul en el módulo ATmega 168PA parpadeará de forma rápida y continua durante la lectura de datos del sensor de Carduino utilizando el protocolo de comunicación I2C.</p>
 <h2 id="resources"><em><strong>Recursos</strong></em><a class="headerlink" href="#resources" title="Enlace permanente">¶</a></h2>

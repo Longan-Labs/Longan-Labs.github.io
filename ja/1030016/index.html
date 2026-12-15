@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CAN バスシールド — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="CAN バスシールド (1030016) — DB9 のピン配置、Arduino の CAN 使用例、シールドの Eagle 回路図を確認できます。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CAN バスシールド · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>CAN バスシールド (1030016) · ピン配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030016/">
+    <meta property="og:title" content="CAN バスシールド (1030016) · ピン配置">
+    <meta property="og:description" content="CAN バスシールド (1030016) — DB9 のピン配置、Arduino の CAN 使用例、シールドの Eagle 回路図を確認できます。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CAN バスシールド (1030016) · ピン配置">
+    <meta name="twitter:description" content="CAN バスシールド (1030016) — DB9 のピン配置、Arduino の CAN 使用例、シールドの Eagle 回路図を確認できます。">
+    
+      <meta property="og:image" content="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg">
+      <meta name="twitter:image" content="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030016", "name": "CAN \u30d0\u30b9\u30b7\u30fc\u30eb\u30c9"}, "description": "CAN \u30d0\u30b9\u30b7\u30fc\u30eb\u30c9 (1030016) \u2014 DB9 \u306e\u30d4\u30f3\u914d\u7f6e\u3001Arduino \u306e CAN \u4f7f\u7528\u4f8b\u3001\u30b7\u30fc\u30eb\u30c9\u306e Eagle \u56de\u8def\u56f3\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002", "headline": "CAN \u30d0\u30b9\u30b7\u30fc\u30eb\u30c9 (1030016) \u00b7 \u30d4\u30f3\u914d\u7f6e", "image": "https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030016/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030016/", "name": "CAN \u30d0\u30b9\u30b7\u30fc\u30eb\u30c9", "position": 3}]}}, "name": "CAN \u30d0\u30b9\u30b7\u30fc\u30eb\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030016/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CAN バスシールド · 製品ガイド
+              CAN バスシールド
             
           </span>
         </div>
@@ -2273,11 +2286,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CAN バスシールド</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030016/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2286,7 +2318,7 @@
 
   <h1>CAN バスシールド</h1>
 
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg"/></p>
+<p><img alt="CAN バスシールド" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg"/></p>
 <p><strong>CAN-BUS</strong>は長距離通信、中程度の通信速度、高い信頼性を持つため、工業用バスとして一般的です。現代の機械工具に多く見られます。自動車診断バスなどに見られます。</p>
 <p>このCANバスシールドは、SPIインターフェースを備えた<strong>MCP2515</strong>CANバスコントローラと<strong>MCP2551</strong>CANトランスイバーを採用しており、ArduinoにCANバス機能を付与します。<strong>OBD-II</strong>コンバータケーブルを追加し、OBD-IIライブラリをインポートすることで、オンボード診断装置やデータロガーの構築が可能になります。</p>
 <div class="admonition note">
@@ -2419,7 +2451,7 @@
 <p>CANバスシールドは、Arduino UNO（ATmega328）、Arduino Mega（ATmega1280/2560）およびArduino Leonardo（ATmega32U4）と良好に動作します。</p>
 </div>
 <h2 id="part-list">部品一覧<a class="headerlink" href="#part-list" title="パーマリンク">¶</a></h2>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-1.jpg"/></p>
 <ol>
 <li>CANバスシールドPCBA x 1</li>
 <li>6ピンヘッダー x 1</li>
@@ -2432,7 +2464,7 @@
 </ol>
 <h2 id="hardware-overview">ハードウェア概要<a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/hardware_overview.png"/></p>
+<p><img alt="CAN バスシールド — ハードウェア概要" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/hardware_overview.png"/></p>
 <ol>
 <li><strong>DB9インターフェイス</strong> - DBG-OBDケーブルを使ってOBDIIインターフェースに接続する</li>
 <li><strong>V_OBD</strong> - OBDIIインターフェース（DB9）から電源を受ける</li>
@@ -2513,13 +2545,13 @@
 <p class="admonition-title">注記</p>
 <p>写真には別のボードが示されていますが、それは関係ありません。操作方法は同じです。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CAN バスシールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>出荷時は OBD 側のランドが接続されています。刃物で OBD 側の接続を切り離し、CAN Open 側のランドをはんだで接続します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
+<p><img alt="CAN バスシールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
+<img alt="CAN バスシールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
+<img alt="CAN バスシールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
 <h3 id="pin-map">ピンマップ<a class="headerlink" href="#pin-map" title="パーマリンク">¶</a></h3>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/pin_defines.png"/></p>
+<p><img alt="CAN バスシールド — ピン配置" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/pin_defines.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <ul>
@@ -2527,9 +2559,9 @@
 </ul>
 </div>
 <p><strong>寸法</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
 <h2 id="getting-started">はじめに<a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>ここではCAN-BUS Shieldがどのように機能するかを示す簡単な例を紹介します。この例では、2枚のCAN-BUS ShieldおよびLongan Core 01（または他のArduino UNO型ボード）が必要です。</p>
@@ -2564,7 +2596,7 @@
 </table>
 <p><strong>手順 2 · ハードウェアの接続</strong></p>
 <p>Longan Core 01（または他のArduino UNO型ボード）にそれぞれCAN-BUS Shieldを挿入し、2本のジャンパーケーブルを使って2つのCAN-BUS Shieldを接続します。下記の画像に示されています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
+<p><img alt="CAN バスシールド — 配線" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>CAN_H から CAN_H、CAN_L から CAN_L へ</p>
@@ -2586,7 +2618,7 @@
 <p>車両からデータを取得するには、CANBus Shieldを利用し、車両のスピードを計測します。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>

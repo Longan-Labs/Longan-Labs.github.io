@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="1030011 · 製品ガイド — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="Serial CAN Lite (1030011) — Lite 版と標準版の違い、AT コマンドによる CAN ビットレートとフィルターの設定を解説します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -22,10 +22,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>1030011 · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>Serial CAN Lite (1030011) · AT コマンド - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -67,6 +65,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030011/">
+    <meta property="og:title" content="Serial CAN Lite (1030011) · AT コマンド">
+    <meta property="og:description" content="Serial CAN Lite (1030011) — Lite 版と標準版の違い、AT コマンドによる CAN ビットレートとフィルターの設定を解説します。">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Serial CAN Lite (1030011) · AT コマンド">
+    <meta name="twitter:description" content="Serial CAN Lite (1030011) — Lite 版と標準版の違い、AT コマンドによる CAN ビットレートとフィルターの設定を解説します。">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030011", "name": "Serial CAN Lite"}, "description": "Serial CAN Lite (1030011) \u2014 Lite \u7248\u3068\u6a19\u6e96\u7248\u306e\u9055\u3044\u3001AT \u30b3\u30de\u30f3\u30c9\u306b\u3088\u308b CAN \u30d3\u30c3\u30c8\u30ec\u30fc\u30c8\u3068\u30d5\u30a3\u30eb\u30bf\u30fc\u306e\u8a2d\u5b9a\u3092\u89e3\u8aac\u3057\u307e\u3059\u3002", "headline": "Serial CAN Lite (1030011) \u00b7 AT \u30b3\u30de\u30f3\u30c9", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030011/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030011/", "name": "Serial CAN Lite", "position": 2}]}}, "name": "Serial CAN Lite", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030011/"}</script>
   
   
     
@@ -142,7 +152,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1030011 · 製品ガイド
+              Serial CAN Lite
             
           </span>
         </div>
@@ -2175,22 +2185,36 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Serial CAN Lite</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030011/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
 
 
 
-  <h1>1030011 · 製品ガイド</h1>
+  <h1>Serial CAN Lite</h1>
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="シリアル CAN バスモジュール" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>Serial CAN Lite モジュールは、Arduinoや他のMCUにCANバスとの通信機能を提供し、自動車のハッキングなどに利用できます。CANバスは、長距離通信、中程度の通信速度、高い信頼性という点から工業用バスとして一般的です。 </p>
 <p>このシリアルCANバスモジュールは<strong>MCP2551</strong>および<strong>MCP2515</strong>に基づいており、最大<strong>1Mb/s</strong>の速度を提供できます。</p>
 <p>このモジュールは<a href="https://www.longan-labs.cc/1030001.html">シリアル CAN バスモジュール</a>の低価格版であり、差異はオンボードのMCUにあります。Lite版は安価な<strong>STM8S</strong>MCUを使用し、シリアルCANバスモジュールではAtmega168PAが搭載されています。2つのモジュールは同じATコマンドおよび使用方法を共有しています。</p>
@@ -2306,7 +2330,7 @@
 </div>
 <h2 id="partlist"><em><strong>部品一覧</strong></em><a class="headerlink" href="#partlist" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Serial CAN Lite — 部品一覧" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
 <ul>
@@ -2323,7 +2347,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>ハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Serial CAN Lite — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4ピン2.0mm Grove接続器</li>
 <li>電源および状態を示すLEDインジケータ</li>
@@ -2335,7 +2359,7 @@
 <hr/>
 <p>ほとんどのモジュールは5Vでほとんどの時間働いています。 3.3V IO で動作させたい場合は、以下の手順でお試しください。</p>
 <p>裏面にジャンパーコネクタがあります。ピンをスoldering ironを使って接続してください。また、VCCは5Vに接続する必要があります。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h2 id="at-command"><em><strong>AT コマンド</strong></em><a class="headerlink" href="#at-command" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>数件のATコマンドで、このシリアルCANバスモジュルの完全な機能を実現できます。</p>

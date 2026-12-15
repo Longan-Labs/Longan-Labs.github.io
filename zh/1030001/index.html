@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="串口 CAN 总线模块 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="串口 CAN 总线模块 (1030001) — 设置 UART 和 CAN 速率，配置接收过滤器，用 Arduino 收发 CAN 帧。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>串口 CAN 总线模块 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>串口 CAN 总线模块 (1030001) · AT 指令 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030001/">
+    <meta property="og:title" content="串口 CAN 总线模块 (1030001) · AT 指令">
+    <meta property="og:description" content="串口 CAN 总线模块 (1030001) — 设置 UART 和 CAN 速率，配置接收过滤器，用 Arduino 收发 CAN 帧。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="串口 CAN 总线模块 (1030001) · AT 指令">
+    <meta name="twitter:description" content="串口 CAN 总线模块 (1030001) — 设置 UART 和 CAN 速率，配置接收过滤器，用 Arduino 收发 CAN 帧。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030001", "name": "\u4e32\u53e3 CAN \u603b\u7ebf\u6a21\u5757"}, "description": "\u4e32\u53e3 CAN \u603b\u7ebf\u6a21\u5757 (1030001) \u2014 \u8bbe\u7f6e UART \u548c CAN \u901f\u7387\uff0c\u914d\u7f6e\u63a5\u6536\u8fc7\u6ee4\u5668\uff0c\u7528 Arduino \u6536\u53d1 CAN \u5e27\u3002", "headline": "\u4e32\u53e3 CAN \u603b\u7ebf\u6a21\u5757 (1030001) \u00b7 AT \u6307\u4ee4", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030001/", "name": "\u4e32\u53e3 CAN \u603b\u7ebf\u6a21\u5757", "position": 3}]}}, "name": "\u4e32\u53e3 CAN \u603b\u7ebf\u6a21\u5757", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              串口 CAN 总线模块 · 产品指南
+              串口 CAN 总线模块
             
           </span>
         </div>
@@ -2729,11 +2742,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">串口 CAN 总线模块</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030001/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2744,7 +2776,7 @@
 
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="串口 CAN 总线模块" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>串行CAN总线为您的Arduino或其他MCU提供了与CAN总线通信的能力，例如破解您的车辆。CAN总线是一种常见的工业总线，因其传输距离远、通信速度适中以及高可靠性而被广泛使用。 </p>
 <p>该串行 CAN 总线模块基于 <strong>MCP2551</strong> 和 <strong>MCP2515</strong>，可提供最高 <strong>1Mb/s</strong> 的传输速度。</p>
 <div class="admonition note">
@@ -2908,7 +2940,7 @@
 </div>
 <h2 id="partlist"><em><strong>配件清单</strong></em><a class="headerlink" href="#partlist" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="串口 CAN 总线模块 — 配件清单" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -2925,7 +2957,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="串口 CAN 总线模块 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4针2.0mm Grove连接器</li>
 <li>电源和状态指示灯</li>
@@ -2935,8 +2967,8 @@
 </ol>
 <h3 id="120-terminal-resistor">120 终端电阻<a class="headerlink" href="#120-terminal-resistor" title="永久链接">¶</a></h3>
 <p>如需接入 120Ω 终端电阻，请按下图使用电烙铁焊接。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="串口 CAN 总线模块 — CAN 终端电阻" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="work-at-33v"><em><strong>3.3V 级工作</strong></em><a class="headerlink" href="#work-at-33v" title="永久链接">¶</a></h2>
 <hr/>
 <p>该模块大部分时间在 5V 工作。如果你想在 3.3V IO 工作，请尝试:</p>
@@ -2944,10 +2976,10 @@
 <p>V1.3 在 3.3V IO 和 VCC 工作良好。</p>
 <h3 id="v11-and-v12-verstion">V1.1 和 V1.2 辩词<a class="headerlink" href="#v11-and-v12-verstion" title="永久链接">¶</a></h3>
 <p>背面有一个跳线焊盘，请用电烙铁将两端焊接连通。VCC 必须接 5V。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h3 id="v10-version">V1.0 版<a class="headerlink" href="#v10-version" title="永久链接">¶</a></h3>
 <p>请尝试以下方法，并请注意VCC必须连接到5V。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.0_3V.png"/></p>
 <h2 id="at-command"><em><strong>AT命令</strong></em><a class="headerlink" href="#at-command" title="永久链接">¶</a></h2>
 <hr/>
 <p>仅使用几个AT命令即可实现该串行CAN总线模块的全部功能。</p>
@@ -3258,7 +3290,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω 终端电阻<a class="headerlink" href="#120-terminal-resistor_1" title="永久链接">¶</a></h3>
 <p>本例只有 2 个串口 CAN 总线设备，需接入 120Ω 电阻。背面有一个 P1 焊盘，按下图焊接 P1 即可接入 120Ω 电阻。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="串口 CAN 总线模块 — CAN 终端电阻" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">硬件连接<a class="headerlink" href="#hardware-connection" title="永久链接">¶</a></h3>
 <p>电路板上有4个引脚，它们是：</p>
 <table>
@@ -3293,9 +3325,9 @@
 </tbody>
 </table>
 <p>如果您从 Seeedstudio 获得的是 <a href="https://www.seeedstudio.com/Base-Shield-V2.html">基板扩展板</a>，连接非常简单，如下所示，</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>如果你没有基板扩展板，你需要一些杜邦线，并将 TX/RX 连接到 Arduino 的 IO 引脚，这里我们将 TX/RX 连接到 D2/D3：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注意</p>
 <p>mega和mega 2560上的并非所有引脚都支持中断切换，因此仅以下引脚可用于接收（RX）：10、11、12、13、14、15、50、51、52、53、A8（62）、A9（63）、A10（64）、A11（65）、A12（66）、A13（67）、A14（68）、A15（69）。</p>
@@ -3314,14 +3346,14 @@
 <h3 id="test-the-board">测试电路板<a class="headerlink" href="#test-the-board" title="永久链接">¶</a></h3>
 <p>这里我们提供一个示例，展示该电路板如何与 CAN 总线配合工作。 </p>
 <p>连接方式如下，这里我们使用 Seeeduino + 串行 CAN 总线模块作为接收端，以及 USB2Uart 模块 + 串行 CAN 总线模块作为发送端。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>如果你向 USB2Uart 模块发送发送帧的指令，打开 Arduino 串口监视器，你将从 CAN 总线获取数据。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/4.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>读取车辆数据</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="永久链接">¶</a></h2>
 <p>我们可以使用串行CAN总线模块从车辆获取数据，这里以车辆速度为例。 </p>
 <p>本例演示如何用我们的硬件读取车速和发动机转速，采用的是<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>。更深入的 OBD 问题目前超出我们的硬件支持范围，您可能需要查阅具体车型的通信协议。</p>
 <p>下图为 OBD 接口。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>需要连接 4 个引脚。</p>
 <table>
 <thead>
@@ -3527,20 +3559,20 @@
 <p>对于V1.2及之后版本，可以使用Arduino IDE编程板载MCU（Atmega168PA）。</p>
 <p>首先，您需要一个USB转串口板，例如<a href="https://www.longan-labs.cc/1016006.html">编程器卡</a>。</p>
 <p>我们在此以程序员卡为例:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <p>那么，我们需要设置您的 Arduino IDE。 </p>
 <p>启动 Arduino IDE 。</p>
 <p>将以下链接复制并粘贴到<strong>附加电路板</strong>管理器的URLs选项中<strong>Arduino IDE 偏好</strong>（<strong>File &gt; Preferences</strong>）。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Longan AVR系列板卡包装内包含对Longan Card、Carduino 328、Carduino 32U4的支持。</p>
 <p>完成之后，点击<strong>OK</strong>按钮以保存新的偏好设置。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="串口 CAN 总线模块 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>从 <strong>Tools -&gt; Board</strong> 菜单打开开发板管理器（Boards Manager）。</p>
 <p>从类型下拉菜单中选择<strong>全部</strong>，然后在顶部搜索栏中输入<strong>longan</strong>。输入过程中，您将看到<strong>Longan AVR 软件包</strong>。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="串口 CAN 总线模块 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>点击<strong>龙安 AVR 由 Longan Labs</strong>，然后点击<strong>Install</strong>按钮。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="串口 CAN 总线模块 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>安装完成后，关闭<strong>电路板管理器</strong>窗口。</p>
 <p>然后您可以在板子列表中找到<em><strong>串口 CAN 总线模块</strong></em>。</p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="永久链接">¶</a></h2>

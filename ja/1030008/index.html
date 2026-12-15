@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed V1 — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="CANBed V1 (1030008) — DB9 のピン配置、Arduino 用 MCP2515 ライブラリの導入手順、基板の版ごとの回路図を確認できます。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed V1 · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>CANBed V1 (1030008) · ピン配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030008/">
+    <meta property="og:title" content="CANBed V1 (1030008) · ピン配置">
+    <meta property="og:description" content="CANBed V1 (1030008) — DB9 のピン配置、Arduino 用 MCP2515 ライブラリの導入手順、基板の版ごとの回路図を確認できます。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed V1 (1030008) · ピン配置">
+    <meta name="twitter:description" content="CANBed V1 (1030008) — DB9 のピン配置、Arduino 用 MCP2515 ライブラリの導入手順、基板の版ごとの回路図を確認できます。">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/ja/images/1030008/db9.jpg">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/ja/images/1030008/db9.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030008", "name": "CANBed V1"}, "description": "CANBed V1 (1030008) \u2014 DB9 \u306e\u30d4\u30f3\u914d\u7f6e\u3001Arduino \u7528 MCP2515 \u30e9\u30a4\u30d6\u30e9\u30ea\u306e\u5c0e\u5165\u624b\u9806\u3001\u57fa\u677f\u306e\u7248\u3054\u3068\u306e\u56de\u8def\u56f3\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002", "headline": "CANBed V1 (1030008) \u00b7 \u30d4\u30f3\u914d\u7f6e", "image": "https://docs.longan-labs.cc/ja/images/1030008/db9.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030008/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030008/", "name": "CANBed V1", "position": 3}]}}, "name": "CANBed V1", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030008/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed V1 · 製品ガイド
+              CANBed V1 Pinout, Arduino Setup and Schematics
             
           </span>
         </div>
@@ -2789,7 +2802,26 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed V1</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030008/" data-lang-link="en">英語原文</a>
       
@@ -2797,7 +2829,7 @@
           
         </p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2893,7 +2925,7 @@
 <a href="../#can-bus">CAN バスの全モジュール、シールド、キットを見る</a></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="CANBed V1 ICs" src="../images/recovered/1030008-Details_of_CANBed-11.jpg"/></p>
+<p><img alt="CANBed V1 ICs" loading="lazy" src="../images/recovered/1030008-Details_of_CANBed-11.jpg"/></p>
 <ul>
 <li>最大1 Mb/sまでの速度でCAN V2.0Bをサポート</li>
 <li>工業標準9ピンsub-D接続器または4ピン端子が利用可能</li>
@@ -2954,7 +2986,7 @@
 <p class="admonition-title">注記</p>
 <p>輸送の都合上、キットの挿入部品は通常はんだ付けされていません。到着後にはんだ付けしてください。実装済みでの発送をご希望の場合は、ご購入後に <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
 </div>
-<p><img alt="CANBed V1 kit" src="../images/recovered/1030008-Details_of_CANBed-06.jpg"/></p>
+<p><img alt="CANBed V1 kit" loading="lazy" src="../images/recovered/1030008-Details_of_CANBed-06.jpg"/></p>
 <ol>
 <li>CANBed PCBA</li>
 <li>sub-D接続端子</li>
@@ -2965,7 +2997,7 @@
 <li>CAN バスの 120Ω 終端抵抗スイッチ</li>
 </ol>
 <h3 id="pin-out">ピン配置<a class="headerlink" href="#pin-out" title="パーマリンク">¶</a></h3>
-<p><a href="../images/recovered/1030008-Details_of_CANBed-01.png"><img alt="CANBed V1 pinout" src="../images/recovered/1030008-Details_of_CANBed-01.png"/></a></p>
+<p><a href="../images/recovered/1030008-Details_of_CANBed-01.png"><img alt="CANBed V1 pinout" loading="lazy" src="../images/recovered/1030008-Details_of_CANBed-01.png"/></a></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p><a href="../images/recovered/1030008-Details_of_CANBed-01.png">クリック</a> で画像を大きく表示できます</p>
@@ -2986,7 +3018,7 @@
 <p>CANバスがデータを送信しているとき、これらの二つのLEDが点滅します。 </p>
 <p><strong>5. DB9コネクタまたはCANバス用ターミナル</strong></p>
 <p><strong>6. CAN バスの 120Ω 終端抵抗スイッチ</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed V1 — CAN 終端抵抗" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>基板が CAN バスの端にある場合は、スイッチを 120Ω に設定します。CAN バスの詳細は <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a> をご覧ください。</p>
 <p><strong>7. UART用Grove接続端子</strong></p>
 <p>コードでSerial1を使用する</p>
@@ -3058,9 +3090,9 @@
 <p class="admonition-title">注記</p>
 <p>図には別の基板が示されていますが、動作方法は同じです。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CANBed V1 — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>デフォルトでは、これらのピンはOBD側に接続されています。CAN Openプロトコルを使用する場合、ナイフを使ってOBD側を慎重に切り離し、電気スolderingアイロンを使ってCAN Open側にピンをスolderします。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
+<p><img alt="CANBed V1 — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started"><em><strong>はじめに</strong></em><a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>このセクションでは、Arduino IDEを使用してCANBedを開始する方法を示します。CANBed開発ボードをコンピュータに接続するためのマイクロUSBケーブルが必要です。</p>
@@ -3115,7 +3147,7 @@
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>CANBedを使用することで、車両からのデータを取得できます。たとえば、当社の製品と<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a>を使って車の速度や回転数を読み取ることができます。ハードウェアサポートは提供できますが、OBDの深層技術については現在サポートできません。データを取得する前に、車のプロトコルについてある程度の理解があることを推奨します。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>

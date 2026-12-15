@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Linienfolgerkarte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="Linienfolgerkarte (1011032) · Eingestellt — Drei Infrarot-Sensorpaare und den Beispielcode zur Linienerkennung kennenlernen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Linienfolgerkarte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>Linienfolgerkarte (1011032) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1011032/">
+    <meta property="og:title" content="Linienfolgerkarte (1011032) · I2C">
+    <meta property="og:description" content="Linienfolgerkarte (1011032) · Eingestellt — Drei Infrarot-Sensorpaare und den Beispielcode zur Linienerkennung kennenlernen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Linienfolgerkarte (1011032) · I2C">
+    <meta name="twitter:description" content="Linienfolgerkarte (1011032) · Eingestellt — Drei Infrarot-Sensorpaare und den Beispielcode zur Linienerkennung kennenlernen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011032", "name": "Linienfolgerkarte"}, "description": "Linienfolgerkarte (1011032) \u00b7 Eingestellt \u2014 Drei Infrarot-Sensorpaare und den Beispielcode zur Linienerkennung kennenlernen.", "headline": "Linienfolgerkarte (1011032) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-1.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1011032/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1011032/", "name": "Linienfolgerkarte", "position": 3}]}}, "name": "Linienfolgerkarte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1011032/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Linienfolgerkarte · Produkthandbücher
+              Linienfolgerkarte
             
           </span>
         </div>
@@ -2219,11 +2232,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Linienfolgerkarte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1011032/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2238,8 +2270,8 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-1.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-2.jpg"/></p>
+<p><img alt="Linienfolgerkarte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-1.jpg"/>
+<img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-2.jpg"/></p>
 <p>Die Longan Line Finder Card verfügt über einen MV358-Komparator und ist ideal für den Aufbau einer Linie, die Robotern folgt. Auf der Rückseite der Line Finder Card gibt es drei Sensoren, die aus IR-emittierenden LEDs und einem IR-empfindlichen Fototransistor bestehen. Jeder Sensor ist in der Lage, eine schwarze Linie auf dem weißen Hintergrund oder eine weiße Linie auf dem schwarzen Hintergrund zu erfassen.</p>
 <p>Zum Zweck Ihrer Bequemlichkeit verwenden Sie bitte folgende Informationen, um Ihre Position zu bestimmen:</p>
 <ul>
@@ -2271,7 +2303,7 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C-Adresse</strong></em><a class="headerlink" href="#i2c-address" title="Permanentlink">¶</a></h2>
 <p>Die voreingestellte I2C-Adresse 0x1E steht auf der Rückseite der Karte. Sie können sie über die Firmware der Karte ändern. Wie Sie die I2C-Adresse ändern, erfahren Sie im Wiki.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011032/1011032-2.jpg"/></p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanentlink">¶</a></h2>
 <p>Der Platinenstecker hat 30 vergoldete Kontakte, 15 auf jeder Seite.</p>
 <p>Auf der Vorderseite (Line Finder Card) zeigt der weiße Pfeil auf Pin #1. Die Kontakte 1, 15 und 29 sind beschriftet. Zählen Sie ab 1 von rechts nach links in ungeraden Zahlen. Das Original nennt als Beispiele 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>

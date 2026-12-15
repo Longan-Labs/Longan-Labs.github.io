@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Sensor de temperatura y humedad AHT20 — Consulta la distribución de pines, los pasos de configuración y ejemplos de código para tu dispositivo.">
+        <meta name="description" content="Sensor de temperatura y humedad AHT20 (1040006) — Conecta el Grove AHT20 a Arduino y lee la temperatura y la humedad relativa por I2C.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Sensor de temperatura y humedad AHT20 · Guías de productos - Longan Docs</title>
-      
-    
+  <title>Sensor de temperatura y humedad AHT20 (1040006) - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/es/1040006/">
+    <meta property="og:title" content="Sensor de temperatura y humedad AHT20 (1040006)">
+    <meta property="og:description" content="Sensor de temperatura y humedad AHT20 (1040006) — Conecta el Grove AHT20 a Arduino y lee la temperatura y la humedad relativa por I2C.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sensor de temperatura y humedad AHT20 (1040006)">
+    <meta name="twitter:description" content="Sensor de temperatura y humedad AHT20 (1040006) — Conecta el Grove AHT20 a Arduino y lee la temperatura y la humedad relativa por I2C.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040006", "name": "Sensor de temperatura y humedad AHT20"}, "description": "Sensor de temperatura y humedad AHT20 (1040006) \u2014 Conecta el Grove AHT20 a Arduino y lee la temperatura y la humedad relativa por I2C.", "headline": "Sensor de temperatura y humedad AHT20 (1040006)", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png", "inLanguage": "es", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/es/1040006/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/", "name": "Gu\u00edas de productos", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/#electronics", "name": "Electr\u00f3nica", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/1040006/", "name": "Sensor de temperatura y humedad AHT20", "position": 3}]}}, "name": "Sensor de temperatura y humedad AHT20", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/es/1040006/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Sensor de temperatura y humedad AHT20 · Guías de productos
+              Sensor de temperatura y humedad AHT20
             
           </span>
         </div>
@@ -2231,11 +2244,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guías de productos">
+      
+        
+          <a href="../">Guías de productos</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Electrónica</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Sensor de temperatura y humedad AHT20</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traducción automática. Comprueba las conexiones y los datos técnicos en el original en inglés.
       <a href="../../1040006/" data-lang-link="en">Original en inglés</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2244,11 +2276,11 @@
 
   <h1>Sensor de temperatura y humedad AHT20</h1>
 
-<p><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png"/></a></p>
+<p><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html"><img alt="Sensor de temperatura y humedad AHT20" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png"/></a></p>
 <p>Grove - ATH20 es un sensor de humedad y temperatura integrada altamente confiable, preciso, rápido.. El chip está bien calibrado, linealizado y compensado por la salida digital.</p>
 <p>La precisión típica de este módulo puede ser <strong>±2%RH</strong> (para la humedad relativa) y <strong>±0.3°C</strong> (para la temperatura). Este módulo es compatible con 3.3 voltios y 5 voltios, por lo que no requiere un convertidor de niveles de voltaje. Este módulo comunica mediante el bus serial I2C y puede funcionar a una velocidad máxima de 400kHz. También hemos proporcionado una biblioteca altamente abstracta para hacer este producto más fácil de usar.</p>
 <p>Usar el sensor es fácil. Para <a href="http://www.seeedstudio.com/depot/Seeeduino-V42-p-2517.html?cPath=6_7">Seeeduino</a> (como Arduino UNO), simplemente conecte esta placa de despliegue con la placa principal mediante <a href="http://www.seeedstudio.com/depot/Grove-Universal-4-Pin-Buckled-5cm-Cable-5-PCs-Pack-p-925.html?cPath=98_106_57">Cable Grove</a>. Luego utilice la biblioteca y el código de ejemplo/demo disponible en GitHub para obtener sus datos. Si está utilizando un Arduino sin shield base, simplemente conecte el pin VIN al pin de 5V, GND al tierra, SCL al reloj I2C (Analog 5) y SDA al dato I2C (Analog 4).</p>
-<p style=":center"><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html" target="_blank"><img src="https://github.com/SeeedDocument/wiki_english/raw/master/docs/images/300px-Get_One_Now_Banner-ragular.png"/></a></p>
+<p style=":center"><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html" target="_blank"><img loading="lazy" src="https://github.com/SeeedDocument/wiki_english/raw/master/docs/images/300px-Get_One_Now_Banner-ragular.png"/></a></p>
 <h2 id="features">Características<a class="headerlink" href="#features" title="Enlace permanente">¶</a></h2>
 <ul>
 <li>Bien calibrado, linealizado y compensado para la salida digital</li>
@@ -2329,11 +2361,11 @@
 </thead>
 <tbody>
 <tr>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/arduino_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/raspberry_pi_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/bbg_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/wio_logo_n.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/linkit_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/arduino_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/raspberry_pi_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/bbg_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/wio_logo_n.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/linkit_logo.jpg"/></td>
 </tr>
 </tbody>
 </table>
@@ -2355,8 +2387,8 @@
 </thead>
 <tbody>
 <tr>
-<td><img alt="enter image description here" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/lotus.png"/></td>
-<td><img alt="enter image description here" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/aht20_small.png"/></td>
+<td><img alt="enter image description here" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/lotus.png"/></td>
+<td><img alt="enter image description here" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/aht20_small.png"/></td>
 </tr>
 <tr>
 <td><a href="https://www.seeedstudio.com/Seeeduino-Lotus-V1-1-ATMega328-Board-with-Grove-Interface.html">Obtenerlo ahora</a></td>
@@ -2368,9 +2400,9 @@
 <li><strong>Paso 2.</strong> Conecte Grove - ATH20 al puerto I2C del Seeeduino Lotus.</li>
 <li><strong>Paso 3.</strong> Conecte el Seeeduino Lotus a la PC mediante un cable USB.</li>
 </ul>
-<p><img alt="Grove AHT20" src="../images/recovered/1040006-hw_connect.jpg"/></p>
+<p><img alt="Grove AHT20" loading="lazy" src="../images/recovered/1040006-hw_connect.jpg"/></p>
 <h2 id="hardware-overview">Descripción del hardware<a class="headerlink" href="#hardware-overview" title="Enlace permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/hardware_overview.png"/></p>
+<p><img alt="Sensor de temperatura y humedad AHT20 — Descripción del hardware" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/hardware_overview.png"/></p>
 <div class="admonition caution">
 <p class="admonition-title">Cuidado</p>
 No toque, no lo sacude ni permita que este producto vibre durante su uso. De lo contrario, afectará la precisión de los datos medidos.
@@ -2463,7 +2495,7 @@ No toque, no lo sacude ni permita que este producto vibre durante su uso. De lo 
 </li>
 </ul>
 <p>El resultado debe ser como:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/serial_monitor.png"/></p>
+<p><img alt="Sensor de temperatura y humedad AHT20 — Monitor serie" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/serial_monitor.png"/></p>
 <h2 id="resources">Recursos<a class="headerlink" href="#resources" title="Enlace permanente">¶</a></h2>
 <ul>
 <li><strong>[[EAGLE]]</strong> <a href="https://github.com/Longan-Labs/GROVE-ATH-RESOURCES/raw/master/ATH20_Arduino_Library.zip">Archivo Eagle de AHT 20</a></li>

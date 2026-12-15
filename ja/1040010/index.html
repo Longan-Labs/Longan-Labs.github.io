@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="シリアル RF モジュール — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="シリアル RF モジュール (1040010) · 生産終了 — 複数の RF モジュール間でシリアルデータを無線伝送する方法と回路図を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>シリアル RF モジュール · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>シリアル RF モジュール (1040010) · UART - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1040010/">
+    <meta property="og:title" content="シリアル RF モジュール (1040010) · UART">
+    <meta property="og:description" content="シリアル RF モジュール (1040010) · 生産終了 — 複数の RF モジュール間でシリアルデータを無線伝送する方法と回路図を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="シリアル RF モジュール (1040010) · UART">
+    <meta name="twitter:description" content="シリアル RF モジュール (1040010) · 生産終了 — 複数の RF モジュール間でシリアルデータを無線伝送する方法と回路図を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040010", "name": "\u30b7\u30ea\u30a2\u30eb RF \u30e2\u30b8\u30e5\u30fc\u30eb"}, "description": "\u30b7\u30ea\u30a2\u30eb RF \u30e2\u30b8\u30e5\u30fc\u30eb (1040010) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 \u8907\u6570\u306e RF \u30e2\u30b8\u30e5\u30fc\u30eb\u9593\u3067\u30b7\u30ea\u30a2\u30eb\u30c7\u30fc\u30bf\u3092\u7121\u7dda\u4f1d\u9001\u3059\u308b\u65b9\u6cd5\u3068\u56de\u8def\u56f3\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "\u30b7\u30ea\u30a2\u30eb RF \u30e2\u30b8\u30e5\u30fc\u30eb (1040010) \u00b7 UART", "image": "https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1040010/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#electronics", "name": "\u96fb\u5b50\u30e2\u30b8\u30e5\u30fc\u30eb", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1040010/", "name": "\u30b7\u30ea\u30a2\u30eb RF \u30e2\u30b8\u30e5\u30fc\u30eb", "position": 3}]}}, "name": "\u30b7\u30ea\u30a2\u30eb RF \u30e2\u30b8\u30e5\u30fc\u30eb", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1040010/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              シリアル RF モジュール · 製品ガイド
+              シリアル RF モジュール
             
           </span>
         </div>
@@ -2151,11 +2164,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">電子モジュール</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">シリアル RF モジュール</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1040010/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2171,7 +2203,7 @@
 </div>
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg"/></a></p>
+<p><a href=""><img alt="シリアル RF モジュール" src="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg"/></a></p>
 <p>シリアルRFモジュールを使用することで、アプリケーションに無線通信および制御機能を簡単に実現できます。シリアルポートからの信号読み取りと同じように簡単です。</p>
 <p>システムに二つ以上のシリアルRFモジュールを使用できます。あるモジュールのシリアルポートにデータを出力すると、他のすべてのシリアルRFモジュールのシリアルポートに即座に受信されます。</p>
 <p>シリアルRFモジュールの通信距離は、開いた場所で120メートルに達し、ほとんどの応用に適合します。</p>

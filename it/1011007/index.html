@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Scheda per angolo di rotazione — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="Scheda per angolo di rotazione (1011007) · Fuori produzione — Leggi il potenziometro rotativo e aggiorna il firmware della scheda.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Scheda per angolo di rotazione · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>Scheda per angolo di rotazione (1011007) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/1011007/">
+    <meta property="og:title" content="Scheda per angolo di rotazione (1011007) · I2C">
+    <meta property="og:description" content="Scheda per angolo di rotazione (1011007) · Fuori produzione — Leggi il potenziometro rotativo e aggiorna il firmware della scheda.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Scheda per angolo di rotazione (1011007) · I2C">
+    <meta name="twitter:description" content="Scheda per angolo di rotazione (1011007) · Fuori produzione — Leggi il potenziometro rotativo e aggiorna il firmware della scheda.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011007", "name": "Scheda per angolo di rotazione"}, "description": "Scheda per angolo di rotazione (1011007) \u00b7 Fuori produzione \u2014 Leggi il potenziometro rotativo e aggiorna il firmware della scheda.", "headline": "Scheda per angolo di rotazione (1011007) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/1011007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#cards", "name": "Serie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/1011007/", "name": "Scheda per angolo di rotazione", "position": 3}]}}, "name": "Scheda per angolo di rotazione", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/1011007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Scheda per angolo di rotazione · Guide dei prodotti
+              Scheda per angolo di rotazione
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Serie Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Scheda per angolo di rotazione</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../1011007/" data-lang-link="en">Originale inglese</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Produciamo piccoli lotti a partire da 100 unità. Per un preventivo scrivi a <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
+<p><img alt="Scheda per angolo di rotazione" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
 <p>La scheda Rotary Angle produce uscita digitale tra 0 e 1023 con Carduino. La gamma angolare del potenziometro è di 300 gradi con un cambio lineare di valore. La scheda Rotary Angle converte la lettura analogica del potenziometro in digitale utilizzando il convertitore ADC interno. L'output varia da 0-1023 e può essere letto tramite I2C.</p>
 <h2 id="specifications"><em><strong>Specifiche</strong></em><a class="headerlink" href="#specifications" title="Link permanente">¶</a></h2>
 <ul>
@@ -2315,10 +2347,10 @@
 </ul>
 <h2 id="i2c-address"><em><strong>Indirizzo I2C</strong></em><a class="headerlink" href="#i2c-address" title="Link permanente">¶</a></h2>
 <p>L’indirizzo I2C predefinito 0x07 è stampato sul retro della scheda. Puoi modificarlo tramite il firmware della scheda.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
 <p>La scheda Rotary Angle è dotata di un microprocessore ATmaga168PA che esegue il firmware della scheda (<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card</a>). Il firmware della scheda legge i dati dal potenziometro e li scrive sul bus I2C utilizzando I2C software.</p>
 <p>La scheda Rotary Angle funziona come dispositivo schiavo I2C. È possibile utilizzare la libreria Wire (<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>) per leggere i dati dalla scheda. I dati possono essere recuperati dal registro "Sensor value" all'indirizzo 0x30. Il valore del sensore restituisce 4 byte. Il seguente grafico mostra il formato del valore del sensore.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
 <h2 id="pins"><em><strong>Pin</strong></em><a class="headerlink" href="#pins" title="Link permanente">¶</a></h2>
 <p>Il connettore sul bordo della scheda ha 30 contatti dorati, 15 per lato.</p>
 <p>Sul fronte (Rotary Angle card), la freccia bianca indica il pin #1. Sono contrassegnati i contatti 1, 15 e 29. Parti da 1 e conta i numeri dispari da destra a sinistra. Il testo originale riporta come esempi 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2340,7 +2372,7 @@
 <ul>
 <li>Prendi la scheda Rotary Angle e salda i due terminali UART sul lato posteriore.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>
 <p>Inserisci la scheda Rotary Angle in uno dei slot dell'interfaccia a collegamento del board di espansione.</p>
@@ -2393,7 +2425,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Leggere i dati di Senosr</strong></em><a class="headerlink" href="#reading-senosr-data" title="Link permanente">¶</a></h3>
 <p>Il codice di esempio può essere caricato nell'Arduino IDE facendo clic su <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
 <p>Se hai problemi nel caricare lo sketch ReadSensor dagli esempi, puoi copiare e incollare il codice riportato di seguito nell'editor Arduino.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2471,16 +2503,16 @@ float getValue(int s)
 // END FILE
 </code></pre></div>
 <p>In primo luogo, informa l'IDE Arduino di utilizzare il Carduino. Per farlo, fai clic su <strong>Tools &gt; Board &gt; Carduino 32U4</strong> sotto <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
 <p>Successivamente, seleziona il porto corretto in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
 <p>Poi carica il programma facendo clic su <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
 <p>Richiederà del tempo compilare e caricare lo sketch sul Carduino.</p>
 <p>Una volta caricato, apri il Serial Monitor cliccando su <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Monitor seriale" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
 <p>Nel monitor seriale seleziona 115200 baud. Inserisci un numero o un carattere, ad esempio 1, e fai clic su <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
+<p><img alt="Scheda per angolo di rotazione — Monitor seriale" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
 <p>In primo luogo, verrà visualizzata l'informazione del dispositivo della tua scheda Rotary Angle, come l'indirizzo I2C, l'ID del dispositivo, il numero di sensori, la lunghezza del nome, il nome, il codice prodotto e la versione. Ora gira il cursore del potenziometro in senso orario. Il Serial Monitor mostrerà i valori del potenziometro compresi tra 0 e 1023. (Girare il cursore in senso orario aumenta i valori e girarlo in senso antiorario li diminuisce.)</p>
 <p>Il LED blu sul modulo ATmega 168PA lampeggerà rapidamente e continuamente durante la lettura dei dati del sensore da Carduino utilizzando il protocollo di comunicazione I2C.</p>
 <h2 id="resources"><em><strong>Risorse</strong></em><a class="headerlink" href="#resources" title="Link permanente">¶</a></h2>

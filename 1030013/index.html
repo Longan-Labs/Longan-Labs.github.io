@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="CANBed M4 (1030013) · Discontinued — Check the DB9 pinout, configure Arduino IDE and find the SAME51G19A bootloader and CAN FD example.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed M4 - Longan Docs</title>
-      
-    
+  <title>CANBed M4 (1030013) · CAN FD bootloader - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030013/">
+    <meta property="og:title" content="CANBed M4 (1030013) · CAN FD bootloader">
+    <meta property="og:description" content="CANBed M4 (1030013) · Discontinued — Check the DB9 pinout, configure Arduino IDE and find the SAME51G19A bootloader and CAN FD example.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed M4 (1030013) · CAN FD bootloader">
+    <meta name="twitter:description" content="CANBed M4 (1030013) · Discontinued — Check the DB9 pinout, configure Arduino IDE and find the SAME51G19A bootloader and CAN FD example.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030013", "name": "CANBed M4"}, "description": "CANBed M4 (1030013) \u00b7 Discontinued \u2014 Check the DB9 pinout, configure Arduino IDE and find the SAME51G19A bootloader and CAN FD example.", "headline": "CANBed M4 (1030013) \u00b7 CAN FD bootloader", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030013/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030013/", "name": "CANBed M4", "position": 3}]}}, "name": "CANBed M4", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030013/"}</script>
   
   
     
@@ -2429,6 +2442,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed M4</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2443,7 +2475,7 @@
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><a href="https://www.longan-labs.cc/1030013.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png" /></a></p>
+<p><a href="https://www.longan-labs.cc/1030013.html"><img alt="CANBed M4" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png"/></a></p>
 <p>CAN Bus is a common industrial bus because of its long travel distance, medium communication speed and high reliability. 
 It is commonly found on modern machine tools, such as an automotive diagnostic bus.
 This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A mcu and MCP2542FD CAN transceiver to achieve the CAN-FD capability. </p>
@@ -2653,7 +2685,7 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 </div>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="CANBed M4 ICs" src="../images/recovered/1030013-Details_of_CANBed-13.jpg" /></p>
+<p><img alt="CANBed M4 ICs" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-13.jpg"/></p>
 <ul>
 <li>CAN-FD and CAN2.0</li>
 <li>ATSAME51G19A 32bit Cortex M4 core</li>
@@ -2713,7 +2745,7 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 <p class="admonition-title">Note</p>
 <p>In consideration of convenient transportation and cost reduction, there are some materials that you need to solder by hand. If you don't have soldering iron tools, you can also ask our engineers to do it for you. After you place an order, email info@longan-labs.</p>
 </div>
-<p><img alt="CANBed M4 kit" src="../images/recovered/1030013-Details_of_CANBed-08.jpg" /></p>
+<p><img alt="CANBed M4 kit" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-08.jpg"/></p>
 <ol>
 <li>CANBed M4 PCBA</li>
 <li>sub-D connector</li>
@@ -2723,7 +2755,7 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 <li>3x3 2.54 Header x 1</li>
 </ol>
 <h3 id="pin-out">Pin out<a class="headerlink" href="#pin-out" title="Permanent link">&para;</a></h3>
-<p><a href="../images/recovered/1030013-Details_of_CANBed-03.png"><img alt="CANBed M4 pinout" src="../images/recovered/1030013-Details_of_CANBed-03.png" /></a></p>
+<p><a href="../images/recovered/1030013-Details_of_CANBed-03.png"><img alt="CANBed M4 pinout" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-03.png"/></a></p>
 <p><strong>1.9x2 IO Pin OUT:</strong> </p>
 <p>The IO of Atsame51 is list out here. </p>
 <p><strong>2.ATSAME51G19A:</strong></p>
@@ -2792,7 +2824,7 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 </tbody>
 </table>
 <p><strong>7.Switch for the 120Ω terminal resistor for CAN Bus</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif" /></p>
+<p style="text-align:center"><img alt="CANBed M4 — CAN termination" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 
 <p>If you use this board on the end of the CAN bus, please put this switch to 120Ω. For more detail about the CAN bus protocol, please refer to the
 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
@@ -2858,9 +2890,9 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 </table>
 <p>If you want to use the OBD protocol, you don't need to make any changes to the hardware.</p>
 <p>If you need to use the CAN Open protocol, first we look at the back side of the PCB board, you can see the Pads below,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg" /></p>
+<p><img alt="CANBed M4 — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>These pads are connected to the OBD side by default. We have to prepare a knife to disconnect the OBD side, and then use an electric soldering iron to solder the CAN Open side of the pads.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png" /></p>
+<p><img alt="CANBed M4 — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started-with-arduino-ide"><em><strong>Getting Started with Arduino IDE</strong></em><a class="headerlink" href="#getting-started-with-arduino-ide" title="Permanent link">&para;</a></h2>
 <hr />
 <h3 id="arduino-ide-setup"><em><strong>Arduino IDE Setup</strong></em><a class="headerlink" href="#arduino-ide-setup" title="Permanent link">&para;</a></h3>
@@ -2904,15 +2936,15 @@ This CANBed M4 is the latest board of the CANBed family, with the ATSAME51G19A m
 <p>Open J-Flash software, Click to select the MCU.</p>
 </li>
 </ol>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/1.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/1.png"/></p>
 <p>6.Find SAME51G19A</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/2.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/2.png"/></p>
 <p>7.Point to the bootloader file</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/3.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/3.png"/></p>
 <p>8.Connect SWD interface to the board. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/4.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/4.jpg"/></p>
 <p>9.Click on Program Device, if everything is ok, you saved the board now. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/5.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/productFiles/master/1030013/5.png"/></p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Permanent link">&para;</a></h2>
 <hr />
 <div class="admonition tip">

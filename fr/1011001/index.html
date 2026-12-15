@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Carte de température — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Carte de température (1011001) · Production arrêtée — Vérifiez l’adresse I2C et lisez la température du LM75A avec Carduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Carte de température · Guides produits - Longan Docs</title>
-      
-    
+  <title>Carte de température (1011001) · LM75A - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1011001/">
+    <meta property="og:title" content="Carte de température (1011001) · LM75A">
+    <meta property="og:description" content="Carte de température (1011001) · Production arrêtée — Vérifiez l’adresse I2C et lisez la température du LM75A avec Carduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Carte de température (1011001) · LM75A">
+    <meta name="twitter:description" content="Carte de température (1011001) · Production arrêtée — Vérifiez l’adresse I2C et lisez la température du LM75A avec Carduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011001", "name": "Carte de temp\u00e9rature"}, "description": "Carte de temp\u00e9rature (1011001) \u00b7 Production arr\u00eat\u00e9e \u2014 V\u00e9rifiez l\u2019adresse I2C et lisez la temp\u00e9rature du LM75A avec Carduino.", "headline": "Carte de temp\u00e9rature (1011001) \u00b7 LM75A", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1011001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#cards", "name": "S\u00e9rie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1011001/", "name": "Carte de temp\u00e9rature", "position": 3}]}}, "name": "Carte de temp\u00e9rature", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1011001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Carte de température · Guides produits
+              Carte de température
             
           </span>
         </div>
@@ -2263,11 +2276,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Série Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Carte de température</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1011001/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2282,7 +2314,7 @@
 <p>Nous proposons de petites séries à partir de 100 unités. Pour un devis, écrivez à <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
+<p><img alt="Carte de température" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
 <p>La carte de température est équipée d'un convertisseur de température LM75A utilisant un capteur de température intégré basé sur un gap et une technique de conversion A/à D à sigma-delta. Elle supporte une interface I2C à deux fils. La face avant de la carte de température comporte les composants suivants.</p>
 <ul>
 <li>Capteur de température numérique LM75A</li>
@@ -2301,7 +2333,7 @@
 </ul>
 <h2 id="i2c-address"><em><strong>Adresse I2C</strong></em><a class="headerlink" href="#i2c-address" title="Lien permanent">¶</a></h2>
 <p>La carte de température à l'adresse par défaut de l'usine I2C de 0x01. L'adresse par défaut de l'usine I2C est imprimée au dos de la carte.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
+<p><img alt="Carte de température — Adresse I2C" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>Broches</strong></em><a class="headerlink" href="#pins" title="Lien permanent">¶</a></h2>
 <p>Le connecteur de bord comporte 30 contacts dorés, soit 15 par face.</p>
 <p>Au recto (Temperature card), la flèche blanche indique la broche #1. Les repères imprimés sont 1, 15 et 29. En partant de 1, comptez les numéros impairs de droite à gauche. Exemples donnés dans le texte anglais : 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2320,7 +2352,7 @@
 </ul>
 <h3 id="i2c-bus-and-uart-test-point"><em><strong>Point de test du bus I2C et du UART</strong></em><a class="headerlink" href="#i2c-bus-and-uart-test-point" title="Lien permanent">¶</a></h3>
 <p>Vous pouvez soudé un connecteur détachable (droit, espacement de pin de 0.1") sur le point de test du bus I2C. Le bus I2C nécessite deux fils pour communiquer avec le dispositif : une ligne de données série (SDA) et une ligne d'horloge série (SCL). Il existe également une ligne RX, une ligne TX, une ligne VCC et une ligne GND qui ne font pas partie de l'interface I2C.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
 <h2 id="how-to-use"><em><strong>Utilisation</strong></em><a class="headerlink" href="#how-to-use" title="Lien permanent">¶</a></h2>
 <p>Vous pouvez insérer Temperature card dans le connecteur de bord de l’une des cartes Longan suivantes.</p>
 <ul>
@@ -2349,7 +2381,7 @@
 </ul>
 <h3 id="reading-temperature"><em><strong>Lecture de la température</strong></em><a class="headerlink" href="#reading-temperature" title="Lien permanent">¶</a></h3>
 <p>Le code d'exemple peut être chargé dans Arduino IDE en cliquant sur <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
 <p>Si vous rencontrez des difficultés pour charger le sketch ReadSensor dans les exemples, vous pouvez copier et coller le code ci-dessous dans l'éditeur Arduino.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2428,20 +2460,20 @@ float getValue(int s)
 </code></pre></div>
 <p>Branchez le câble USB Type-C sur le connecteur USB du Carduino et branchez l'autre extrémité sur votre ordinateur.</p>
 <p>Ensuite, indiquez à l'IDE Arduino d'utiliser le Carduino. Pour cela, cliquez sur <strong>Tools &gt; Board &gt; Carduino 32U4</strong> dans la section Longen AVR Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
 <p>Puis sélectionnez le port approprié dans <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
 <p>Ensuite, téléchargez le programme en cliquant sur <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
 <p>Il faudra un certain temps pour compiler et télécharger le sketch sur le Carduino.</p>
 <p>Une fois le programme téléchargé, ouvrez le moniteur série en cliquant sur <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
 <p>Dans le moniteur série, choisissez 115200 bauds dans la liste déroulante. Entrez un chiffre ou un caractère, par exemple 1, puis cliquez sur <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
 <p>Tout d'abord, il affichera les informations de l'appareil de votre carte de température telles que l'adresse I2C, l'identifiant de l'appareil, le nombre de capteurs, la longueur du nom, le nom, SKU et la version. Ensuite, il produira continuellement la température.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
+<p><img alt="Carte de température — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
 <p>L'LED bleue du module ATmega 168P clignote rapidement et de façon continue pendant la lecture de la température effectuée par Carduino via le protocole de communication I2C.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
 
 
 

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="OBD-II CAN Bus Dev Kit (1030002) — Connect the serial CAN module to the OBD-II cable and follow the Arduino setup example.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN Bus Dev Kit - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN Bus Dev Kit (1030002) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030002/">
+    <meta property="og:title" content="OBD-II CAN Bus Dev Kit (1030002) · Arduino">
+    <meta property="og:description" content="OBD-II CAN Bus Dev Kit (1030002) — Connect the serial CAN module to the OBD-II cable and follow the Arduino setup example.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN Bus Dev Kit (1030002) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN Bus Dev Kit (1030002) — Connect the serial CAN module to the OBD-II cable and follow the Arduino setup example.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030002", "name": "OBD-II CAN Bus Dev Kit"}, "description": "OBD-II CAN Bus Dev Kit (1030002) \u2014 Connect the serial CAN module to the OBD-II cable and follow the Arduino setup example.", "headline": "OBD-II CAN Bus Dev Kit (1030002) \u00b7 Arduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030002/", "name": "OBD-II CAN Bus Dev Kit", "position": 3}]}}, "name": "OBD-II CAN Bus Dev Kit", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030002/"}</script>
   
   
     
@@ -2207,6 +2220,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN Bus Dev Kit</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2216,7 +2248,7 @@
 
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg" /></p>
+<p><img alt="OBD-II CAN Bus Dev Kit — Part List" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg"/></p>
 <p>This kit allows you to interface with your vehicle's OBD-II interface. The kit includes a Serial CAN Bus module as well as a OBD-II Connector, with this kit you can get data from your vehicle easily. We provide an tutorial which is based on Arduino.</p>
 <p>OBD-II (short for On-Board Diagnostics, Second Generation) is a set of standards for implementing a computer based system to control emissions from vehicles. It was first introduced in the United States in 1994, and became a requirement on all 1996 and newer US vehicles. Other countries, including Canada, parts of the European Union, Japan, Australia, and Brazil adopted similar legislation. A large portion of the modern vehicle fleet supports OBD-II or one of its regional flavors.</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>CAN BUS PRODUCTS LIST OF LONGAN LABS</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="Permanent link">&para;</a></h3>
@@ -2351,7 +2383,7 @@
 </div>
 <h2 id="hardware-overview-of-serial-can-bus-module"><em><strong>Hardware Overview of Serial CAN Bus Module</strong></em><a class="headerlink" href="#hardware-overview-of-serial-can-bus-module" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png" /></p>
+<p><img alt="OBD-II CAN Bus Dev Kit — Hardware Overview" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4 pin 2.0mm Grove Connector</li>
 <li>Power and status led indicator</li>
@@ -2361,17 +2393,17 @@
 </ol>
 <h2 id="hardware-connection"><em><strong>Hardware Connection</strong></em><a class="headerlink" href="#hardware-connection" title="Permanent link">&para;</a></h2>
 <p>The kit includes an OBD-II connector, below is pins define of the connector. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg"/></p>
 <p>The kit includes a cable as well, you need a soldering iron to connect the cable to the connector. 
 As shown below.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png" /> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png"/> </p>
 <p>The OBD-II connect wired as below:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png" /> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png"/> </p>
 <h2 id="getting-started-with-arduino"><em><strong>Getting Started with Arduino</strong></em><a class="headerlink" href="#getting-started-with-arduino" title="Permanent link">&para;</a></h2>
 <p>Here we will make a demo to read some value from a vehicle with an Arduino.</p>
 <p>Download Arduino library of the board from <a href="https://github.com/Longan-Labs/Serial_CAN_Arduino">Github</a></p>
 <p>Open the example "obd_demo".</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png"/></p>
 <p>For this example, we use D2 as RX of software serial, D3 as TX.
 So you should connect D2 to TX of Serial can bus module, and D3 to RX. </p>
 <p>After upload the sketch to Arduino, you can try connect OBD-II connector to your vehicle. </p>
@@ -2390,6 +2422,9 @@ So you should connect D2 to TX of Serial can bus module, and D3 to RX. </p>
 
 
 
+
+  
+  
 
 
 

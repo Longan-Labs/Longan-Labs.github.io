@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II-RF-Entwicklungskit — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="OBD-II-RF-Entwicklungskit (1030015) · Eingestellt — Funksender und seriellen Empfänger verwenden und CAN-Bitrate und Filter einstellen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II-RF-Entwicklungskit · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>OBD-II-RF-Entwicklungskit (1030015) · AT-Befehle - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1030015/">
+    <meta property="og:title" content="OBD-II-RF-Entwicklungskit (1030015) · AT-Befehle">
+    <meta property="og:description" content="OBD-II-RF-Entwicklungskit (1030015) · Eingestellt — Funksender und seriellen Empfänger verwenden und CAN-Bitrate und Filter einstellen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II-RF-Entwicklungskit (1030015) · AT-Befehle">
+    <meta name="twitter:description" content="OBD-II-RF-Entwicklungskit (1030015) · Eingestellt — Funksender und seriellen Empfänger verwenden und CAN-Bitrate und Filter einstellen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030015", "name": "OBD-II-RF-Entwicklungskit"}, "description": "OBD-II-RF-Entwicklungskit (1030015) \u00b7 Eingestellt \u2014 Funksender und seriellen Empf\u00e4nger verwenden und CAN-Bitrate und Filter einstellen.", "headline": "OBD-II-RF-Entwicklungskit (1030015) \u00b7 AT-Befehle", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1030015/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#can-bus", "name": "CAN-Bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1030015/", "name": "OBD-II-RF-Entwicklungskit", "position": 3}]}}, "name": "OBD-II-RF-Entwicklungskit", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1030015/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II-RF-Entwicklungskit · Produkthandbücher
+              OBD-II-RF-Entwicklungskit
             
           </span>
         </div>
@@ -2541,11 +2554,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN-Bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II-RF-Entwicklungskit</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1030015/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2561,7 +2593,7 @@
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
+<p><a href=""><img alt="OBD-II-RF-Entwicklungskit" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
 <p>Normalerweise gibt es ein OBD-II-Interface im Fahrzeug, das es dem Benutzer ermöglicht, Daten über das CAN-Bus-Interface zu lesen, wie z. B. Fahrzeuggeschwindigkeit, Motorgeschwindigkeit, Öltemperatur usw. Wir haben auch einige OBD-II-verbundene Produkte entwickelt, wie das OBD-II CAN-Bus GPS Dev Kit, das die über OBD-II gelesenen Daten auf eine SD-Karte speichert.</p>
 <p>Während der Nutzung von OBD wird normalerweise ein OBD-II-Kabel benötigt, um das Fahrzeug zu verbinden. Die Verkabelung ist einfach, aber das Verstecken des Kabels ist schwierig. Dazu haben wir dieses OBD-II RF Dev Kit entwickelt. </p>
 <p>Dieses Set besteht aus zwei Teilen, die wir Sender und Empfänger nennen. Der Sender wird in das OBD-II-Interface des Fahrzeugs eingesteckt und verfügt über eine CAN-Bus- und eine RF-Kommunikation, wodurch die durch den CAN-Bus gelesenen Daten über RF an den entfernten Endpunkt übermittelt werden können. Der Empfänger ist ein Serieller RF-Modul, das die von dem Empfangsende bereitgestellten Daten über den seriellen Port an das Mikrokontrollsystem sendet.</p>
@@ -2701,7 +2733,7 @@
 <li>Das Empfängermodul</li>
 <li>Grove-Kabel</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="Permanentlink">¶</a></h2>
 <hr/>
 <h3 id="arduino-code">Arduino-Code<a class="headerlink" href="#arduino-code" title="Permanentlink">¶</a></h3>
@@ -2725,13 +2757,13 @@
 <h3 id="hardware-connection">Hardwareanschluss<a class="headerlink" href="#hardware-connection" title="Permanentlink">¶</a></h3>
 <p>Zuerst wird das AAA-Batterieschirm auf Longan Core 01 eingesteckt, dann wird der I2C_LCD an den I2C-Anschluss auf dem AAA-Batterieschirm eingesteckt, und der serielle RF-Modul im OBD-II RF Dev Kit wird an den A0-Anschluss eingesteckt.</p>
 <p>Wie unten dargestellt:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
 <p>Für den Transmitter stecken Sie ihn in die OBD-II-Schnittstelle Ihres Fahrzeugs, wie unten dargestellt:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
 <h3 id="upload-the-code">Code hochladen<a class="headerlink" href="#upload-the-code" title="Permanentlink">¶</a></h3>
 <p>Wir liefern ein <a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library">Arduino-Bibliothek für OBD-II RF Dev kit</a>, das müssen Sie zunächst installieren. Außerdem müssen Sie das <a href="https://github.com/SparkingStudio/I2C_LCD/raw/master/resources/I2C_LCD_Library.zip">Bibliothek für I2C_LCD</a> installieren. Dann laden Sie das <a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library/blob/main/examples/obd_demo2/obd_demo2.ino">Code für die Demo</a> herunter und laden es auf Longan Core 01 hoch.</p>
 <p>Wenn nichts Ungewöhnliches passiert, sollte auf dem LCD die Geschwindigkeit und die Drehzahl des Motors angezeigt werden, wie unten dargestellt:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
 <p>Wenn Sie weitere Parameter lesen möchten, können Sie sich an <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-II_PIDs</a> wenden</p>
 <h2 id="at-command"><em><strong>AT-Befehl</strong></em><a class="headerlink" href="#at-command" title="Permanentlink">¶</a></h2>
 <hr/>

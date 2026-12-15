@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed FD Pinout, Arduino Setup and Schematics - Longan Docs</title>
-      
-    
+  <title>CANBed FD (1030009) Pinout, Arduino Setup and Schematics - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030009/">
+    <meta property="og:title" content="CANBed FD (1030009) Pinout, Arduino Setup and Schematics">
+    <meta property="og:description" content="Set up CANBed FD in Arduino IDE, check GPIO and DB9 pinouts, and find the Longan CAN FD library and revision-specific Eagle files.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed FD (1030009) Pinout, Arduino Setup and Schematics">
+    <meta name="twitter:description" content="Set up CANBed FD in Arduino IDE, check GPIO and DB9 pinouts, and find the Longan CAN FD library and revision-specific Eagle files.">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/images/1030009/db9.jpg">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/images/1030009/db9.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030009", "name": "CANBed FD"}, "description": "Set up CANBed FD in Arduino IDE, check GPIO and DB9 pinouts, and find the Longan CAN FD library and revision-specific Eagle files.", "headline": "CANBed FD (1030009) Pinout, Arduino Setup and Schematics", "image": "https://docs.longan-labs.cc/images/1030009/db9.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030009/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030009/", "name": "CANBed FD", "position": 3}]}}, "name": "CANBed FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030009/"}</script>
   
   
     
@@ -2513,6 +2526,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed FD</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2528,7 +2560,7 @@
 </nav>
 
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><a href="https://longan-labs.cc/products/1030009"><img alt="CANBed FD development board" src="../images/1030009/db9.jpg" /></a></p>
+<p><a href="https://longan-labs.cc/products/1030009"><img alt="CANBed FD development board" src="../images/1030009/db9.jpg"/></a></p>
 <p>CANBed FD is a CAN FD dev board with Atmega32U4 microcontroller inside, which has <strong>32KB</strong> of Flash and <strong>2.5KB</strong> of RAM. The operating frequency is <strong>16MHz</strong>, which can meet most embedded applications. There's <strong>Arduino Leonardo bootloader</strong> inside the <strong>Atmega32U4</strong>. If you have used the Arduino IDE, programming will not be a problem for you. You can also use AVR Studio for development, we provide ICSP interface.</p>
 <p>CANBed FD uses <strong>MCP2517FD</strong> as CAN controller and <strong>MCP2542</strong> (<em>MCP2557</em>) as CAN receiver, which are high-performance CAN Bus chip, can work in both CAN 2.0 and CAN FD protocols at the same time. There is a Micro USB connector on the board, through which you can program the board or supply power to the board.There are one I2C, one UART, one SPI interface, 3 analog input interfaces and 8 digital IO on the board.</p>
 <p>We use a flexible way for CAN interface. You can use 4PIN Terminal or DB9 connector. DB9 connector uses OBD-II mode by default. You can also configure CAN Open mode on the hardware. The voltage input range of the CAN interface is 9-28V, which can provide a stable 5V/1A output.</p>
@@ -2581,7 +2613,7 @@
 <a href="../#can-bus">Browse all CAN bus modules, shields and kits</a></p>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="CANBed FD ICs" src="../images/recovered/1030009-Details_of_CANBed-12.jpg" /></p>
+<p><img alt="CANBed FD ICs" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-12.jpg"/></p>
 <ul>
 <li>Arduino Leonardo bootloader</li>
 <li>Work at CAN-FD and CAN 2.0</li>
@@ -2639,7 +2671,7 @@
 <p class="admonition-title">Note</p>
 <p>In consideration of convenient transportation and cost reduction, there are some materials that you need to solder by hand. If you don't have soldering iron tools, you can also ask our engineers to do it for you. After you place an order, email info@longan-labs.</p>
 </div>
-<p><img alt="CANBed FD kit" src="../images/recovered/1030009-Details_of_CANBed-07.jpg" /></p>
+<p><img alt="CANBed FD kit" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-07.jpg"/></p>
 <ol>
 <li>CANBed-FD PCBA</li>
 <li>sub-D connector</li>
@@ -2650,7 +2682,7 @@
 <li>Switch for 120Ω terminal resistor</li>
 </ol>
 <h3 id="pin-out">Pin out<a class="headerlink" href="#pin-out" title="Permanent link">&para;</a></h3>
-<p><img alt="CANBed FD pinout" src="../images/recovered/1030009-Details_of_CANBed-02.png" /></p>
+<p><img alt="CANBed FD pinout" loading="lazy" src="../images/recovered/1030009-Details_of_CANBed-02.png"/></p>
 <p><strong>1. GPIO - 9x2 I/O Pin OUT:</strong> </p>
 <p>The I/O of Atmega32U4 is list out here, which is consist of,</p>
 <ul>
@@ -2667,7 +2699,7 @@
 <p>When CAN Bus is transmitting data, these two leds blink. </p>
 <p><strong>5. DB9 connector or Terminal for CAN Bus</strong></p>
 <p><strong>6. Switch for the 120Ω terminal resistor for CAN Bus</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif" /></p>
+<p style="text-align:center"><img alt="CANBed FD — CAN termination" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 
 <p>If you use this board on the end of the CAN bus, please put this switch to 120Ω. For more detail about the CAN bus protocol, please refer to the
 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
@@ -2736,9 +2768,9 @@
 </table>
 <p>If you want to use the OBD protocol, you don't need to make any changes to the hardware.</p>
 <p>If you need to use the CAN Open protocol, first we look at the back side of the PCB board, you can see the Pads below,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg" /></p>
+<p><img alt="CANBed FD — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>These pads are connected to the OBD side by default. We have to prepare a knife to disconnect the OBD side, and then use an electric soldering iron to solder the CAN Open side of the pads.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png" /></p>
+<p><img alt="CANBed FD — DB9 connector" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="getting-started"><em><strong>Getting Started</strong></em><a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h2>
 <hr />
 <p>Here we use the Arduino IDE as a demonstration, through this chapter you can learn how to get started with CANBed FD.
@@ -2799,7 +2831,7 @@ You need a micro USB cable to connect the CANBed FD Dev board to the computer.</
 <p>We can use CANBed to get data from a vehicle, we take the vehicle speed for an example here. </p>
 <p>You can use our products to read data from cars. Here we provide a simple example by which you can read the speed and revs from a car. This is the <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-based PIDs protocol</a>. Regarding the deeper technology of OBD, we can't provide support at present. You may need to have some understanding of the car's protocol. After all, we are more of a hardware supplier.</p>
 <p>The interface of OBD is as follows,</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png" /></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>There're 4 pins we need to connect.</p>
 <table>
 <thead>

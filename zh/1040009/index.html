@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Longan Core 01 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="Longan Core 01 (1040009) · 已停产 — 查看 Arduino UNO 兼容板的接口、驱动安装步骤和原理图。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Longan Core 01 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>Longan Core 01 (1040009) · 驱动安装 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040009/">
+    <meta property="og:title" content="Longan Core 01 (1040009) · 驱动安装">
+    <meta property="og:description" content="Longan Core 01 (1040009) · 已停产 — 查看 Arduino UNO 兼容板的接口、驱动安装步骤和原理图。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Longan Core 01 (1040009) · 驱动安装">
+    <meta name="twitter:description" content="Longan Core 01 (1040009) · 已停产 — 查看 Arduino UNO 兼容板的接口、驱动安装步骤和原理图。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/1040008-2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/1040008-2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040009", "name": "Longan Core 01"}, "description": "Longan Core 01 (1040009) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u67e5\u770b Arduino UNO \u517c\u5bb9\u677f\u7684\u63a5\u53e3\u3001\u9a71\u52a8\u5b89\u88c5\u6b65\u9aa4\u548c\u539f\u7406\u56fe\u3002", "headline": "Longan Core 01 (1040009) \u00b7 \u9a71\u52a8\u5b89\u88c5", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/1040008-2.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040009/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040009/", "name": "Longan Core 01", "position": 3}]}}, "name": "Longan Core 01", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040009/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Longan Core 01 · 产品指南
+              Longan Core 01
             
           </span>
         </div>
@@ -2173,11 +2186,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Longan Core 01</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040009/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2192,7 +2224,7 @@
 <p>可按需小批量生产，100 件起（含 100 件）。询价请发邮件至 <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>。</p>
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/1040008-2.jpg"/></p>
+<p><img alt="Longan Core 01" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/1040008-2.jpg"/></p>
 <p>Longan Core 01是由Longan Labs推出的Arduino UNO兼容开发板。我们将把Longan Core系列化，因为这是首款产品，因此命名为01。Longan Core 01是一款超低成本开发板，价格低于Arduino UNO的一半。此外，我们采用了更常见的Type-C接口，更加稳定。同时，我们在Longan Core 01上增加了一个按钮，连接到D2引脚，用户可利用此按钮进行一些简单的交互操作，无需额外接入按钮。</p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <ul>
@@ -2245,7 +2277,7 @@
 </tbody>
 </table>
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/hw.png"/></p>
+<p><img alt="Longan Core 01 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Core_01_Resources/master/images/hw.png"/></p>
 <ol>
 <li>Type-C USB连接器</li>
 <li>电源电平开关</li>

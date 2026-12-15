@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Tarjeta de pantalla OLED — Consulta la distribución de pines, los pasos de configuración y ejemplos de código para tu dispositivo.">
+        <meta name="description" content="Tarjeta de pantalla OLED (1014001) · Descatalogado — Consulta los pines SPI y prueba el ejemplo de pantalla monocroma de 128 × 64.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Tarjeta de pantalla OLED · Guías de productos - Longan Docs</title>
-      
-    
+  <title>Tarjeta de pantalla OLED (1014001) · SPI - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/es/1014001/">
+    <meta property="og:title" content="Tarjeta de pantalla OLED (1014001) · SPI">
+    <meta property="og:description" content="Tarjeta de pantalla OLED (1014001) · Descatalogado — Consulta los pines SPI y prueba el ejemplo de pantalla monocroma de 128 × 64.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tarjeta de pantalla OLED (1014001) · SPI">
+    <meta name="twitter:description" content="Tarjeta de pantalla OLED (1014001) · Descatalogado — Consulta los pines SPI y prueba el ejemplo de pantalla monocroma de 128 × 64.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1014001", "name": "Tarjeta de pantalla OLED"}, "description": "Tarjeta de pantalla OLED (1014001) \u00b7 Descatalogado \u2014 Consulta los pines SPI y prueba el ejemplo de pantalla monocroma de 128 \u00d7 64.", "headline": "Tarjeta de pantalla OLED (1014001) \u00b7 SPI", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg", "inLanguage": "es", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/es/1014001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/", "name": "Gu\u00edas de productos", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/#cards", "name": "Serie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/1014001/", "name": "Tarjeta de pantalla OLED", "position": 3}]}}, "name": "Tarjeta de pantalla OLED", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/es/1014001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Tarjeta de pantalla OLED · Guías de productos
+              Tarjeta de pantalla OLED
             
           </span>
         </div>
@@ -2241,11 +2254,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guías de productos">
+      
+        
+          <a href="../">Guías de productos</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Serie Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Tarjeta de pantalla OLED</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traducción automática. Comprueba las conexiones y los datos técnicos en el original en inglés.
       <a href="../../1014001/" data-lang-link="en">Original en inglés</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2260,7 +2292,7 @@
 <p>Fabricamos lotes pequeños a partir de 100 unidades. Solicita un presupuesto en <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Introducción</strong></em><a class="headerlink" href="#introduction" title="Enlace permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg"/></p>
+<p><img alt="Tarjeta de pantalla OLED" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/1014001-1.jpg"/></p>
 <p>La tarjeta de visualización OLED cuenta con UG-2864KSWLG01 tipo plegable módulo OELD que proporciona 128x64 píxeles monocromáticos. La tarjeta OLED utiliza protocolo SPI para comunicarse con el Carduinol. </p>
 <h2 id="specifications"><em><strong>Especificaciones</strong></em><a class="headerlink" href="#specifications" title="Enlace permanente">¶</a></h2>
 <ul>
@@ -2319,17 +2351,17 @@
 <h3 id="sample-code"><em><strong>Código de ejemplo</strong></em><a class="headerlink" href="#sample-code" title="Enlace permanente">¶</a></h3>
 <p>La tarjeta de pantalla OLED requiere dos bibliotecas para funcionar: Adafruit_SSD1306, que maneja la comunicación de bajo nivel con el hardware, y Adafruit_GFX, que permite añadir funciones gráficas como líneas, círculos y texto. No es necesario instalarlas por separado. Se instalarán en tu Arduino IDE durante la instalación de los Longan AVR Boards.</p>
 <p>En Arduino IDE, abre el ejemplo desde File &gt; Examples &gt; Adafruit SSD1306 &gt; ssd1306_128x64_spi. Elige el ejemplo SPI y evita el de I2C.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-1.png"/></p>
+<p><img alt="Tarjeta de pantalla OLED — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-1.png"/></p>
 <p>En Arduino IDE, abre Tools &gt; Board y selecciona Carduino 32U4 en la sección Longen AVR Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-2.png"/></p>
+<p><img alt="Tarjeta de pantalla OLED — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-2.png"/></p>
 <p>Luego selecciona el puerto adecuado en Herramientas &gt; Puerto &gt; (el puerto serie/COM de tu Carduino).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-3.png"/></p>
+<p><img alt="Tarjeta de pantalla OLED — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-3.png"/></p>
 <p>Luego, cargue el programa haciendo clic en Sketch &gt; Subir.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-4.png"/></p>
+<p><img alt="Tarjeta de pantalla OLED — Configuración de Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/arduino-ide-setup-4.png"/></p>
 <p>Tendrá que pasar algún tiempo para compilar y subir el esquema al Carduino.</p>
 <p>Una vez subido, primero la tarjeta OLED Display mostrará el logotipo de 'LONGAN CARDS' (un bitmap) seguido de algunos objetos gráficos interesantes como píxeles, líneas, círculos, triángulos, texto, bitmaps animados etc.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-1.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1014001/oled-2.png"/></p>
 <h2 id="resources"><em><strong>Recursos</strong></em><a class="headerlink" href="#resources" title="Enlace permanente">¶</a></h2>
 <ul>
 <li>Archivos de Eagle · <a href="https://github.com/Longan-Labs/EagleFile_Cards/tree/master/1014001_OLED_Display_Card">https://github.com/Longan-Labs/EagleFile_Cards/tree/master/1014001_OLED_Display_Card</a></li>

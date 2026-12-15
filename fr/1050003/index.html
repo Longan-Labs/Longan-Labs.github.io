@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Squama Ethernet avec CAN FD — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Squama Ethernet avec CAN FD (1050003) · Production arrêtée — Configurez Arduino IDE et testez les exemples Ethernet W5500 et bus CAN.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Squama Ethernet avec CAN FD · Guides produits - Longan Docs</title>
-      
-    
+  <title>Squama Ethernet avec CAN FD (1050003) · Serveur web W5500 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1050003/">
+    <meta property="og:title" content="Squama Ethernet avec CAN FD (1050003) · Serveur web W5500">
+    <meta property="og:description" content="Squama Ethernet avec CAN FD (1050003) · Production arrêtée — Configurez Arduino IDE et testez les exemples Ethernet W5500 et bus CAN.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Squama Ethernet avec CAN FD (1050003) · Serveur web W5500">
+    <meta name="twitter:description" content="Squama Ethernet avec CAN FD (1050003) · Production arrêtée — Configurez Arduino IDE et testez les exemples Ethernet W5500 et bus CAN.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1050003", "name": "Squama Ethernet avec CAN FD"}, "description": "Squama Ethernet avec CAN FD (1050003) \u00b7 Production arr\u00eat\u00e9e \u2014 Configurez Arduino IDE et testez les exemples Ethernet W5500 et bus CAN.", "headline": "Squama Ethernet avec CAN FD (1050003) \u00b7 Serveur web W5500", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/main.jpg", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1050003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#electronics", "name": "\u00c9lectronique", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1050003/", "name": "Squama Ethernet avec CAN FD", "position": 3}]}}, "name": "Squama Ethernet avec CAN FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1050003/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Squama Ethernet avec CAN FD · Guides produits
+              Squama Ethernet avec CAN FD
             
           </span>
         </div>
@@ -2439,11 +2452,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Électronique</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Squama Ethernet avec CAN FD</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1050003/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2459,7 +2491,7 @@
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/main.jpg"/></a></p>
+<p><a href=""><img alt="Squama Ethernet avec CAN FD" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/main.jpg"/></a></p>
 <p>Squama est une série de produits. Cette série de produits a une apparence standard, avec une taille générale de 62x30mm. La série intègre un MCU et des périphériques avec la fonction de communication, qui est adapté pour les applications liées à l'IoT.</p>
 <p>Squama Ethernet avec CAN FD est le deuxième produit de la série Squama. La carte intègre un microcontrôleur performant basé sur <strong>Cortex M4</strong> et un composant de contrôle Ethernet <strong>W5500</strong>, qui peut être utilisé par les utilisateurs pour développer des applications Ethernet ainsi que CAN FD.</p>
 <p><strong>WS2812 LED</strong> et les boutons utilisateur sont également intégrés sur la carte, ce qui peut faciliter certaines interactions. Plus important encore, Squama Ethernet avec CAN FD supporte <strong>PoE</strong> (Alimentation sur Ethernet), ce qui rend les câblages plus simples. Un seul câble réseau est nécessaire pour accomplir la transmission des signaux et l'alimentation.</p>
@@ -2507,7 +2539,7 @@
 <li>En-tête 8pin (hommes et femmes)</li>
 </ul>
 <h3 id="hardware-overview_1">Présentation du matériel<a class="headerlink" href="#hardware-overview_1" title="Lien permanent">¶</a></h3>
-<p><img alt="Squama Ethernet with CAN FD" src="../images/1050003/hw.png"/></p>
+<p><img alt="Squama Ethernet with CAN FD" loading="lazy" src="../images/1050003/hw.png"/></p>
 <p><strong>1. Indicateurs LED:</strong> </p>
 <ul>
 <li>R: Réinitialisation (rouge)</li>
@@ -2526,7 +2558,7 @@
 <p><strong>B. Réinitialiser le bouton</strong></p>
 <p><strong>C. puce ATSAMD21G18</strong></p>
 <h3 id="pin-output">SORTIE PIN<a class="headerlink" href="#pin-output" title="Lien permanent">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/pinout.png"/></p>
+<p><img alt="Squama Ethernet avec CAN FD — Brochage" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050003/pinout.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Remarque</p>
 <p>Le RX/TX utilise Serial1 dans le code</p>
@@ -2544,14 +2576,14 @@
 <h3 id="install-ethernet-library">Installer la bibliothèque Ethernet<a class="headerlink" href="#install-ethernet-library" title="Lien permanent">¶</a></h3>
 <p>Le <a href="https://github.com/arduino-libraries/Ethernet">Bibliothèque Arduino Ethernet</a> fonctionne bien avec la carte Squama Ethernet.</p>
 <p>Commencez par installer la bibliothèque : ouvrez votre IDE Arduino, Sketch &gt; Inclure une bibliothèque &gt; Gérer les bibliothèques...</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library.jpg"/></p>
 <p>Entrer ethernet, vous trouverez la bibliothèque, assurez-vous d'être en version V2.0.0 ou supérieure.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/install_library2.jpg"/></p>
 <h3 id="connect-cable">Câble de connexion<a class="headerlink" href="#connect-cable" title="Lien permanent">¶</a></h3>
 <p>Ici, vous avez besoin d'un câble réseau et d'un câble TypeC. Connectez la plaque de développement Squama Ethernet au routeur via le câble réseau et au ordinateur via le câble TypeC.</p>
 <h3 id="run-example-code-webserver">Exécuter le code exemple (WebServer)<a class="headerlink" href="#run-example-code-webserver" title="Lien permanent">¶</a></h3>
 <p>Nous prenons WebServer comme exemple. Ouvrez d'abord le code de WebServer.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example.jpg"/></p>
 <p>Certain parties du code peuvent nécessiter des modifications. Si votre routeur limite l'adresse MAC à Internet, alors vous devez modifier l'adresse MAC. Et l'adresse IPAddress sur la ligne 28 du code doit être modifiée pour correspondre au même segment que votre adresse passerelle. Mon adresse passerelle est 192.168.31.1, donc j'ai modifié mon IPAddress à 192.168.31.177. Si vous utilisez un ordinateur sous système d'exploitation Windows, vous pouvez obtenir votre adresse passerelle en tapant win+R &gt; cmd &gt; ipconfig.</p>
 <div class="highlight"><pre><span></span><code><span class="c1">// Enter a MAC address and IP address for your controller below.</span>
 <span class="c1">// The IP address will be dependent on your local network:</span>
@@ -2561,9 +2593,9 @@
 <span class="nf">IPAddress</span><span class="w"> </span><span class="nf">ip</span><span class="p">(</span><span class="mi">192</span><span class="p">,</span><span class="w"> </span><span class="mi">168</span><span class="p">,</span><span class="w"> </span><span class="mi">31</span><span class="p">,</span><span class="w"> </span><span class="mi">177</span><span class="p">);</span>
 </code></pre></div>
 <p>Après une mise à jour du code réussie, ouvrez le moniteur série.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_serial.jpg"/></p>
 <p>Ouvrez un navigateur web et saisissez l'adresse affichée dans le monitor série, vous pourrez alors obtenir les données envoyées par Squama Ethernet.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/example_web.jpg"/></p>
 <p>La bibliothèque contient également de nombreux exemples pratiques, y compris les suivants, sans les détailler ici.</p>
 <ul>
 <li>AdvancedChatServer</li>
@@ -2591,7 +2623,7 @@
 <h3 id="use-the-ws2812b-on-the-board">Utiliser le WS2812B sur la plaque<a class="headerlink" href="#use-the-ws2812b-on-the-board" title="Lien permanent">¶</a></h3>
 <p>Nous avons déjà intégré la bibliothèque aux exemples.</p>
 <p>Dans Arduino IDE, ouvrez l’exemple via File &gt; Examples &gt; Adafruit DMA neopixel library &gt; strandtest.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1050001/ws2812.jpg"/></p>
 <h3 id="use-the-usr-button-on-the-board">Utiliser le bouton USR sur la plaque<a class="headerlink" href="#use-the-usr-button-on-the-board" title="Lien permanent">¶</a></h3>
 <div class="highlight"><pre><span></span><code><span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinBtn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">11</span><span class="p">;</span>
 <span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinLed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">13</span><span class="p">;</span>

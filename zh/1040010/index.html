@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="串口射频模块 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="串口射频模块 (1040010) · 已停产 — 了解多个射频模块之间的串口无线通信，查看原理图。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>串口射频模块 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>串口射频模块 (1040010) · UART - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040010/">
+    <meta property="og:title" content="串口射频模块 (1040010) · UART">
+    <meta property="og:description" content="串口射频模块 (1040010) · 已停产 — 了解多个射频模块之间的串口无线通信，查看原理图。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="串口射频模块 (1040010) · UART">
+    <meta name="twitter:description" content="串口射频模块 (1040010) · 已停产 — 了解多个射频模块之间的串口无线通信，查看原理图。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040010", "name": "\u4e32\u53e3\u5c04\u9891\u6a21\u5757"}, "description": "\u4e32\u53e3\u5c04\u9891\u6a21\u5757 (1040010) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u4e86\u89e3\u591a\u4e2a\u5c04\u9891\u6a21\u5757\u4e4b\u95f4\u7684\u4e32\u53e3\u65e0\u7ebf\u901a\u4fe1\uff0c\u67e5\u770b\u539f\u7406\u56fe\u3002", "headline": "\u4e32\u53e3\u5c04\u9891\u6a21\u5757 (1040010) \u00b7 UART", "image": "https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040010/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040010/", "name": "\u4e32\u53e3\u5c04\u9891\u6a21\u5757", "position": 3}]}}, "name": "\u4e32\u53e3\u5c04\u9891\u6a21\u5757", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040010/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              串口射频模块 · 产品指南
+              串口射频模块
             
           </span>
         </div>
@@ -2151,11 +2164,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">串口射频模块</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040010/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2171,7 +2203,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg"/></a></p>
+<p><a href=""><img alt="串口射频模块" src="https://raw.githubusercontent.com/Longan-Labs/Serial_RF_Module_Resources/main/serial_rf_module.jpg"/></a></p>
 <p>使用串行RF模块可以为你的应用提供最简便的无线通信和控制功能，其便捷性相当于从串口读取信号。</p>
 <p>你可以使用两个或多个串行RF模块。当向其中一个模块的串口输出数据时，所有其他串行RF模块的串口将立即接收到该数据。</p>
 <p>串行RF模块在开阔环境下的通信距离可达120米，可满足大多数应用需求。</p>

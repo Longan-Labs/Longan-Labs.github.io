@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Kit de développement Wio ESP32 CAN — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Kit de développement Wio ESP32 CAN · Production arrêtée — Configurez Arduino IDE pour l’ESP32-C3 et testez les exemples LoRa et CAN FD.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Kit de développement Wio ESP32 CAN · Guides produits - Longan Docs</title>
-      
-    
+  <title>Kit de développement Wio ESP32 CAN · LoRa · CAN FD - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/can_esp32/">
+    <meta property="og:title" content="Kit de développement Wio ESP32 CAN · LoRa · CAN FD">
+    <meta property="og:description" content="Kit de développement Wio ESP32 CAN · Production arrêtée — Configurez Arduino IDE pour l’ESP32-C3 et testez les exemples LoRa et CAN FD.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kit de développement Wio ESP32 CAN · LoRa · CAN FD">
+    <meta name="twitter:description" content="Kit de développement Wio ESP32 CAN · Production arrêtée — Configurez Arduino IDE pour l’ESP32-C3 et testez les exemples LoRa et CAN FD.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "Kit de d\u00e9veloppement Wio ESP32 CAN"}, "description": "Kit de d\u00e9veloppement Wio ESP32 CAN \u00b7 Production arr\u00eat\u00e9e \u2014 Configurez Arduino IDE pour l\u2019ESP32-C3 et testez les exemples LoRa et CAN FD.", "headline": "Kit de d\u00e9veloppement Wio ESP32 CAN \u00b7 LoRa \u00b7 CAN FD", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/can_esp32/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#electronics", "name": "\u00c9lectronique", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/can_esp32/", "name": "Kit de d\u00e9veloppement Wio ESP32 CAN", "position": 3}]}}, "name": "Kit de d\u00e9veloppement Wio ESP32 CAN", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/can_esp32/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Kit de développement Wio ESP32 CAN · Guides produits
+              Kit de développement Wio ESP32 CAN
             
           </span>
         </div>
@@ -2295,11 +2308,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Électronique</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Kit de développement Wio ESP32 CAN</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../can_esp32/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2315,7 +2347,7 @@
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png"/></p>
+<p><img alt="Kit de développement Wio ESP32 CAN" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/1.png"/></p>
 <p>Wio ESP32 CAN Dev Kit est basé sur le module ESP32C3 et Wio-E5 STM32WLE5JC, et prend en charge la communication CAN FD, CAN2.0. Il prend en charge les normes industrielles, fournit un boîtier étanche et est livré avec une grande extensibilité et compatibilité. Il est idéal pour le piratage de voiture et la gestion du réseau de capteurs Long Range.</p>
 <h2 id="features"><em><strong>Caractéristiques</strong></em><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
 <hr/>
@@ -2335,7 +2367,7 @@
 <li>Distance de communication de LoRa: 10km dans la nature</li>
 </ul>
 <h2 id="part-list"><em><strong>Liste des composants</strong></em><a class="headerlink" href="#part-list" title="Lien permanent">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/esp32_can/2.png"/></p>
 <ul>
 <li>Carte Wio ESP32 CAN x 1</li>
 <li>2.4G Antenne Wi-Fi pour ESP32 </li>
@@ -2350,13 +2382,13 @@
 <p>Lancer l'IDE Arduino et naviguer vers <strong>File &gt; Preferences</strong> et remplir <strong>URLs supplémentaires du gestionnaire de cartes</strong> avec ce qui suit,</p>
 <div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_board.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_board.png"/></p>
 <p>Naviguer vers <strong>Tools &gt; Board &gt; Boards Manager</strong>, saisir la clé <strong>"esp32"</strong> dans la zone de recherche, sélectionner la version la plus récente de <strong>esp32</strong> et l'installer.</p>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_esp32c3.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/XIAO_WiFi/add_esp32c3.png"/></p>
 <p>Après que les composants soient correctement installés, veuillez sélectionner XIAO_ESP32C2 lors de la compilation de votre code. </p>
 <h2 id="usage-for-lora"><em><strong>Utilisation pour LoRa</strong></em><a class="headerlink" href="#usage-for-lora" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/l/o/lora-e5_size-08_1.png"/></p>
+<p><img alt="" loading="lazy" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/l/o/lora-e5_size-08_1.png"/></p>
 <p>Le kit utilise <a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-Tape-Reel-p-5302.html?queryID=2cbb30b1280192454046b598f1688680&amp;objectID=5302&amp;indexName=bazaar_retailer_products">Module Wio-E5 Wireless</a> comme contrôleur LoRa, nous disposons déjà d'un tutoriel détaillé sur ce sujet.</p>
 <p>Veuillez consulter <a href="https://wiki.seeedstudio.com/LoRa-E5_STM32WLE5JC_Module/">Wiki pour le module Wio-E5 Wireless</a>.</p>
 <h2 id="usage-for-can-fd"><em><strong>Utilisation pour CAN FD</strong></em><a class="headerlink" href="#usage-for-can-fd" title="Lien permanent">¶</a></h2>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed 带外壳版 (ATmega32U4) — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="CANBed 带外壳版 (ATmega32U4) (1030022) · 已停产 — 查看带外壳版本的接口，用 Arduino 设置 CAN 过滤器并读取数据帧 ID。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed 带外壳版 (ATmega32U4) · 产品指南 - Longan Docs</title>
-      
-    
+  <title>CANBed 带外壳版 (ATmega32U4) (1030022) · MCP2515 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030022/">
+    <meta property="og:title" content="CANBed 带外壳版 (ATmega32U4) (1030022) · MCP2515">
+    <meta property="og:description" content="CANBed 带外壳版 (ATmega32U4) (1030022) · 已停产 — 查看带外壳版本的接口，用 Arduino 设置 CAN 过滤器并读取数据帧 ID。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed 带外壳版 (ATmega32U4) (1030022) · MCP2515">
+    <meta name="twitter:description" content="CANBed 带外壳版 (ATmega32U4) (1030022) · 已停产 — 查看带外壳版本的接口，用 Arduino 设置 CAN 过滤器并读取数据帧 ID。">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/zh/images/recovered/1030022-1030022-1.jpg">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/zh/images/recovered/1030022-1030022-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030022", "name": "CANBed \u5e26\u5916\u58f3\u7248 (ATmega32U4)"}, "description": "CANBed \u5e26\u5916\u58f3\u7248 (ATmega32U4) (1030022) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u67e5\u770b\u5e26\u5916\u58f3\u7248\u672c\u7684\u63a5\u53e3\uff0c\u7528 Arduino \u8bbe\u7f6e CAN \u8fc7\u6ee4\u5668\u5e76\u8bfb\u53d6\u6570\u636e\u5e27 ID\u3002", "headline": "CANBed \u5e26\u5916\u58f3\u7248 (ATmega32U4) (1030022) \u00b7 MCP2515", "image": "https://docs.longan-labs.cc/zh/images/recovered/1030022-1030022-1.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030022/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030022/", "name": "CANBed \u5e26\u5916\u58f3\u7248 (ATmega32U4)", "position": 3}]}}, "name": "CANBed \u5e26\u5916\u58f3\u7248 (ATmega32U4)", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030022/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed 带外壳版 (ATmega32U4) · 产品指南
+              CANBed 带外壳版 (ATmega32U4)
             
           </span>
         </div>
@@ -2617,11 +2630,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed 带外壳版 (ATmega32U4)</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030022/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2854,7 +2886,7 @@
 </div>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="CANBed V1 ICs" src="../images/recovered/1030008-Details_of_CANBed-11.jpg"/></p>
+<p><img alt="CANBed V1 ICs" loading="lazy" src="../images/recovered/1030008-Details_of_CANBed-11.jpg"/></p>
 <ul>
 <li>板载Atmega32U4微控制器，带有Arduino Leonardo启动加载程序</li>
 <li>MCP2515 CAN总线控制器和MCP2551 CAN总线收发器</li>
@@ -2904,11 +2936,11 @@
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="pin-out"><em>引脚定义</em><a class="headerlink" href="#pin-out" title="永久链接">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/pins_front.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/pins_back.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/pins_front.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/pins_back.jpg"/></p>
 <h3 id="size"><em>SIZE</em><a class="headerlink" href="#size" title="永久链接">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/size.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/dimension.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/size.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/dimension.jpg"/></p>
 <h2 id="getting-started"><em><strong>快速入门</strong></em><a class="headerlink" href="#getting-started" title="永久链接">¶</a></h2>
 <hr/>
 <p>在本节中，我们将演示如何使用Arduino IDE开始使用CANBed。你需要一根Micro USB数据线将CANBed开发板连接到电脑。</p>
@@ -2962,7 +2994,7 @@
 <p>本例演示如何用我们的硬件读取车速和发动机转速，采用的是<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>。更深入的 OBD 问题目前超出我们的硬件支持范围，您可能需要查阅具体车型的通信协议。</p>
 <p>使用CANBed，可以从车辆中获取数据。例如，可以使用我们的产品和<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>读取汽车的速度和转速。虽然我们可以提供硬件支持，但目前无法提供OBD深层技术的支持。在尝试获取数据前，建议对车辆的协议有一定的了解。</p>
 <p>下图为 OBD 接口。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>需要连接 4 个引脚。</p>
 <table>
 <thead>

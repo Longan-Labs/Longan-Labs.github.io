@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Présentation du système Cards — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Présentation du système Cards · Production arrêtée — Comparez les cartes et supports Longan Cards et vérifiez les broches d’alimentation, I2C, SPI et UART.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Présentation du système Cards · Guides produits - Longan Docs</title>
-      
-    
+  <title>Présentation du système Cards · I2C · SPI · UART - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/cards-system-summary/">
+    <meta property="og:title" content="Présentation du système Cards · I2C · SPI · UART">
+    <meta property="og:description" content="Présentation du système Cards · Production arrêtée — Comparez les cartes et supports Longan Cards et vérifiez les broches d’alimentation, I2C, SPI et UART.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Présentation du système Cards · I2C · SPI · UART">
+    <meta name="twitter:description" content="Présentation du système Cards · Production arrêtée — Comparez les cartes et supports Longan Cards et vérifiez les broches d’alimentation, I2C, SPI et UART.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "Pr\u00e9sentation du syst\u00e8me Cards"}, "description": "Pr\u00e9sentation du syst\u00e8me Cards \u00b7 Production arr\u00eat\u00e9e \u2014 Comparez les cartes et supports Longan Cards et v\u00e9rifiez les broches d\u2019alimentation, I2C, SPI et UART.", "headline": "Pr\u00e9sentation du syst\u00e8me Cards \u00b7 I2C \u00b7 SPI \u00b7 UART", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/cards-system-summary/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#cards", "name": "S\u00e9rie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/cards-system-summary/", "name": "Pr\u00e9sentation du syst\u00e8me Cards", "position": 3}]}}, "name": "Pr\u00e9sentation du syst\u00e8me Cards", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/cards-system-summary/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Présentation du système Cards · Guides produits
+              Présentation du système Cards
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Série Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Présentation du système Cards</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../cards-system-summary/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Nous proposons de petites séries à partir de 100 unités. Pour un devis, écrivez à <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png"/></p>
+<p><img alt="Présentation du système Cards" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/all-cards.png"/></p>
 <p><strong>'Longan Cards'</strong> est une plateforme de développement open source développée par Longan Labs. En tant que plateforme de développement plug-and-play, les cartes Longan vous permettent de construire rapidement une grande variété de prototypes et d'applications en un temps record. Un ensemble complet de bibliothèques Arduino et de nombreux exemples de code sont disponibles pour exploiter la plateforme des cartes Longan.</p>
 <blockquote>
 <p><strong><em>NOTE:</em></strong> La plupart des cartes Longan sont basées sur le protocole I2C.</p>
@@ -2327,7 +2359,7 @@
 <li>Pi Hap</li>
 </ul>
 <p>Toutes les cartes qui supportent le protocole I2C sont équipées d'une adresse I2C par défaut de fabrication unique, qui peut être trouvée sur le dos de la carte.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/i2c-address.png"/></p>
+<p><img alt="Présentation du système Cards — Adresse I2C" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/i2c-address.png"/></p>
 <h2 id="cards-and-boards"><em><strong>Cartes et plaques</strong></em><a class="headerlink" href="#cards-and-boards" title="Lien permanent">¶</a></h2>
 <p>Le tableau suivant présente le type, l'adresse I2C et le protocole de communication de chaque carte Longan.</p>
 <table>
@@ -2537,7 +2569,7 @@
 <p>Au recto (Temperature card), la flèche blanche indique la broche #1. Les repères imprimés sont 1, 15 et 29. En partant de 1, comptez les numéros impairs de droite à gauche. Exemples donnés dans le texte anglais : 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
 <p>Au verso (Temperature card), les contacts 2, 16 et 30 sont repérés. À partir de 2, comptez les numéros pairs de gauche à droite, soit 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30.</p>
 <p>Les doigts d'or de chaque carte Longan exposent tous ou une partie des pins illustrés dans le schéma suivant.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/pins.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/pins.png"/></p>
 <h3 id="gpio-pins"><em><strong>Pin GPIO</strong></em><a class="headerlink" href="#gpio-pins" title="Lien permanent">¶</a></h3>
 <p>Cet ensemble de pins d'entrée/sortie générales est destiné au Carduino. Le GPIO comprend des pins numériques, analogiques, I2C, SPI et UART. La plupart des pins peuvent produire une sortie PWM. De plus, tous les pins peuvent servir de pins d'interruption.</p>
 <ul>
@@ -2585,7 +2617,7 @@
 <li>Pi Hap</li>
 </ul>
 <p>Lors de l'insertion, la pointe blanche imprimée sur la carte doit pointer vers la pointe blanche imprimée près de l'ouverture du connecteur de bord. Une fois inséré, il peut communiquer avec le Carduino via la ligne I2C du board. Il se connecte également à la ligne de puissance commune du board.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/1016007-AAA-battery-card-switch-on.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/CardsSystemSummary/1016007-AAA-battery-card-switch-on.jpg"/></p>
 <h2 id="i2c-in-depth"><em><strong>I2C en profondeur</strong></em><a class="headerlink" href="#i2c-in-depth" title="Lien permanent">¶</a></h2>
 <p>Certaines des cartes Longan (tous les capteurs, actionneurs et cartes de communication) utilisent l'interface I2C pour communiquer avec le Carduino. Ils utilisent I2C pour lire/écrire les données et partagent le même registre I2C. Cela vous permet d'utiliser un seul code pour lire les données de toutes les cartes de capteur. Le tableau suivant présente la carte type du registre I2C d'une carte Longan.</p>
 <table>

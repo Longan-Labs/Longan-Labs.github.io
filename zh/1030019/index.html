@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed Dual — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="CANBed Dual (1030019) · 已停产 — 查看两路独立 CAN FD 接口的配置、接线和 Arduino 示例代码。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed Dual · 产品指南 - Longan Docs</title>
-      
-    
+  <title>CANBed Dual (1030019) · 双路 CAN FD 配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030019/">
+    <meta property="og:title" content="CANBed Dual (1030019) · 双路 CAN FD 配置">
+    <meta property="og:description" content="CANBed Dual (1030019) · 已停产 — 查看两路独立 CAN FD 接口的配置、接线和 Arduino 示例代码。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed Dual (1030019) · 双路 CAN FD 配置">
+    <meta name="twitter:description" content="CANBed Dual (1030019) · 已停产 — 查看两路独立 CAN FD 接口的配置、接线和 Arduino 示例代码。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030019", "name": "CANBed Dual"}, "description": "CANBed Dual (1030019) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u67e5\u770b\u4e24\u8def\u72ec\u7acb CAN FD \u63a5\u53e3\u7684\u914d\u7f6e\u3001\u63a5\u7ebf\u548c Arduino \u793a\u4f8b\u4ee3\u7801\u3002", "headline": "CANBed Dual (1030019) \u00b7 \u53cc\u8def CAN FD \u914d\u7f6e", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030019/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030019/", "name": "CANBed Dual", "position": 3}]}}, "name": "CANBed Dual", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030019/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed Dual · 产品指南
+              CANBed Dual
             
           </span>
         </div>
@@ -2473,7 +2486,26 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed Dual</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030019/" data-lang-link="en">英文原文</a>
       
@@ -2481,7 +2513,7 @@
           数字 I/O 数量也不一致，简介为 8 路，引脚表为 7 路。
         </p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2497,7 +2529,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png"/></p>
+<p><img alt="CANBed Dual" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png"/></p>
 <p>CANBed Dual 是一款基于 RP2040 的 CAN 总线开发板，带有 2 个独立的 CAN FD 接口。板上的 RP2040 配有 <strong>2MB</strong> 闪存和 <strong>264KB</strong> RAM，最高工作频率为 <strong>133MHz</strong>，适用于大多数嵌入式应用。</p>
 <p>CANBed Dual 使用 GD32E103CBT6 作为 CAN 控制器。开发板上有一个 Micro USB 连接器，通过它可以编程开发板或者向开发板提供电源。还有一个 I2C,一个 UART,一个 SPI 接口，3 模拟输入接口和 8 数字 IO 在开发板上。</p>
 <p>电路板上有一个6PIN接头用于连接CAN总线接口。CAN接口的电压输入范围为4.5-28V，可提供稳定的5V/1A输出。</p>
@@ -2718,7 +2750,7 @@
 </div>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-21.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-21.jpg"/></p>
 <ul>
 <li>强大的 RP2040 处理器</li>
 <li>2 独立 CAN FD 接口</li>
@@ -2774,7 +2806,7 @@
 <p class="admonition-title">注意</p>
 <p>为方便运输，套件中的插件元件默认未焊接，收到后需要自行焊接。如需我们焊接后发货，请在购买后联系 <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-20.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-20.jpg"/></p>
 <ol>
 <li>CANBed 双层PCB板 x 1</li>
 <li>6引脚终端连接器 x 1</li>
@@ -2783,7 +2815,7 @@
 <li>3x2 2.54 标题 x 1</li>
 </ol>
 <h3 id="pin-out">引脚定义<a class="headerlink" href="#pin-out" title="永久链接">¶</a></h3>
-<p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"/></a></p>
+<p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"><img alt="CANBed Dual — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"/></a></p>
 <div class="admonition note">
 <p class="admonition-title">注意</p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png">点击</a> 可以获得更大的图像。</p>
@@ -2801,7 +2833,7 @@
 <p><strong>4. CAN1 RX/TX 指标</strong></p>
 <p>当有数据通信时，LED 会闪烁。</p>
 <p><strong>5. CAN1 的 120Ω 终端电阻开关</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed Dual — CAN 终端电阻" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>若开发板位于 CAN 总线末端，请将开关拨至 120Ω 位置。有关 CAN 总线的更多说明，请参阅 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a>。</p>
 <p><strong>6. CAN 接口的 6Pin 终端</strong></p>
 <p><strong>7. BOOT</strong></p>
@@ -2820,7 +2852,7 @@
 <p>完成之后，点击“确定”按钮以保存新的首选项设置。</p>
 <p>从 <strong>Tools -&gt; Board</strong> 菜单打开开发板管理器（Boards Manager）。</p>
 <p>从类型下拉菜单中选择 All。然后在顶部搜索栏输入 longan。输入过程中，你会看到 Longan RP2040 板的包。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
+<p><img alt="CANBed Dual — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>点击 Longan Labs 的 Longan RP2040 板，然后点击安装按钮。</p>
 <p>安装完成后，关闭“板子管理器”窗口</p>
 <h3 id="download-the-install-the-library"><em><strong>下载并安装库</strong></em><a class="headerlink" href="#download-the-install-the-library" title="永久链接">¶</a></h3>

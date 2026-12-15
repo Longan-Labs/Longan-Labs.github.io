@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="GPS/BDS Module (1040005) · Discontinued — Adjust the Grove GPS/BDS module’s baud rate and output frequency with AT commands.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>GPS/BDS Module - Longan Docs</title>
-      
-    
+  <title>GPS/BDS Module (1040005) · AT commands - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1040005/">
+    <meta property="og:title" content="GPS/BDS Module (1040005) · AT commands">
+    <meta property="og:description" content="GPS/BDS Module (1040005) · Discontinued — Adjust the Grove GPS/BDS module’s baud rate and output frequency with AT commands.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GPS/BDS Module (1040005) · AT commands">
+    <meta name="twitter:description" content="GPS/BDS Module (1040005) · Discontinued — Adjust the Grove GPS/BDS module’s baud rate and output frequency with AT commands.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040005", "name": "GPS/BDS Module"}, "description": "GPS/BDS Module (1040005) \u00b7 Discontinued \u2014 Adjust the Grove GPS/BDS module\u2019s baud rate and output frequency with AT commands.", "headline": "GPS/BDS Module (1040005) \u00b7 AT commands", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1040005/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#electronics", "name": "Electronics", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1040005/", "name": "GPS/BDS Module", "position": 3}]}}, "name": "GPS/BDS Module", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1040005/"}</script>
   
   
     
@@ -2251,6 +2264,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Electronics</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">GPS/BDS Module</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2265,7 +2297,7 @@
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg" /></p>
+<p><img alt="GPS/BDS Module" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg"/></p>
 <p>This Grove - GPS/BDS module is base on the low cost and high perfermonce TD1030 module. It supports GPS, BDS as well as the GLONAS system.</p>
 <p>The sensitivity of tracking and acquisition both reach up to -163dBm, making it a great choice for personal navigation projects and location services, as well as an outstanding one among products of the same price class.</p>
 <h2 id="partlist"><em><strong>Partlist</strong></em><a class="headerlink" href="#partlist" title="Permanent link">&para;</a></h2>
@@ -2293,7 +2325,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Hardware Overview</strong></em><a class="headerlink" href="#hardware-overview" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png" /></p>
+<p><img alt="GPS/BDS Module — Hardware Overview" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png"/></p>
 <ol>
 <li>4 pin 2.0mm Grove Connector</li>
 <li>Power indicator</li>
@@ -2401,7 +2433,7 @@
 <h2 id="gps-usage"><em><strong>GPS Usage</strong></em><a class="headerlink" href="#gps-usage" title="Permanent link">&para;</a></h2>
 <p>The GPS Module use serial port to output the GPS data, you just need to connect this module to your PC via the USB type C cable, using any serial tool such as putty, you will be able to get the GPS data.</p>
 <p>As shown below:</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <p>In order to parse the received GPS data, you need to refer to the <a href="http://aprs.gids.nl/nmea/">http://aprs.gids.nl/nmea/</a>.</p>
 <h2 id="reference"><em><strong>Reference</strong></em><a class="headerlink" href="#reference" title="Permanent link">&para;</a></h2>
 <hr />
@@ -2415,6 +2447,9 @@
 
 
 
+
+  
+  
 
 
 

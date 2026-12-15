@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II CAN 总线开发套件 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="OBD-II CAN 总线开发套件 (1030002) — 连接串口 CAN 模块与 OBD-II 线缆，按 Arduino 示例完成配置。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN 总线开发套件 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN 总线开发套件 (1030002) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030002/">
+    <meta property="og:title" content="OBD-II CAN 总线开发套件 (1030002) · Arduino">
+    <meta property="og:description" content="OBD-II CAN 总线开发套件 (1030002) — 连接串口 CAN 模块与 OBD-II 线缆，按 Arduino 示例完成配置。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN 总线开发套件 (1030002) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN 总线开发套件 (1030002) — 连接串口 CAN 模块与 OBD-II 线缆，按 Arduino 示例完成配置。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030002", "name": "OBD-II CAN \u603b\u7ebf\u5f00\u53d1\u5957\u4ef6"}, "description": "OBD-II CAN \u603b\u7ebf\u5f00\u53d1\u5957\u4ef6 (1030002) \u2014 \u8fde\u63a5\u4e32\u53e3 CAN \u6a21\u5757\u4e0e OBD-II \u7ebf\u7f06\uff0c\u6309 Arduino \u793a\u4f8b\u5b8c\u6210\u914d\u7f6e\u3002", "headline": "OBD-II CAN \u603b\u7ebf\u5f00\u53d1\u5957\u4ef6 (1030002) \u00b7 Arduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030002/", "name": "OBD-II CAN \u603b\u7ebf\u5f00\u53d1\u5957\u4ef6", "position": 3}]}}, "name": "OBD-II CAN \u603b\u7ebf\u5f00\u53d1\u5957\u4ef6", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030002/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II CAN 总线开发套件 · 产品指南
+              OBD-II CAN 总线开发套件
             
           </span>
         </div>
@@ -2207,11 +2220,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN 总线开发套件</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030002/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2222,7 +2254,7 @@
 
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg"/></p>
+<p><img alt="OBD-II CAN 总线开发套件 — 配件清单" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg"/></p>
 <p>该套件允许您与车辆的OBD-II接口进行连接。套件包含一个串行CAN总线模块以及一个OBD-II连接器，通过该套件可以轻松获取车辆数据。我们提供了一个基于Arduino的教程。</p>
 <p>OBD-II（即车载诊断第二代）是一套用于实现基于计算机的系统以控制车辆排放的标准。它于1994年在美国首次引入，并成为1996年及之后所有美国车辆的强制要求。加拿大、欧盟部分地区、日本、澳大利亚和巴西等国家也采用了类似法规。现代车辆车队的大部分支持OBD-II或其区域变体。</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>Longan Labs CAN 总线产品一览</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="永久链接">¶</a></h3>
@@ -2357,7 +2389,7 @@
 </div>
 <h2 id="hardware-overview-of-serial-can-bus-module"><em><strong>串行 CAN 总线模块硬件概述</strong></em><a class="headerlink" href="#hardware-overview-of-serial-can-bus-module" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="OBD-II CAN 总线开发套件 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4针2.0mm Grove连接器</li>
 <li>电源和状态指示灯</li>
@@ -2367,16 +2399,16 @@
 </ol>
 <h2 id="hardware-connection"><em><strong>硬件连接</strong></em><a class="headerlink" href="#hardware-connection" title="永久链接">¶</a></h2>
 <p>该套件包含一个OBD-II连接器，以下是连接器引脚的定义。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg"/></p>
 <p>套件中还包含一根线缆。请按下图使用电烙铁将线缆焊接到连接器上。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png"/> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png"/> </p>
 <p>OBD-II 接口连接方式如下：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png"/> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png"/> </p>
 <h2 id="getting-started-with-arduino"><em><strong>从 Arduino 开始</strong></em><a class="headerlink" href="#getting-started-with-arduino" title="永久链接">¶</a></h2>
 <p>我们在这里演示一下 从一辆有 Arduino 的车辆读取一些值</p>
 <p>从 <a href="https://github.com/Longan-Labs/Serial_CAN_Arduino">Github</a> 下载板子的 Arduino 库</p>
 <p>打开示例"obd_demo".</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png"/></p>
 <p>在本示例中，我们使用D2作为软件串行的RX引脚，D3作为TX引脚。因此，您需要将D2连接到串行CAN总线模块的TX引脚，将D3连接到RX引脚。 </p>
 <p>将草图上传到Arduino后，您可以尝试将OBD-II连接器连接到您的车辆上。 </p>
 <p>打开串口监视器，尝试输入一个OBD-PIDs，看看是否能从您的车辆获取一些数值。 </p>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II 射频开发套件 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="OBD-II 射频开发套件 (1030015) · 已停产 — 查看射频发射端与串口接收端的用法，配置 CAN 速率和过滤器。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II 射频开发套件 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>OBD-II 射频开发套件 (1030015) · AT 指令 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030015/">
+    <meta property="og:title" content="OBD-II 射频开发套件 (1030015) · AT 指令">
+    <meta property="og:description" content="OBD-II 射频开发套件 (1030015) · 已停产 — 查看射频发射端与串口接收端的用法，配置 CAN 速率和过滤器。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II 射频开发套件 (1030015) · AT 指令">
+    <meta name="twitter:description" content="OBD-II 射频开发套件 (1030015) · 已停产 — 查看射频发射端与串口接收端的用法，配置 CAN 速率和过滤器。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030015", "name": "OBD-II \u5c04\u9891\u5f00\u53d1\u5957\u4ef6"}, "description": "OBD-II \u5c04\u9891\u5f00\u53d1\u5957\u4ef6 (1030015) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u67e5\u770b\u5c04\u9891\u53d1\u5c04\u7aef\u4e0e\u4e32\u53e3\u63a5\u6536\u7aef\u7684\u7528\u6cd5\uff0c\u914d\u7f6e CAN \u901f\u7387\u548c\u8fc7\u6ee4\u5668\u3002", "headline": "OBD-II \u5c04\u9891\u5f00\u53d1\u5957\u4ef6 (1030015) \u00b7 AT \u6307\u4ee4", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030015/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030015/", "name": "OBD-II \u5c04\u9891\u5f00\u53d1\u5957\u4ef6", "position": 3}]}}, "name": "OBD-II \u5c04\u9891\u5f00\u53d1\u5957\u4ef6", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030015/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II 射频开发套件 · 产品指南
+              OBD-II 射频开发套件
             
           </span>
         </div>
@@ -2541,11 +2554,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II 射频开发套件</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030015/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2561,7 +2593,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
+<p><a href=""><img alt="OBD-II 射频开发套件" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
 <p>通常车辆上都配有OBD-II接口，允许用户通过CAN总线接口读取一些数据，例如车速、发动机转速、油温等。我们还开发了一些OBD-II相关产品，例如OBD-II CAN总线GPS开发板，能够将通过OBD-II读取的数据存储到SD卡中。</p>
 <p>在使用OBD时，通常需要一根OBD-II电缆连接到车辆上。布线容易，但隐藏电缆较难。为此，我们设计了这款OBD-II RF开发套件。 </p>
 <p>该套件包含两个部分，我们称之为发射端和接收端。发射端插入车辆的OBD-II接口，集成了CAN总线接口和RF通信，可将通过CAN总线读取的数据通过RF传输到远程端。接收端是一个串行RF模块，可将接收端的数据通过串口发送到微控制器。</p>
@@ -2701,7 +2733,7 @@
 <li>接收模块</li>
 <li>Grove 数据线</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="arduino-code">Arduino 代码<a class="headerlink" href="#arduino-code" title="永久链接">¶</a></h3>
@@ -2725,13 +2757,13 @@
 <h3 id="hardware-connection">硬件连接<a class="headerlink" href="#hardware-connection" title="永久链接">¶</a></h3>
 <p>首先，我们将AAA电池扩展板插入Longan Core 01，然后将I2C_LCD插入AAA电池扩展板上的I2C接口，并将串行RF模块插入OBD-II RF开发套件的A0端口。</p>
 <p>如下所示：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
 <p>至于发射机，请插入您的车辆的 OBD-II 接口，如下所示:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
 <h3 id="upload-the-code">上传代码<a class="headerlink" href="#upload-the-code" title="永久链接">¶</a></h3>
 <p>我们提供了一个<a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library">用于 OBD-II RF 开发套件的 Arduino 库</a>，你需要先安装该库。你还需要安装<a href="https://github.com/SparkingStudio/I2C_LCD/raw/master/resources/I2C_LCD_Library.zip">I2C_LCD 库</a>。然后下载<a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library/blob/main/examples/obd_demo2/obd_demo2.ino">演示代码</a>，并将其上传到Longan Core 01。</p>
 <p>如果没有发生意外情况，LCD 上应显示速度和发动机转速，如下所示：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
 <p>如果你想读取其他参数，可以参考 <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-II_PIDs</a></p>
 <h2 id="at-command"><em><strong>AT命令</strong></em><a class="headerlink" href="#at-command" title="永久链接">¶</a></h2>
 <hr/>

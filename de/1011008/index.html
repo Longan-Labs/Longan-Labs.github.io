@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="BME280-Karte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="BME280-Karte (1011008) · Eingestellt — Temperatur, Feuchte und Luftdruck auslesen und I2C- und UART-Testpunkte finden.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>BME280-Karte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>BME280-Karte (1011008) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1011008/">
+    <meta property="og:title" content="BME280-Karte (1011008) · I2C">
+    <meta property="og:description" content="BME280-Karte (1011008) · Eingestellt — Temperatur, Feuchte und Luftdruck auslesen und I2C- und UART-Testpunkte finden.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BME280-Karte (1011008) · I2C">
+    <meta name="twitter:description" content="BME280-Karte (1011008) · Eingestellt — Temperatur, Feuchte und Luftdruck auslesen und I2C- und UART-Testpunkte finden.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011008", "name": "BME280-Karte"}, "description": "BME280-Karte (1011008) \u00b7 Eingestellt \u2014 Temperatur, Feuchte und Luftdruck auslesen und I2C- und UART-Testpunkte finden.", "headline": "BME280-Karte (1011008) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1011008/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1011008/", "name": "BME280-Karte", "position": 3}]}}, "name": "BME280-Karte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1011008/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              BME280-Karte · Produkthandbücher
+              BME280-Karte
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">BME280-Karte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1011008/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
+<p><img alt="BME280-Karte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
 <p>Die BME280-Karte verfügt über einen BOSCH-BME280-Sensor, der Feuchtigkeit, Druck und Temperatur liefert.</p>
 <p>Die BME280-Karte bietet folgende Sensoren über die Software I2C.</p>
 <ul>
@@ -2322,10 +2354,10 @@
 <li>LED-Anzeige – pulsiert, wenn Carduino Daten über I2C an/aus der Karte liest oder schreibt</li>
 <li>Zwei 4-polige SH1.0-Connectoren – ermöglichen die Verbindung mit MCUs oder Karten über Dupont-Kabel und kommunizieren über I2C.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-1.jpg"/></p>
 <h2 id="i2c-address"><em><strong>I2C-Adresse</strong></em><a class="headerlink" href="#i2c-address" title="Permanentlink">¶</a></h2>
 <p>Die voreingestellte I2C-Adresse 0x08 steht auf der Rückseite der Karte. Sie können sie über die Firmware der Karte ändern.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/1011008-2.jpg"/></p>
 <p>Die BME280-Karte verfügt über einen ATmaga168PA-Mikroprozessor, auf dem die Kartenfirmware ausgeführt wird (z. B.:<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011008_BME280_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011008_BME280_Card</a>). Die Karten-Firmware liest Daten vom BME280 (von allen 3 Sensoren; Temperatur, Luftfeuchtigkeit und Druck) und schreibt mit Software I2C auf den I2C-Bus.</p>
 <p>Die BME280-Karte funktioniert als I2C-Slave-Gerät. Sie können die Wire-Bibliothek (<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>) verwenden, um Daten von der Karte zu lesen. Die Daten können aus den „Sensorwert“-Register abgerufen werden, die von 0x30 bis 0x33F reichen. Jeder Sensorwert liefert 4 Bytes. Im folgenden Diagramm wird das Sensorwertformat dargestellt. Jeder Sensor hat sein eigenes Datenformat, wie im folgenden Diagramm gezeigt.</p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanentlink">¶</a></h2>
@@ -2346,13 +2378,13 @@
 </ul>
 <h2 id="i2c-and-uart-test-point"><em><strong>I2C und UART Test Point</strong></em><a class="headerlink" href="#i2c-and-uart-test-point" title="Permanentlink">¶</a></h2>
 <p>Sie können einen Breakaway-Header (gerade, Abstand 0.1“) an den I2C- und UART-Testpunkten aufschrauben. Sie können damit jedes I2C-Gerät über die SAL- und SCL-Pins verbinden. Außerdem können Sie ein Gerät mit seriellen Schnittstellen über RX- und TX-Pins verbinden. Die Pins VCC und GND können verwendet werden, um Geräte mit einem Betriebsspannungsbedarf von 5V zu versorgen.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/test-point.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/test-point.png"/></p>
 <h2 id="updating-card-firmware"><em><strong>Firmware der Karte aktualisieren</strong></em><a class="headerlink" href="#updating-card-firmware" title="Permanentlink">¶</a></h2>
 <p>Es kann vorkommen, dass Sie das Firmware-Image der Karte aktualisieren möchten. In diesem Fall zeigt dieser Abschnitt Ihnen, wie dies erfolgt.</p>
 <ul>
 <li>Nehmen Sie die BME280-Karte und schrauben Sie die beiden UART-Steckplätze auf der Rückseite auf.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>Stecken Sie die BME280-Karte in einen der Edge-Connector-Stellen des Extension-Boards.</li>
 <li>Verbinden Sie die Erweiterungsplatine mit Ihrem Computer über einen Type-C-USB-Kabel.</li>
@@ -2391,7 +2423,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Senosr-Daten lesen</strong></em><a class="headerlink" href="#reading-senosr-data" title="Permanentlink">¶</a></h3>
 <p>Öffnen Sie das Beispiel in der Arduino IDE über File &gt; Examples &gt; LonganCards &gt; ReadSensor.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-1.png"/></p>
+<p><img alt="BME280-Karte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-1.png"/></p>
 <p>Wenn Sie Schwierigkeiten haben, den ReadSensor-Code aus den Beispielen zu laden, können Sie den folgenden Code in den Arduino-Editor einfügen.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2470,18 +2502,18 @@ float getValue(int s)
 </code></pre></div>
 <p>Verbinden Sie den Type-C-USB-Kabel mit dem USB-Anschluss des Carduino und das andere Ende mit Ihrem Computer.</p>
 <p>Öffnen Sie in der Arduino IDE Tools &gt; Board und wählen Sie unter Longen AVR Boards den Eintrag Carduino 32U4.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-2.png"/></p>
+<p><img alt="BME280-Karte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-2.png"/></p>
 <p>Wählen Sie dann den richtigen Port unter Tools &gt; Port &gt; (die serielle/COM-Schnittstelle Ihres Carduino) aus.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-3.png"/></p>
+<p><img alt="BME280-Karte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-3.png"/></p>
 <p>Als nächstes laden Sie das Programm, indem Sie auf Sketch &gt; Upload klicken.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-4.png"/></p>
+<p><img alt="BME280-Karte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-4.png"/></p>
 <p>Es dauert einige Zeit, bis der Sketch auf die Carduino hochgeladen wird.</p>
 <p>Nach dem Hochladen öffnen Sie den Serial-Viewer, indem Sie auf Tools &gt; Serial Monitor klicken.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-5.png"/></p>
+<p><img alt="BME280-Karte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/arduino-ide-setup-5.png"/></p>
 <p>Im Serial Monitor wählen Sie aus der Dropdown-Liste 115200 Baud aus. Geben Sie dann eine Zahl oder einen Buchstaben ein (z. B. 1) und klicken Sie auf die Schaltfläche „Senden“.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-1.png"/></p>
+<p><img alt="BME280-Karte — Serieller Monitor" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-1.png"/></p>
 <p>Zuerst wird die Geräteinformation Ihrer BME280-Karte ausgegeben, wie z. B. I2C-Adresse, Geräte-ID, Anzahl der Sensoren, Namenlänge, Name, SKU und Version. Danach wird kontinuierlich Temperatur, Feuchtigkeit, Druck und Höhe ausgegeben.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-output.png"/></p>
+<p><img alt="BME280-Karte — Serieller Monitor" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011008/serial-monitor-output.png"/></p>
 <p>Hier ist die Liste der Einheiten, die mit jedem Sensor gelesen werden.</p>
 <ul>
 <li>Temperatur - Celsius (°C)</li>

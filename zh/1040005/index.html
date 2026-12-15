@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="GPS/BDS 模块 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="GPS/BDS 模块 (1040005) · 已停产 — 使用 AT 指令调整 Grove GPS/BDS 模块的波特率和输出频率。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>GPS/BDS 模块 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>GPS/BDS 模块 (1040005) · AT 指令 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040005/">
+    <meta property="og:title" content="GPS/BDS 模块 (1040005) · AT 指令">
+    <meta property="og:description" content="GPS/BDS 模块 (1040005) · 已停产 — 使用 AT 指令调整 Grove GPS/BDS 模块的波特率和输出频率。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GPS/BDS 模块 (1040005) · AT 指令">
+    <meta name="twitter:description" content="GPS/BDS 模块 (1040005) · 已停产 — 使用 AT 指令调整 Grove GPS/BDS 模块的波特率和输出频率。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040005", "name": "GPS/BDS \u6a21\u5757"}, "description": "GPS/BDS \u6a21\u5757 (1040005) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u4f7f\u7528 AT \u6307\u4ee4\u8c03\u6574 Grove GPS/BDS \u6a21\u5757\u7684\u6ce2\u7279\u7387\u548c\u8f93\u51fa\u9891\u7387\u3002", "headline": "GPS/BDS \u6a21\u5757 (1040005) \u00b7 AT \u6307\u4ee4", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040005/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040005/", "name": "GPS/BDS \u6a21\u5757", "position": 3}]}}, "name": "GPS/BDS \u6a21\u5757", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040005/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              GPS/BDS 模块 · 产品指南
+              GPS/BDS 模块
             
           </span>
         </div>
@@ -2251,11 +2264,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">GPS/BDS 模块</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040005/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2271,7 +2303,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg"/></p>
+<p><img alt="GPS/BDS 模块" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg"/></p>
 <p>这个 Grove - GPS/BDS 模块是基于低成本和高渗透率的 TD1030 模块。它支持 GPS,BDS 以及 GLONAS 系统。</p>
 <p>跟踪和获取的敏感性达到-163dBm,使其成为个人导航项目和定位服务的一大选择，也是同类产品中的杰出选择。</p>
 <h2 id="partlist"><em><strong>配件清单</strong></em><a class="headerlink" href="#partlist" title="永久链接">¶</a></h2>
@@ -2299,7 +2331,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>硬件概览</strong></em><a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png"/></p>
+<p><img alt="GPS/BDS 模块 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png"/></p>
 <ol>
 <li>4针2.0mm Grove连接器</li>
 <li>电源指示灯</li>
@@ -2407,7 +2439,7 @@
 <h2 id="gps-usage"><em><strong>GPS 使用</strong></em><a class="headerlink" href="#gps-usage" title="永久链接">¶</a></h2>
 <p>GPS 模块通过串口输出 GPS 数据，你只需将该模块通过 USB-C 线连接到你的 PC，并使用任何串口工具（如 PuTTY），即可获取 GPS 数据。</p>
 <p>如下所示：</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <p>为了解析接收到的GPS数据，你需要参考<a href="http://aprs.gids.nl/nmea/">http://aprs.gids.nl/nmea/</a>。</p>
 <h2 id="reference"><em><strong>参考资料</strong></em><a class="headerlink" href="#reference" title="永久链接">¶</a></h2>
 <hr/>

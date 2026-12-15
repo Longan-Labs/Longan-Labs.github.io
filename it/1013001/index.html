@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Carduino 328 — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="Carduino 328 (1013001) · Fuori produzione — Configura Arduino IDE e individua i connettori SPI, UART e a 10 pin.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Carduino 328 · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>Carduino 328 (1013001) · Configurazione di Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/1013001/">
+    <meta property="og:title" content="Carduino 328 (1013001) · Configurazione di Arduino">
+    <meta property="og:description" content="Carduino 328 (1013001) · Fuori produzione — Configura Arduino IDE e individua i connettori SPI, UART e a 10 pin.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Carduino 328 (1013001) · Configurazione di Arduino">
+    <meta name="twitter:description" content="Carduino 328 (1013001) · Fuori produzione — Configura Arduino IDE e individua i connettori SPI, UART e a 10 pin.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/1013001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/1013001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1013001", "name": "Carduino 328"}, "description": "Carduino 328 (1013001) \u00b7 Fuori produzione \u2014 Configura Arduino IDE e individua i connettori SPI, UART e a 10 pin.", "headline": "Carduino 328 (1013001) \u00b7 Configurazione di Arduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/1013001-1.jpg", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/1013001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#cards", "name": "Serie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/1013001/", "name": "Carduino 328", "position": 3}]}}, "name": "Carduino 328", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/1013001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Carduino 328 · Guide dei prodotti
+              Carduino 328
             
           </span>
         </div>
@@ -2373,11 +2386,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Serie Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Carduino 328</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../1013001/" data-lang-link="en">Originale inglese</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2392,7 +2424,7 @@
 <p>Produciamo piccoli lotti a partire da 100 unità. Per un preventivo scrivi a <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/1013001-1.jpg"/></p>
+<p><img alt="Carduino 328" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/1013001-1.jpg"/></p>
 <p>Carduino 328 è la nuova scheda di sviluppo appartenente alla famiglia Longan Cards. Come suggerisce il nome, è piccola, pari a un terzo di una carta di credito, sottile e leggera.</p>
 <p>Carduino 328 è una scheda a microcontrollore basata sull'ATmega328P. Puoi usarla con qualsiasi scheda Longan inserendola in uno dei slot del connettore laterale. Il Carduino 328 supporta tutte le schede Longan.</p>
 <p>Carduino 328 è collegabile, il che significa che puoi inserirlo in una delle seguenti schede.</p>
@@ -2433,7 +2465,7 @@
 <p>Sul fronte (Carduino 328), la freccia bianca indica il pin #1. Sono contrassegnati i contatti 1, 15 e 29. Parti da 1 e conta i numeri dispari da destra a sinistra. Il testo originale riporta come esempi 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
 <p>Sul retro (Carduino 328) sono indicati i contatti 2, 16 e 30. Parti da 2 e conta i numeri pari da sinistra a destra, ossia 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30.</p>
 <p>La tabella riporta i numeri dei pin e le loro funzioni. Le funzioni dei pin del Carduino sono esattamente identiche a quelle dei pin dell'Arduino UNO.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/pin-mapping.png"/></p>
+<p><img alt="Carduino 328 — Piedinatura" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/pin-mapping.png"/></p>
 <h3 id="power-connections"><em><strong>Connessioni di alimentazione</strong></em><a class="headerlink" href="#power-connections" title="Link permanente">¶</a></h3>
 <p>Carduino 328 può essere alimentato tramite uno dei board con batteria AAA a 5V.</p>
 <p>I seguenti pin permettono di alimentare il Carduino con batterie (scheda a batteria AAA) attraverso uno dei board Longan.</p>
@@ -2524,16 +2556,16 @@
 <p>Scarica Arduino IDE da <a href="https://www.arduino.cc/en/Main/Software">https://www.arduino.cc/en/Main/Software</a>. Funziona su Windows, Linux e Mac OS X. Esegui il programma di installazione per il tuo sistema. Su Windows puoi anche scaricare l’archivio ZIP ed estrarlo sul disco locale.</p>
 <p>Al termine dell’installazione, avvia Arduino IDE.</p>
 <p>Copia e incolla il link sottostante nell'opzione URL del gestore <strong>Piattaforme aggiuntive</strong> in <strong>Preferenze di Arduino IDE</strong> (<strong>File &gt; Preferences</strong>).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Le schede Longan AVR incluse nel pacchetto supportano il Longan Card, il Carduino 328 e il Carduino 32U4.</p>
 <p>Una volta completato, fai clic sul pulsante <strong>OK</strong> per salvare le nuove impostazioni.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>Nel menu <strong>Tools -&gt; Board</strong>, apri il gestore delle schede (Boards Manager).</p>
 <p>Seleziona <strong>Tutto</strong> dal menu a discesa Tipo. Poi inserisci <strong>longan</strong> nella barra di ricerca in alto. Mentre scrivi, vedrai il <strong>Pacchetto Longan AVR</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>Fai clic sul <strong>Longan AVR di Longan Labs</strong> e poi sul pulsante <strong>Install</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>Una volta installato, chiudi la finestra <strong>Manager schede</strong>.</p>
 <h2 id="how-to-use"><em><strong>Utilizzo</strong></em><a class="headerlink" href="#how-to-use" title="Link permanente">¶</a></h2>
 <p>Carduino 328 può essere collegato a uno dei slot di connettore a margine disponibili nei seguenti board.</p>
@@ -2554,13 +2586,13 @@
 <h3 id="blink"><em><strong>Blink</strong></em><a class="headerlink" href="#blink" title="Link permanente">¶</a></h3>
 <p>Cominceremo con qualcosa di molto semplice: un LED che si accende e si spegne ripetutamente, producendo un effetto di lampeggiamento piacevole. Il Carduino 328 ha un LED integrato sulla pin 13 (equivalente Arduino UNO) che emette una luce azzurra intensa quando è acceso. Puoi trovarlo sul lato anteriore del Carduino 328.</p>
 <p>Ora puoi caricare il primo sketch "Blink" sulla Carduino 328. L'IDE Arduino fornisce un esempio eccellente per accendere un LED. Non è necessario digitare nulla, basta fare clic su <strong>File &gt; Example &gt; 01.Basics &gt; Blink</strong> sotto <strong>Esempi integrati</strong> nell'IDE Arduino.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-1.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-1.png"/></p>
 <p>Successivamente, fai indicare all'IDE Arduino di utilizzare la Carduino. Per farlo, fai clic su <strong>Tools &gt; Board &gt; Arduino/Genuino UNOi</strong> sotto <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-2.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-2.png"/></p>
 <p>Poi seleziona la porta corretta in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino 238)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-3.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-3.png"/></p>
 <p>Successivamente, carica il programma cliccando su <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-4.png"/></p>
+<p><img alt="Carduino 328 — Configurazione di Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-4.png"/></p>
 <p>Richiederà del tempo compilare e caricare lo sketch sul Carduino.</p>
 <p>Se hai problemi a caricare lo schizzo Blink dagli esempi, puoi copiare e incollare il codice qui sotto nell'editor Arduino.</p>
 <div class="highlight"><pre><span></span><code>/*

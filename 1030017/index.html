@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="I2C CAN Bus Module (1030017) — Use the I2C register map to set CAN filters and exchange frames with Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>I2C CAN Bus Module - Longan Docs</title>
-      
-    
+  <title>I2C CAN Bus Module (1030017) · I2C registers - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030017/">
+    <meta property="og:title" content="I2C CAN Bus Module (1030017) · I2C registers">
+    <meta property="og:description" content="I2C CAN Bus Module (1030017) — Use the I2C register map to set CAN filters and exchange frames with Arduino.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="I2C CAN Bus Module (1030017) · I2C registers">
+    <meta name="twitter:description" content="I2C CAN Bus Module (1030017) — Use the I2C register map to set CAN filters and exchange frames with Arduino.">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030017", "name": "I2C CAN Bus Module"}, "description": "I2C CAN Bus Module (1030017) \u2014 Use the I2C register map to set CAN filters and exchange frames with Arduino.", "headline": "I2C CAN Bus Module (1030017) \u00b7 I2C registers", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030017/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030017/", "name": "I2C CAN Bus Module", "position": 3}]}}, "name": "I2C CAN Bus Module", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030017/"}</script>
   
   
     
@@ -2595,6 +2605,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">I2C CAN Bus Module</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2604,7 +2633,7 @@
 
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg" /></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="Serial CAN Bus Module" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>We launched the <a href="https://www.longan-labs.cc/1030001.html">Serial CAN Bus Module</a> years ago, which is very practial and easy to use. 
 Now we have slightly modified the Serial CAN Bus Module, wrote a special firmware, and launched this I2C CAN Bus Module.</p>
 <p>The I2C CAN Bus Module uses I2C for communication. The board is small and flexible, which make it can be quickly used in any system with an I2C interface.</p>
@@ -2725,7 +2754,7 @@ Now we have slightly modified the Serial CAN Bus Module, wrote a special firmwar
 </div>
 <h2 id="partlist"><em><strong>Partlist</strong></em><a class="headerlink" href="#partlist" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg" /></p>
+<p><img alt="I2C CAN Bus Module — Part List" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
 <ul>
@@ -2742,7 +2771,7 @@ Now we have slightly modified the Serial CAN Bus Module, wrote a special firmwar
 </ul>
 <h2 id="hardware-overview"><em><strong>Hardware Overview</strong></em><a class="headerlink" href="#hardware-overview" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png" /></p>
+<p><img alt="I2C CAN Bus Module — Hardware Overview" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4 pin 2.0mm Connector (Same as Grove connector from Seeedstudio)</li>
 <li>Power and status led indicator<ul>
@@ -2760,8 +2789,8 @@ Now we have slightly modified the Serial CAN Bus Module, wrote a special firmwar
 </div>
 <h3 id="120-terminal-resistor">120 Terminal resistor<a class="headerlink" href="#120-terminal-resistor" title="Permanent link">&para;</a></h3>
 <p>If you need the 120Ω terminal resistor, you need a soldering iron, as shown below:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg" /></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="I2C CAN Bus Module — CAN termination" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The picture shows the Serial CAN Bus Module, but it is also applicable to the I2C CAN Bus Module</p>
@@ -3101,7 +3130,7 @@ If the number of CAN frames stored in the device exceeds 16, the new CAN frame w
 <hr />
 <h3 id="120-terminal-resistor_1">120Ω Terminal Resistor<a class="headerlink" href="#120-terminal-resistor_1" title="Permanent link">&para;</a></h3>
 <p>As there're only 2 serial can bus device, it need the 120Ω resistor, there's a P1 on the back side, please solder P1 to get the 120Ω resistor, as shown below,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg" /></p>
+<p><img alt="I2C CAN Bus Module — CAN termination" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The picture shows the Serial CAN Bus Module, but it is also applicable to the I2C CAN Bus Module</p>
@@ -3140,9 +3169,9 @@ If the number of CAN frames stored in the device exceeds 16, the new CAN frame w
 </tbody>
 </table>
 <p>If you got a <a href="https://www.seeedstudio.com/Base-Shield-V2.html">Base Shield</a> from Seeedstudio, the connection is easy, like below,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg" /></p>
+<p><img alt="I2C CAN Bus Module — Connections" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg"/></p>
 <p>If there's no Base Shield for you, you need some dupont cable, and connect SCL/SDA to the IO of your Arduino, here we connect SCL/SDA to A5/A4:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg" /></p>
+<p><img alt="I2C CAN Bus Module — Connections" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg"/></p>
 <h3 id="software">Software<a class="headerlink" href="#software" title="Permanent link">&para;</a></h3>
 <p>We provide an Arduino Library for the board. </p>
 <p>Please download it at <a href="https://github.com/Longan-Labs/I2C_CAN_Arduino">Github</a></p>
@@ -3157,7 +3186,7 @@ If the number of CAN frames stored in the device exceeds 16, the new CAN frame w
 <h3 id="test-the-board">Test the board<a class="headerlink" href="#test-the-board" title="Permanent link">&para;</a></h3>
 <p>Here we make an example to show you how the board work with CAN Bus. </p>
 <p>The connection like below, here we use <a href="https://www.longan-labs.cc/1040009.html">Longan Core 01</a> + I2C CAN bus module as a receiver, and a <a href="https://www.longan-labs.cc/1030008.html">CANBed V1</a> as CAN Bus sender.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg" /></p>
+<p><img alt="I2C CAN Bus Module — Connections" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg"/></p>
 <p>Upload the <a href="https://github.com/Longan-Labs/I2C_CAN_Arduino/blob/main/examples/recv/recv.ino">recv example</a> to Longan Core 01</p>
 <div class="highlight"><pre><span></span><code><span class="cm">/*  receive a frame from can bus</span>
 <span class="cm">    support@longan-labs.cc</span>
@@ -3252,7 +3281,7 @@ If the number of CAN frames stored in the device exceeds 16, the new CAN frame w
 <p>We can use this module to get data from a vehicle, we take the vehicle speed for an example here. </p>
 <p>You can use our products to read data from cars. Here we provide a simple example by which you can read the speed and revs from a car. This is the <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-based PIDs protocol</a>. Regarding the deeper technology of OBD, we can't provide support at present. You may need to have some understanding of the car's protocol. After all, we are more of a hardware supplier.</p>
 <p>The interface of OBD is as follows,</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png" /></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>There're 4 pins we need to connect.</p>
 <table>
 <thead>
@@ -3365,7 +3394,7 @@ If you want to get other data by PIDs, you can refer to the above example, and r
 <p>You can program the on-board MCU (Atmega168PA) with Arduino IDE.</p>
 <p>First, you need a USB to Serial board, something like the <a href="https://www.longan-labs.cc/1016006.html">Programmer Card</a></p>
 <p>Here we will take Programmer Card as an example,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The picture shows the Serial CAN Bus Module, but it is also applicable to this I2C CAN Bus Module</p>
@@ -3373,16 +3402,16 @@ If you want to get other data by PIDs, you can refer to the above example, and r
 <p>Then, we need to setup your Arduino IDE. </p>
 <p>Start the Arduino IDE.</p>
 <p>Copy and paste the link below into the <strong>Additional Boards</strong> Manager URLs option in the <strong>Arduino IDE preferences</strong> (<strong>File &gt; Preferences</strong>).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>The Longan AVR boards supplied package includes supports for Longan Card, Carduino 328, Carduino 32U4.</p>
 <p>Once done, click <strong>OK</strong> button to save the new preference settings.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png" /></p>
+<p><img alt="I2C CAN Bus Module — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>Now open the Boards Manager by navigating to the <strong>Tools -&gt; Board</strong> menu.</p>
 <p>Select <strong>All</strong> from the Type drop-down menu. Then type <strong>longan</strong> in the top search bar. While typing, you will see the <strong>Longan AVR package</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png" /></p>
+<p><img alt="I2C CAN Bus Module — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>Click on the <strong>Longan AVR by Longan Labs</strong> and then click on <strong>Install</strong> button.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png" /></p>
+<p><img alt="I2C CAN Bus Module — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>Once installed, close the <strong>Boards Manager</strong> window.</p>
 <p>Then you can find <em><strong>Serial CAN Bus Module</strong></em> in the board list.</p>
 <h2 id="update-the-firmware"><em><strong>Update the Firmware</strong></em><a class="headerlink" href="#update-the-firmware" title="Permanent link">&para;</a></h2>

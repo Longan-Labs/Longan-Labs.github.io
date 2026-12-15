@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed M0 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="CANBed M0 (1030014) · 已停产 — 安装开发板支持包，查阅引脚图，在 Arduino 中配置 CAN 接收掩码和过滤器。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed M0 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>CANBed M0 (1030014) · Arduino 配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1030014/">
+    <meta property="og:title" content="CANBed M0 (1030014) · Arduino 配置">
+    <meta property="og:description" content="CANBed M0 (1030014) · 已停产 — 安装开发板支持包，查阅引脚图，在 Arduino 中配置 CAN 接收掩码和过滤器。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed M0 (1030014) · Arduino 配置">
+    <meta name="twitter:description" content="CANBed M0 (1030014) · 已停产 — 安装开发板支持包，查阅引脚图，在 Arduino 中配置 CAN 接收掩码和过滤器。">
+    
+      <meta property="og:image" content="https://docs.longan-labs.cc/zh/images/recovered/1030014-1030014-3_1.jpg">
+      <meta name="twitter:image" content="https://docs.longan-labs.cc/zh/images/recovered/1030014-1030014-3_1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030014", "name": "CANBed M0"}, "description": "CANBed M0 (1030014) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u5b89\u88c5\u5f00\u53d1\u677f\u652f\u6301\u5305\uff0c\u67e5\u9605\u5f15\u811a\u56fe\uff0c\u5728 Arduino \u4e2d\u914d\u7f6e CAN \u63a5\u6536\u63a9\u7801\u548c\u8fc7\u6ee4\u5668\u3002", "headline": "CANBed M0 (1030014) \u00b7 Arduino \u914d\u7f6e", "image": "https://docs.longan-labs.cc/zh/images/recovered/1030014-1030014-3_1.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1030014/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#can-bus", "name": "CAN \u603b\u7ebf", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1030014/", "name": "CANBed M0", "position": 3}]}}, "name": "CANBed M0", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1030014/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed M0 · 产品指南
+              CANBed M0
             
           </span>
         </div>
@@ -2551,11 +2564,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN 总线</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed M0</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1030014/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2809,9 +2841,9 @@
 <li>9x2 2.54引脚排针 x 1</li>
 <li>3x3 2.54 接头 x 1</li>
 </ul>
-<p><img alt="CANBed M0 kit" src="../images/recovered/1030014-1030014-1_1.jpg"/></p>
+<p><img alt="CANBed M0 kit" loading="lazy" src="../images/recovered/1030014-1030014-1_1.jpg"/></p>
 <h3 id="pin-out">引脚定义<a class="headerlink" href="#pin-out" title="永久链接">¶</a></h3>
-<p><img alt="CANBed M0" src="../images/1030014/hw.jpg"/></p>
+<p><img alt="CANBed M0" loading="lazy" src="../images/1030014/hw.jpg"/></p>
 <p><strong>1.9x2 IO 引脚输出：</strong> </p>
 <p>ATSAMD21G18 的 IO 在这里列出。 </p>
 <div class="admonition note">
@@ -2884,7 +2916,7 @@
 </tbody>
 </table>
 <p><strong>7. CAN 总线 120Ω 终端电阻开关</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed M0 — CAN 终端电阻" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>若开发板位于 CAN 总线末端，请将开关拨至 120Ω 位置。有关 CAN 总线的更多说明，请参阅 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a>。</p>
 <p><strong>8. UART 接口的 Grove 连接器</strong></p>
 <div class="admonition note">
@@ -2954,9 +2986,9 @@
 </table>
 <p>使用 OBD 时，无需改动硬件。</p>
 <p>如需使用 CAN Open，请先找到 PCB 背面下图所示的焊盘。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CANBed M0 — DB9 连接器" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>焊盘默认接通 OBD 侧。用刀切断 OBD 侧的连接，再用电烙铁将 CAN Open 侧的焊盘焊接连通。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
+<p><img alt="CANBed M0 — DB9 连接器" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
 <h2 id="arduino-ide-setup"><em><strong>配置 Arduino IDE</strong></em><a class="headerlink" href="#arduino-ide-setup" title="永久链接">¶</a></h2>
 <hr/>
 <p>先从 <a href="https://www.arduino.cc/en/Main/Software">https://www.arduino.cc/en/Main/Software</a> 下载 Arduino IDE。它支持 Windows、Linux 和 Mac OS X。请下载并运行适用于您系统的安装程序。Windows 用户也可以下载 ZIP 文件并解压到本地硬盘。</p>
@@ -2965,9 +2997,9 @@
 <div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/Longan-Labs/Longan-SAMD-Boards/master/package_longan_m0_boards_index.json
 </code></pre></div>
 <p>输入longan以安装最新的Longan SAMD开发板</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
+<p><img alt="CANBed M0 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_1.jpg"/></p>
 <p>然后你可以选择CANBed M0开发板，</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_2.jpg"/></p>
+<p><img alt="CANBed M0 — Arduino IDE 配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030014/install_ide_2.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="永久链接">¶</a></h2>
 <hr/>
 <h3 id="arduino-code">Arduino 代码<a class="headerlink" href="#arduino-code" title="永久链接">¶</a></h3>

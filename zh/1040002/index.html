@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Heelight Core — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="Heelight Core (1040002) · 已停产 — 配置声音传感器，用 Arduino 读取数字声音指令。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Heelight Core · 产品指南 - Longan Docs</title>
-      
-    
+  <title>Heelight Core (1040002) · 声音指令 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040002/">
+    <meta property="og:title" content="Heelight Core (1040002) · 声音指令">
+    <meta property="og:description" content="Heelight Core (1040002) · 已停产 — 配置声音传感器，用 Arduino 读取数字声音指令。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Heelight Core (1040002) · 声音指令">
+    <meta name="twitter:description" content="Heelight Core (1040002) · 已停产 — 配置声音传感器，用 Arduino 读取数字声音指令。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040002", "name": "Heelight Core"}, "description": "Heelight Core (1040002) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u914d\u7f6e\u58f0\u97f3\u4f20\u611f\u5668\uff0c\u7528 Arduino \u8bfb\u53d6\u6570\u5b57\u58f0\u97f3\u6307\u4ee4\u3002", "headline": "Heelight Core (1040002) \u00b7 \u58f0\u97f3\u6307\u4ee4", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040002/", "name": "Heelight Core", "position": 3}]}}, "name": "Heelight Core", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040002/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Heelight Core · 产品指南
+              Heelight Core
             
           </span>
         </div>
@@ -2151,11 +2164,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Heelight Core</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040002/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2171,7 +2203,7 @@
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg"/>
+<p><img alt="Heelight Core" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/HeelightCore/Core-2.jpg"/>
 Heelight Core 是一种智能音感应器，可以识别到最多 500+数字语音指令。它最初在 Heelight 上使用——一个智能的彩色灯泡，可以被数字音波控制。现在我们把这个传感器引入小而整洁的模块中，允许您通过声音控制项目中的东西。</p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
@@ -2185,7 +2217,7 @@ Heelight Core 是一种智能音感应器，可以识别到最多 500+数字语�
 </ul>
 <h2 id="size"><em><strong>尺寸</strong></em><a class="headerlink" href="#size" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/size2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/size2.png"/></p>
 <h2 id="app"><em><strong>APP</strong></em><a class="headerlink" href="#app" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -2253,7 +2285,7 @@ Heelight Core 是一种智能音感应器，可以识别到最多 500+数字语�
 <span class="p">}</span>
 </code></pre></div>
 <p>打开监视器，设定 bauud 速率为 9600, 然后播放声音。 我们已经为你准备了 511 个不同的数字声音。 每次播放一个声音，头灯传感器会输出一个六进制值 与声音相对应，而六进制值的最后 2 个字符与声音值相同。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/core_monitor.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/core/core_monitor.png"/></p>
 <h2 id="reference"><em><strong>参考资料</strong></em><a class="headerlink" href="#reference" title="永久链接">¶</a></h2>
 <hr/>
 <ul>

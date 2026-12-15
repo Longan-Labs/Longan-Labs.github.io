@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="IRduino — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="IRduino (1040001) · 生産終了 — 赤外線リモコンのキーコードを読み取り、Arduino で USB 受信機をプログラムします。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>IRduino · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>IRduino (1040001) · 赤外線リモコンコード - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1040001/">
+    <meta property="og:title" content="IRduino (1040001) · 赤外線リモコンコード">
+    <meta property="og:description" content="IRduino (1040001) · 生産終了 — 赤外線リモコンのキーコードを読み取り、Arduino で USB 受信機をプログラムします。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IRduino (1040001) · 赤外線リモコンコード">
+    <meta name="twitter:description" content="IRduino (1040001) · 生産終了 — 赤外線リモコンのキーコードを読み取り、Arduino で USB 受信機をプログラムします。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040001", "name": "IRduino"}, "description": "IRduino (1040001) \u00b7 \u751f\u7523\u7d42\u4e86 \u2014 \u8d64\u5916\u7dda\u30ea\u30e2\u30b3\u30f3\u306e\u30ad\u30fc\u30b3\u30fc\u30c9\u3092\u8aad\u307f\u53d6\u308a\u3001Arduino \u3067 USB \u53d7\u4fe1\u6a5f\u3092\u30d7\u30ed\u30b0\u30e9\u30e0\u3057\u307e\u3059\u3002", "headline": "IRduino (1040001) \u00b7 \u8d64\u5916\u7dda\u30ea\u30e2\u30b3\u30f3\u30b3\u30fc\u30c9", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1040001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#electronics", "name": "\u96fb\u5b50\u30e2\u30b8\u30e5\u30fc\u30eb", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1040001/", "name": "IRduino", "position": 3}]}}, "name": "IRduino", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1040001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              IRduino · 製品ガイド
+              IRduino
             
           </span>
         </div>
@@ -2173,11 +2186,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">電子モジュール</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">IRduino</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1040001/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2195,7 +2227,7 @@
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>ここではIRduinoの使い方を例題で紹介します。手で取得したTVリモコンがあり、そのリモコンを使ってPCを制御したいと考えています。リモコンにはUP、DOWN、LEFT、RIGHTのキーとOKボタンがあります。キーボードにアローキーがあることから、非常に偶然にこのような構成が一致しています。この例では、IRduinoを通じてPCにUP、DOWN、LEFT、RIGHTキーを送信し、OKボタンはスペースキーを制御します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
+<p><img alt="IRduino" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
 <h2 id="specifications"><em><strong>仕様</strong></em><a class="headerlink" href="#specifications" title="パーマリンク">¶</a></h2>
 <hr/>
 <ul>
@@ -2215,14 +2247,14 @@
 <p><a href="https://www.arduino.cc/">Arduino</a> は、使いやすいハードウェアとソフトウェアに基づくオープンソース電子プラットフォームです。インタラクティブなプロジェクトを作成するための誰でも使えるプラットフォームです。</p>
 </div>
 <p><a href="https://github.com/Longan-Labs/IRduino">Githubのコード</a>をダウンロードできます。これはArduinoライブラリです。コードをダウンロード後、Arduinoのlibrariesフォルダに展開してください。フォルダ名に「-master」がある場合はそれを削除してください。そうでないとコンパイルエラーが発生する可能性があります。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
 <h2 id="read-key-value-of-a-remote"><em><strong>リモートのキー値を読み取る</strong></em><a class="headerlink" href="#read-key-value-of-a-remote" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>IRduinoは市場にあるほぼすべてのIRリモートに対応できます。RVリモート、空調リモート、さらにはDVDリモートも含まれます。IRduinoライブラリのexamplesフォルダにあるGet_IR_Code例をオープンしてください。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
 <p><strong>ツール -&gt; booards</strong> から Arduino Leonardo を選択し、正しい COM ポートを指定します。最後に IRduino にコードを書き込みます。</p>
 <p>シリアルモニタを開き、リモコンのキーを押して、モニタに何かが表示されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
 <p>シリアルモニターがChar型データを0x00から0xffに印刷したのがわかります。 I had press two button, so there’s 2 上記画像のキー値です。 0x0A とりあえず 0x40. Then in this way we can the values of the four button:</p>
 <table>
 <thead>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="AHT20 温湿度传感器 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="AHT20 温湿度传感器 (1040006) — 连接 Grove AHT20 与 Arduino，通过 I2C 读取温度和相对湿度。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>AHT20 温湿度传感器 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>AHT20 温湿度传感器 (1040006) · Arduino · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1040006/">
+    <meta property="og:title" content="AHT20 温湿度传感器 (1040006) · Arduino · I2C">
+    <meta property="og:description" content="AHT20 温湿度传感器 (1040006) — 连接 Grove AHT20 与 Arduino，通过 I2C 读取温度和相对湿度。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AHT20 温湿度传感器 (1040006) · Arduino · I2C">
+    <meta name="twitter:description" content="AHT20 温湿度传感器 (1040006) — 连接 Grove AHT20 与 Arduino，通过 I2C 读取温度和相对湿度。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040006", "name": "AHT20 \u6e29\u6e7f\u5ea6\u4f20\u611f\u5668"}, "description": "AHT20 \u6e29\u6e7f\u5ea6\u4f20\u611f\u5668 (1040006) \u2014 \u8fde\u63a5 Grove AHT20 \u4e0e Arduino\uff0c\u901a\u8fc7 I2C \u8bfb\u53d6\u6e29\u5ea6\u548c\u76f8\u5bf9\u6e7f\u5ea6\u3002", "headline": "AHT20 \u6e29\u6e7f\u5ea6\u4f20\u611f\u5668 (1040006) \u00b7 Arduino \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1040006/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1040006/", "name": "AHT20 \u6e29\u6e7f\u5ea6\u4f20\u611f\u5668", "position": 3}]}}, "name": "AHT20 \u6e29\u6e7f\u5ea6\u4f20\u611f\u5668", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1040006/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              AHT20 温湿度传感器 · 产品指南
+              AHT20 温湿度传感器
             
           </span>
         </div>
@@ -2231,11 +2244,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">AHT20 温湿度传感器</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1040006/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2244,11 +2276,11 @@
 
   <h1>AHT20 温湿度传感器</h1>
 
-<p><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png"/></a></p>
+<p><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html"><img alt="AHT20 温湿度传感器" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/ath20.png"/></a></p>
 <p>Grove - ATH20 是一种高度可靠，准确，反应迅速，温度和湿度综合传感器。该芯片的校准性很强，线性化，并补偿了数字输出。</p>
 <p>该模块的典型精度为<strong>±2%RH</strong>（相对湿度）和<strong>±0.3°C</strong>（温度）。该模块兼容3.3伏和5伏电压，因此无需电压电平转换器。该模块通过I2C串行总线进行通信，最高可工作在400kHz速度。我们还提供了一个高度抽象化的库，以使该产品更易于使用。</p>
 <p>使用该传感器非常简单。对于<a href="http://www.seeedstudio.com/depot/Seeeduino-V42-p-2517.html?cPath=6_7">Seeeduino</a>（如Arduino UNO），只需将这个 breakout 板通过<a href="http://www.seeedstudio.com/depot/Grove-Universal-4-Pin-Buckled-5cm-Cable-5-PCs-Pack-p-925.html?cPath=98_106_57">Grove 电缆</a>连接到主控制板上。然后使用GitHub上提供的库和示例/演示代码来获取数据。如果你使用的是没有基座板的Arduino，只需将VIN引脚连接到5V电压引脚，GND连接到地线，SCL连接到I2C时钟（模拟引脚5），SDA连接到I2C数据（模拟引脚4）。</p>
-<p style=":center"><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html" target="_blank"><img src="https://github.com/SeeedDocument/wiki_english/raw/master/docs/images/300px-Get_One_Now_Banner-ragular.png"/></a></p>
+<p style=":center"><a href="https://www.seeedstudio.com/Grove-AHT20-I2C-Industrial-grade-temperature-and-humidity-sensor-p-4497.html" target="_blank"><img loading="lazy" src="https://github.com/SeeedDocument/wiki_english/raw/master/docs/images/300px-Get_One_Now_Banner-ragular.png"/></a></p>
 <h2 id="features">主要特性<a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <ul>
 <li>经过良好校准、线性化并补偿了数字输出</li>
@@ -2329,11 +2361,11 @@
 </thead>
 <tbody>
 <tr>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/arduino_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/raspberry_pi_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/bbg_logo.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/wio_logo_n.jpg"/></td>
-<td><img alt="" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/linkit_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/arduino_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/raspberry_pi_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/bbg_logo.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/wio_logo_n.jpg"/></td>
+<td><img alt="" loading="lazy" src="https://raw.githubusercontent.com/SeeedDocument/wiki_english/master/docs/images/linkit_logo.jpg"/></td>
 </tr>
 </tbody>
 </table>
@@ -2355,8 +2387,8 @@
 </thead>
 <tbody>
 <tr>
-<td><img alt="enter image description here" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/lotus.png"/></td>
-<td><img alt="enter image description here" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/aht20_small.png"/></td>
+<td><img alt="enter image description here" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/lotus.png"/></td>
+<td><img alt="enter image description here" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/aht20_small.png"/></td>
 </tr>
 <tr>
 <td><a href="https://www.seeedstudio.com/Seeeduino-Lotus-V1-1-ATMega328-Board-with-Grove-Interface.html">立即购买</a></td>
@@ -2368,9 +2400,9 @@
 <li><strong>步骤 2。</strong> 将 Grove - ATH20 连接到 Seeeduino Lotus 的 I2C 接口。</li>
 <li><strong>步骤 3。</strong> 通过 USB 电缆连接 Seeeduino Lotus 与 PC.</li>
 </ul>
-<p><img alt="Grove AHT20" src="../images/recovered/1040006-hw_connect.jpg"/></p>
+<p><img alt="Grove AHT20" loading="lazy" src="../images/recovered/1040006-hw_connect.jpg"/></p>
 <h2 id="hardware-overview">硬件概览<a class="headerlink" href="#hardware-overview" title="永久链接">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/hardware_overview.png"/></p>
+<p><img alt="AHT20 温湿度传感器 — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/hardware_overview.png"/></p>
 <div class="admonition caution">
 <p class="admonition-title">注意</p>
 不要触碰、摇晃或在使用过程中让该产品振动，否则会影响数据测量的准确性。
@@ -2463,7 +2495,7 @@
 </li>
 </ul>
 <p>结果应如下：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/serial_monitor.png"/></p>
+<p><img alt="AHT20 温湿度传感器 — 串口监视器" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040006/serial_monitor.png"/></p>
 <h2 id="resources">相关资源<a class="headerlink" href="#resources" title="永久链接">¶</a></h2>
 <ul>
 <li><strong>[耳</strong> <a href="https://github.com/Longan-Labs/GROVE-ATH-RESOURCES/raw/master/ATH20_Arduino_Library.zip">AHT 20 Eagle 设计文件</a></li>

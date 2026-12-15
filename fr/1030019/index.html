@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CANBed Dual — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="CANBed Dual (1030019) · Production arrêtée — Configurez les deux interfaces CAN FD et suivez les exemples de câblage et de code Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CANBed Dual · Guides produits - Longan Docs</title>
-      
-    
+  <title>CANBed Dual (1030019) · Deux bus CAN FD - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1030019/">
+    <meta property="og:title" content="CANBed Dual (1030019) · Deux bus CAN FD">
+    <meta property="og:description" content="CANBed Dual (1030019) · Production arrêtée — Configurez les deux interfaces CAN FD et suivez les exemples de câblage et de code Arduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CANBed Dual (1030019) · Deux bus CAN FD">
+    <meta name="twitter:description" content="CANBed Dual (1030019) · Production arrêtée — Configurez les deux interfaces CAN FD et suivez les exemples de câblage et de code Arduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030019", "name": "CANBed Dual"}, "description": "CANBed Dual (1030019) \u00b7 Production arr\u00eat\u00e9e \u2014 Configurez les deux interfaces CAN FD et suivez les exemples de c\u00e2blage et de code Arduino.", "headline": "CANBed Dual (1030019) \u00b7 Deux bus CAN FD", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1030019/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#can-bus", "name": "Bus CAN", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1030019/", "name": "CANBed Dual", "position": 3}]}}, "name": "CANBed Dual", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1030019/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CANBed Dual · Guides produits
+              CANBed Dual
             
           </span>
         </div>
@@ -2473,7 +2486,26 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">Bus CAN</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CANBed Dual</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1030019/" data-lang-link="en">Original anglais</a>
       
@@ -2481,7 +2513,7 @@
           Les E/S numériques diffèrent aussi, avec 8 dans l’introduction et 7 dans le brochage.
         </p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2497,7 +2529,7 @@
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png"/></p>
+<p><img alt="CANBed Dual" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/main.png"/></p>
 <p>CANBed Dual est une carte de développement CAN Bus avec 2 interfaces CAN FD indépendantes basées sur RP2040. RP2040 a <strong>2MB</strong> de mémoire flash et de <strong>264KB</strong> de RAM. Sa fréquence de fonctionnement atteint <strong>133MHz</strong>, ce qui convient à la plupart des applications embarquées.</p>
 <p>CANBed Dual utilise le GD32E103CBT6 comme contrôleur CAN. Il y a un connecteur Micro USB sur la carte, grâce auquel vous pouvez programmer la carte ou fournir de l'alimentation. Il comporte une interface I2C, une interface UART, une interface SPI, 3 entrées analogiques et 8 entrées/sorties numériques sur la carte.</p>
 <p>Il y a un connecteur à 6 broches pour connecter l'interface CAN Bus. La plage d'entrée de tension de l'interface CAN est de 4.5 à 28V, ce qui permet une sortie stable de 5V / 1A.</p>
@@ -2718,7 +2750,7 @@
 </div>
 <h2 id="features"><em><strong>Caractéristiques</strong></em><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-21.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-21.jpg"/></p>
 <ul>
 <li>Puissant processeur RP2040</li>
 <li>2 Interface indépendante CAN FD</li>
@@ -2774,7 +2806,7 @@
 <p class="admonition-title">Remarque</p>
 <p>Pour faciliter le transport, les composants traversants du kit sont livrés non soudés. Vous devrez les souder à réception. Pour demander le soudage avant expédition, écrivez à <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> après votre achat.</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-20.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/Details_of_CANBed-20.jpg"/></p>
 <ol>
 <li>Carte PCBA CANBed Dual x 1</li>
 <li>Connecteur terminal à 6 broches x 1</li>
@@ -2783,7 +2815,7 @@
 <li>En-tête 3x2 2.54 x 1</li>
 </ol>
 <h3 id="pin-out">Brochage<a class="headerlink" href="#pin-out" title="Lien permanent">¶</a></h3>
-<p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"/></a></p>
+<p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"><img alt="CANBed Dual — Présentation du matériel" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png"/></a></p>
 <div class="admonition note">
 <p class="admonition-title">Remarque</p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030019/hw.png">Clic</a> pour obtenir une image plus grande.</p>
@@ -2801,7 +2833,7 @@
 <p><strong>4. Indicateur CAN1 RX/TX</strong></p>
 <p>La LED clignote quand il y a communication de données.</p>
 <p><strong>5. Interrupteur CAN1 120Ω</strong></p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p style="text-align:center"><img alt="CANBed Dual — Terminaison CAN" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 <p>Si la carte se trouve à une extrémité du bus CAN, placez le sélecteur sur 120Ω. Pour en savoir plus sur le bus CAN, consultez le document <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a>.</p>
 <p><strong>6. Terminal 6Pin pour l'interface CAN</strong></p>
 <p><strong>7. BOOT</strong></p>
@@ -2820,7 +2852,7 @@
 <p>Une fois terminé, cliquez sur le bouton OK pour enregistrer les nouvelles configurations de prédéfinition.</p>
 <p>Dans le menu <strong>Tools -&gt; Board</strong>, ouvrez le gestionnaire de cartes (Boards Manager).</p>
 <p>Sélectionnez Tous dans le menu Type. Entrez ensuite longan dans la barre de recherche supérieure. En tapant, vous verrez le package Longan RP2040 Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
+<p><img alt="CANBed Dual — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>Cliquez sur Longan RP2040 Boards par Longan Labs, puis cliquez sur le bouton Install.</p>
 <p>Une fois installé, fermez la fenêtre du gestionnaire des cartes.</p>
 <h3 id="download-the-install-the-library"><em><strong>Télécharger et installer la bibliothèque</strong></em><a class="headerlink" href="#download-the-install-the-library" title="Lien permanent">¶</a></h3>

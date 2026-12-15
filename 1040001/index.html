@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="IRduino (1040001) · Discontinued — Read infrared remote key codes and program the USB receiver with Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>IRduino - Longan Docs</title>
-      
-    
+  <title>IRduino (1040001) · IR remote codes - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1040001/">
+    <meta property="og:title" content="IRduino (1040001) · IR remote codes">
+    <meta property="og:description" content="IRduino (1040001) · Discontinued — Read infrared remote key codes and program the USB receiver with Arduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IRduino (1040001) · IR remote codes">
+    <meta name="twitter:description" content="IRduino (1040001) · Discontinued — Read infrared remote key codes and program the USB receiver with Arduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040001", "name": "IRduino"}, "description": "IRduino (1040001) \u00b7 Discontinued \u2014 Read infrared remote key codes and program the USB receiver with Arduino.", "headline": "IRduino (1040001) \u00b7 IR remote codes", "image": "https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1040001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#electronics", "name": "Electronics", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1040001/", "name": "IRduino", "position": 3}]}}, "name": "IRduino", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1040001/"}</script>
   
   
     
@@ -2173,6 +2186,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Electronics</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">IRduino</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2189,7 +2221,7 @@
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
 <p>Here we will take an example to show you how to use IRduino. I’ve got a TV remote by hand, and I want to control my PC via this remote. I notice there’s UP, DOWN, LEFT, RIGHT as well as an OK button on the remote, it’s very coincidentally that there’re such arrow key on the key board, so this example is to tell your PC press those key via IRduino and the TV remote, and the ok button will control the SPACE key.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg" /></p>
+<p><img alt="IRduino" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/IRduino/2.jpg"/></p>
 <h2 id="specifications"><em><strong>Specifications</strong></em><a class="headerlink" href="#specifications" title="Permanent link">&para;</a></h2>
 <hr />
 <ul>
@@ -2209,16 +2241,16 @@
 <p><a href="https://www.arduino.cc/">Arduino</a> is an open-source electronics platform based on easy-to-use hardware and software. It's intended for anyone making interactive projects.</p>
 </div>
 <p>You can download <a href="https://github.com/Longan-Labs/IRduino">the code at Github</a>, it’s an Arduino Library. After download the code, extract it to the libraries folder of your Adruino. If there’s “-master” in the folder name, just remove it, otherwise it may cause some compile error.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/1.png"/></p>
 <h2 id="read-key-value-of-a-remote"><em><strong>Read Key Value of a Remote</strong></em><a class="headerlink" href="#read-key-value-of-a-remote" title="Permanent link">&para;</a></h2>
 <hr />
 <p>IRduino can support almost all the IR remote on the market, include RV remote, Air conditioning remote and even your DVD remote.
 Open Get_IR_Code example on the examples folder of IRduino library. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/2.png"/></p>
 <p><strong>Tool -&gt; booards</strong> to select Arduino Leonardo, then the right COM. 
 Finally, upload the code to your IRduino. </p>
 <p>Open Serial Monitor, press a remote key, then you can get something on the monitor:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/IRduino/3.png"/></p>
 <p>We can find that Serial Monitor had printed a Char type data, which is from 0x00 to 0xff. I had press two button, so there’s 2 key value on the above image, which is 0x0A and 0x40. Then in this way we can the values of the four button:</p>
 <table>
 <thead>
@@ -2321,6 +2353,9 @@ As we had add four task, so we need 4 function, as following:</p>
 
 
 
+
+  
+  
 
 
 

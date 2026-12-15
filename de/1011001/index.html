@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Temperatursensorkarte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="Temperatursensorkarte (1011001) · Eingestellt — I2C-Adresse prüfen und die LM75A-Temperatur mit Carduino auslesen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Temperatursensorkarte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>Temperatursensorkarte (1011001) · LM75A - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1011001/">
+    <meta property="og:title" content="Temperatursensorkarte (1011001) · LM75A">
+    <meta property="og:description" content="Temperatursensorkarte (1011001) · Eingestellt — I2C-Adresse prüfen und die LM75A-Temperatur mit Carduino auslesen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Temperatursensorkarte (1011001) · LM75A">
+    <meta name="twitter:description" content="Temperatursensorkarte (1011001) · Eingestellt — I2C-Adresse prüfen und die LM75A-Temperatur mit Carduino auslesen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011001", "name": "Temperatursensorkarte"}, "description": "Temperatursensorkarte (1011001) \u00b7 Eingestellt \u2014 I2C-Adresse pr\u00fcfen und die LM75A-Temperatur mit Carduino auslesen.", "headline": "Temperatursensorkarte (1011001) \u00b7 LM75A", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1011001/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1011001/", "name": "Temperatursensorkarte", "position": 3}]}}, "name": "Temperatursensorkarte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1011001/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Temperatursensorkarte · Produkthandbücher
+              Temperatursensorkarte
             
           </span>
         </div>
@@ -2263,11 +2276,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Temperatursensorkarte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1011001/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2282,7 +2314,7 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
+<p><img alt="Temperatursensorkarte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/1011001-1.jpg"/></p>
 <p>Die Temperaturkarte verfügt über einen LM75A, ein Temperatur-zu-Digital-Wandler, der einen integrierten Bandgap-Temperatursensor und eine Sigma-Delta-A-zu-D-Wandlungstechnik verwendet. Sie unterstützt eine zweifadige I2C-Bus-Schnittstelle. Auf der Vorderseite der Temperaturkarte befinden sich folgende Komponenten.</p>
 <ul>
 <li>Digitaler Temperatursensor LM75A</li>
@@ -2301,7 +2333,7 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C-Adresse</strong></em><a class="headerlink" href="#i2c-address" title="Permanentlink">¶</a></h2>
 <p>Die Temperaturkarte an der Werkseinstellung I2C-Adresse von 0x01. Die Factory Default I2C-Adresse wird auf der Rückseite der Karte gedruckt.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
+<p><img alt="Temperatursensorkarte — I2C-Adresse" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanentlink">¶</a></h2>
 <p>Der Platinenstecker hat 30 vergoldete Kontakte, 15 auf jeder Seite.</p>
 <p>Auf der Vorderseite (Temperature card) zeigt der weiße Pfeil auf Pin #1. Die Kontakte 1, 15 und 29 sind beschriftet. Zählen Sie ab 1 von rechts nach links in ungeraden Zahlen. Das Original nennt als Beispiele 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2320,7 +2352,7 @@
 </ul>
 <h3 id="i2c-bus-and-uart-test-point"><em><strong>I2C-Bus und UART-Testpunkt</strong></em><a class="headerlink" href="#i2c-bus-and-uart-test-point" title="Permanentlink">¶</a></h3>
 <p>Sie können einen break-away-Header (gerade, Abstand 0.1 Zoll) an den I2C-Bus-Testpunkt schweißen. Der I2C-Bus benötigt zwei Leitungen, um mit dem Gerät zu kommunizieren, eine serielle Datenleitung (SDA) und eine serielle Uhrleitung (SCL). Es gibt zusätzlich RX, TX, VCC und GND, die nicht Teil des I2C-Interfaces sind.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/test-point.png"/></p>
 <h2 id="how-to-use"><em><strong>Verwendung</strong></em><a class="headerlink" href="#how-to-use" title="Permanentlink">¶</a></h2>
 <p>Stecken Sie Temperature card in den Kartensteckplatz einer der folgenden Longan-Platinen.</p>
 <ul>
@@ -2349,7 +2381,7 @@
 </ul>
 <h3 id="reading-temperature"><em><strong>Temperaturlesen</strong></em><a class="headerlink" href="#reading-temperature" title="Permanentlink">¶</a></h3>
 <p>Der Beispielcode kann in Ihre Arduino-IDE geladen werden, indem Sie auf <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong> klicken.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-1.png"/></p>
 <p>Wenn Sie Schwierigkeiten haben, den ReadSensor-Code aus den Beispielen zu laden, können Sie den folgenden Code in den Arduino-Editor einfügen.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2428,20 +2460,20 @@ float getValue(int s)
 </code></pre></div>
 <p>Verbinden Sie den Type-C-USB-Kabel mit dem USB-Anschluss des Carduino und das andere Ende mit Ihrem Computer.</p>
 <p>Nächste Schritt: Informieren Sie die Arduino-IDE, dass das Carduino verwendet wird. Dazu klicken Sie auf <strong>Tools &gt; Board &gt; Carduino 32U4</strong> unter Longen AVR Boards.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-2.png"/></p>
 <p>Wählen Sie dann den richtigen Port in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong> aus.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-3.png"/></p>
 <p>Nächste Schritt: Laden Sie das Programm über Klicken auf <strong>Sketch &gt; Upload</strong> hoch.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-4.png"/></p>
 <p>Es dauert einige Zeit, bis der Sketch auf die Carduino hochgeladen wird.</p>
 <p>Nach dem Hochladen öffnen Sie den Serial Monitor über Klicken auf <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-5.png"/></p>
 <p>Wählen Sie im seriellen Monitor 115200 Baud aus. Geben Sie eine Ziffer oder ein Zeichen ein, etwa 1, und klicken Sie auf <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-6.png"/></p>
 <p>Zunächst werden die Geräteinformationen Ihrer Temperaturkarte wie I2C-Adresse, Geräte-ID, Anzahl der Sensoren, Namenslänge, Name, SKU und Version ausgegeben. Dann wird es kontinuierlich die Temperatur ausgeben.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
+<p><img alt="Temperatursensorkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/arduino-ide-7.png"/></p>
 <p>Die blaue LED des ATmega 168P-Moduls blinkt während der Temperaturmessung von Carduino mit dem I2C-Kommunikationsprotokoll schnell und kontinuierlich.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011001/led-blink.png"/></p>
 
 
 

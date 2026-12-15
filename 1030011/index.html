@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="Serial CAN Lite (1030011) — Compare the STM8S Lite and standard modules and set CAN bit rates, masks and filters with AT commands.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -22,10 +22,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>1030011 - Longan Docs</title>
-      
-    
+  <title>Serial CAN Lite (1030011) · AT commands - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -67,6 +65,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030011/">
+    <meta property="og:title" content="Serial CAN Lite (1030011) · AT commands">
+    <meta property="og:description" content="Serial CAN Lite (1030011) — Compare the STM8S Lite and standard modules and set CAN bit rates, masks and filters with AT commands.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Serial CAN Lite (1030011) · AT commands">
+    <meta name="twitter:description" content="Serial CAN Lite (1030011) — Compare the STM8S Lite and standard modules and set CAN bit rates, masks and filters with AT commands.">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030011", "name": "Serial CAN Lite"}, "description": "Serial CAN Lite (1030011) \u2014 Compare the STM8S Lite and standard modules and set CAN bit rates, masks and filters with AT commands.", "headline": "Serial CAN Lite (1030011) \u00b7 AT commands", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030011/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030011/", "name": "Serial CAN Lite", "position": 2}]}}, "name": "Serial CAN Lite", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030011/"}</script>
   
   
     
@@ -142,7 +152,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              1030011
+              Serial CAN Lite
             
           </span>
         </div>
@@ -2175,16 +2185,30 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Serial CAN Lite</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
 
 
-  <h1>1030011</h1>
+  <h1>Serial CAN Lite</h1>
 
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg" /></a></p>
+<p><a href="https://www.seeedstudio.com/Serial-CAN-BUS-Module-based-on-MCP2551-and-MCP2515-p-2924.html"><img alt="Serial CAN Bus Module" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>The Serial CAN Lite Module provide your Arduino or others MCU with the capability to communication to CAN Bus, such as hacking your vehicle. 
 CAN Bus is a common industrial bus because of its long travel distance, medium communication speed and high reliability. </p>
 <p>This Serial CAN Bus module is based on <strong>MCP2551</strong> and <strong>MCP2515</strong>, which can provide speed up to <strong>1Mb/s</strong>. </p>
@@ -2302,7 +2326,7 @@ The 2 modules shares the same AT command and usage. </p>
 </div>
 <h2 id="partlist"><em><strong>Partlist</strong></em><a class="headerlink" href="#partlist" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg" /></p>
+<p><img alt="Serial CAN Lite — Part List" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Features</strong></em><a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
 <hr />
 <ul>
@@ -2319,7 +2343,7 @@ The 2 modules shares the same AT command and usage. </p>
 </ul>
 <h2 id="hardware-overview"><em><strong>Hardware Overview</strong></em><a class="headerlink" href="#hardware-overview" title="Permanent link">&para;</a></h2>
 <hr />
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png" /></p>
+<p><img alt="Serial CAN Lite — Hardware Overview" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4 pin 2.0mm Grove Connector</li>
 <li>Power and status led indicator</li>
@@ -2332,7 +2356,7 @@ The 2 modules shares the same AT command and usage. </p>
 <p>The module is working at 5V most of time. If you want it to work at 3.3V IO, please try:</p>
 <p>There's a jumper on the back side, please connect the pads together with a soldering iron. 
 And VCC must connect to 5V. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/V1.1_3V.jpg"/></p>
 <h2 id="at-command"><em><strong>AT Command</strong></em><a class="headerlink" href="#at-command" title="Permanent link">&para;</a></h2>
 <hr />
 <p>You can achieve the complete function of this Serial CAN Bus module with only a few AT command.</p>
@@ -2661,6 +2685,9 @@ Normally, if you want to hack your vehicle, 500k is the right one. </p>
 
 
 
+
+  
+  
 
 
 

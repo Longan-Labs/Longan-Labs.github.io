@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Carte de mesure d’angle — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Carte de mesure d’angle (1011007) · Production arrêtée — Lisez le potentiomètre rotatif et mettez à jour le micrologiciel de la carte.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Carte de mesure d’angle · Guides produits - Longan Docs</title>
-      
-    
+  <title>Carte de mesure d’angle (1011007) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1011007/">
+    <meta property="og:title" content="Carte de mesure d’angle (1011007) · I2C">
+    <meta property="og:description" content="Carte de mesure d’angle (1011007) · Production arrêtée — Lisez le potentiomètre rotatif et mettez à jour le micrologiciel de la carte.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Carte de mesure d’angle (1011007) · I2C">
+    <meta name="twitter:description" content="Carte de mesure d’angle (1011007) · Production arrêtée — Lisez le potentiomètre rotatif et mettez à jour le micrologiciel de la carte.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011007", "name": "Carte de mesure d\u2019angle"}, "description": "Carte de mesure d\u2019angle (1011007) \u00b7 Production arr\u00eat\u00e9e \u2014 Lisez le potentiom\u00e8tre rotatif et mettez \u00e0 jour le micrologiciel de la carte.", "headline": "Carte de mesure d\u2019angle (1011007) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1011007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#cards", "name": "S\u00e9rie Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1011007/", "name": "Carte de mesure d\u2019angle", "position": 3}]}}, "name": "Carte de mesure d\u2019angle", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1011007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Carte de mesure d’angle · Guides produits
+              Carte de mesure d’angle
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Série Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Carte de mesure d’angle</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1011007/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Nous proposons de petites séries à partir de 100 unités. Pour un devis, écrivez à <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
+<p><img alt="Carte de mesure d’angle" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
 <p>La carte Rotary Angle produit une sortie numérique entre 0 et 1023 avec Carduino. La plage angulaire du potentiomètre est de 300 degrés avec un changement linéaire de valeur. La carte Rotary Angle convertit la lecture du potentiomètre analogique en numérique à l'aide du convertisseur ADC interne. La sortie va de 0-1023 et peut être lue via I2C.</p>
 <h2 id="specifications"><em><strong>Spécifications</strong></em><a class="headerlink" href="#specifications" title="Lien permanent">¶</a></h2>
 <ul>
@@ -2315,10 +2347,10 @@
 </ul>
 <h2 id="i2c-address"><em><strong>Adresse I2C</strong></em><a class="headerlink" href="#i2c-address" title="Lien permanent">¶</a></h2>
 <p>L’adresse I2C par défaut, 0x07, est imprimée au dos de la carte. Vous pouvez la modifier dans le micrologiciel de la carte.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
 <p>La carte Rotary Angle est équipée d'un microprocesseur ATmaga168PA exécutant le firmware de la carte (<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card</a>). Le firmware de la carte lit les données du potentiomètre et les écrit sur la bus I2C en utilisant un I2C logiciel.</p>
 <p>La carte d'angle rotatif fonctionne comme un appareil esclave I2C. Vous pouvez utiliser la bibliothèque Wire (<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>) pour lire les données de la carte. Les données peuvent être récupérées dans le registre « Valeur capteur » à l'adresse 0x30. La valeur du capteur retourne 4 octets. Le schéma suivant présente le format de la valeur du capteur.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
 <h2 id="pins"><em><strong>Broches</strong></em><a class="headerlink" href="#pins" title="Lien permanent">¶</a></h2>
 <p>Le connecteur de bord comporte 30 contacts dorés, soit 15 par face.</p>
 <p>Au recto (Rotary Angle card), la flèche blanche indique la broche #1. Les repères imprimés sont 1, 15 et 29. En partant de 1, comptez les numéros impairs de droite à gauche. Exemples donnés dans le texte anglais : 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2340,7 +2372,7 @@
 <ul>
 <li>Prenez la carte d'angle rotatif et branchez les deux pads UART situés derrière.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>
 <p>Insérez la carte d'angle rotatif dans l'une des fentes d'interface de l'extension.</p>
@@ -2393,7 +2425,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Lecture des données Senosr</strong></em><a class="headerlink" href="#reading-senosr-data" title="Lien permanent">¶</a></h3>
 <p>Le code d'exemple peut être chargé dans Arduino IDE en cliquant sur <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
+<p><img alt="Carte de mesure d’angle — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
 <p>Si vous rencontrez des difficultés pour charger le sketch ReadSensor dans les exemples, vous pouvez copier et coller le code ci-dessous dans l'éditeur Arduino.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2471,16 +2503,16 @@ float getValue(int s)
 // END FILE
 </code></pre></div>
 <p>Premièrement, indiquez à l'IDE Arduino d'utiliser Carduino. Pour cela, cliquez sur <strong>Tools &gt; Board &gt; Carduino 32U4</strong> dans <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
+<p><img alt="Carte de mesure d’angle — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
 <p>Ensuite, sélectionnez le port approprié dans <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
+<p><img alt="Carte de mesure d’angle — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
 <p>Puis chargez le programme en cliquant sur <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
+<p><img alt="Carte de mesure d’angle — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
 <p>Il faudra un certain temps pour compiler et télécharger le sketch sur le Carduino.</p>
 <p>Une fois le programme téléchargé, ouvrez le moniteur série en cliquant sur <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
+<p><img alt="Carte de mesure d’angle — Moniteur série" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
 <p>Dans le moniteur série, choisissez 115200 bauds dans la liste déroulante. Entrez un chiffre ou un caractère, par exemple 1, puis cliquez sur <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
+<p><img alt="Carte de mesure d’angle — Moniteur série" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
 <p>D'abord, il affiche les informations du dispositif de votre carte d'angle rotatif, telles que l'adresse I2C, l'identifiant du dispositif, le nombre de capteurs, la longueur du nom, le nom, le SKU et la version. Rotez maintenant le curseur du potentiomètre dans le sens horaire. Le moniteur série affichera les lectures du potentiomètre allant de 0 à 1023. (Un tour dans le sens horaire augmente les valeurs et un tour dans le sens antihoraire les diminue.)</p>
 <p>La LED bleue sur le module ATmega 168PA clignote rapidement et de façon continue pendant la lecture des données du capteur via le protocole de communication I2C Carduino.</p>
 <h2 id="resources"><em><strong>Ressources</strong></em><a class="headerlink" href="#resources" title="Lien permanent">¶</a></h2>

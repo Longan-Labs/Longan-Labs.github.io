@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Modulo CAN FD seriale — Consulta la piedinatura, le istruzioni di configurazione e gli esempi di codice per il tuo dispositivo.">
+        <meta name="description" content="Modulo CAN FD seriale (114992978) — Consulta i comandi AT, la verifica CRC e l’esempio Arduino per il modulo Grove.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Modulo CAN FD seriale · Guide dei prodotti - Longan Docs</title>
-      
-    
+  <title>Modulo CAN FD seriale (114992978) · GD32E103 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/it/114992978/">
+    <meta property="og:title" content="Modulo CAN FD seriale (114992978) · GD32E103">
+    <meta property="og:description" content="Modulo CAN FD seriale (114992978) — Consulta i comandi AT, la verifica CRC e l’esempio Arduino per il modulo Grove.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Modulo CAN FD seriale (114992978) · GD32E103">
+    <meta name="twitter:description" content="Modulo CAN FD seriale (114992978) — Consulta i comandi AT, la verifica CRC e l’esempio Arduino per il modulo Grove.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "114992978", "name": "Modulo CAN FD seriale"}, "description": "Modulo CAN FD seriale (114992978) \u2014 Consulta i comandi AT, la verifica CRC e l\u2019esempio Arduino per il modulo Grove.", "headline": "Modulo CAN FD seriale (114992978) \u00b7 GD32E103", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg", "inLanguage": "it", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/it/114992978/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/", "name": "Guide dei prodotti", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/#can-bus", "name": "Bus CAN", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/it/114992978/", "name": "Modulo CAN FD seriale", "position": 3}]}}, "name": "Modulo CAN FD seriale", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/it/114992978/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Modulo CAN FD seriale · Guide dei prodotti
+              Modulo CAN FD seriale
             
           </span>
         </div>
@@ -2507,13 +2520,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guide dei prodotti">
+      
+        
+          <a href="../">Guide dei prodotti</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">Bus CAN</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Modulo CAN FD seriale</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduzione automatica. Verifica i collegamenti e le specifiche nell’originale inglese.
       <a href="../../114992978/" data-lang-link="en">Originale inglese</a>
       
         <p>La tabella inglese indica 9600 e la descrizione del comando riporta 9600kb/s. Verifica la configurazione UART del firmware.</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2524,7 +2556,7 @@
 
 <h2 id="introduction"><em><strong>Introduzione</strong></em><a class="headerlink" href="#introduction" title="Link permanente">¶</a></h2>
 <hr/>
-<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
+<p><a href="https://www.seeedstudio.com/Grove-CAN-BUS-Module-based-on-GD32E103-p-5456.html"><img alt="Modulo CAN FD seriale" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_front-05.jpg"/></a></p>
 <p>Questo modulo Grove - CAN BUS basato sul GD32E103 adotta un nuovo design, utilizza il microcontrollore cost-efficiency e ad alto rendimento GD32E103 come controllo principale e si avvale di un firmware che abbiamo scritto per completare la funzione della porta seriale a CAN FD.</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>Prodotti CAN bus di Longan Labs</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="Link permanente">¶</a></h3>
 <p><a href="../#can-bus">Vedi tutti i moduli, gli shield e i kit CAN</a></p>
@@ -2637,7 +2669,7 @@
 </div>
 <h2 id="partlist"><em><strong>Elenco dei componenti</strong></em><a class="headerlink" href="#partlist" title="Link permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/114992978/114992978_preview-07.jpg"/></p>
 <h2 id="features"><em><strong>Caratteristiche</strong></em><a class="headerlink" href="#features" title="Link permanente">¶</a></h2>
 <hr/>
 <ul>
@@ -2654,7 +2686,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Panoramica hardware</strong></em><a class="headerlink" href="#hardware-overview" title="Link permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Modulo CAN FD seriale — Panoramica hardware" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>Connettore Grove a 4 pin 2.0mm</li>
 <li>Indicatore di alimentazione e stato</li>
@@ -2664,8 +2696,8 @@
 </ol>
 <h3 id="120-terminal-resistor">Resistenza terminale da 120 ohm<a class="headerlink" href="#120-terminal-resistor" title="Link permanente">¶</a></h3>
 <p>Se si necessita del terminatore da 120Ω, è necessario un termine, come mostrato di seguito:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="Modulo CAN FD seriale — Terminazione CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h2 id="at-command"><em><strong>Comando AT</strong></em><a class="headerlink" href="#at-command" title="Link permanente">¶</a></h2>
 <hr/>
 <h3 id="send-and-recv-a-can-frame">Invia e ricevi un frame CAN<a class="headerlink" href="#send-and-recv-a-can-frame" title="Link permanente">¶</a></h3>
@@ -2849,7 +2881,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">Resistenza di terminazione da 120Ω<a class="headerlink" href="#120-terminal-resistor_1" title="Link permanente">¶</a></h3>
 <p>Poiché ci sono solo 2 dispositivi di bus seriali, ha bisogno del resistore di 120Ω, c'è un P1 sul lato posteriore, si prega di saldare P1 per ottenere il resistore di 120Ω, come mostrato di seguito,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="Modulo CAN FD seriale — Terminazione CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <h3 id="hardware-connection">Collegamenti hardware<a class="headerlink" href="#hardware-connection" title="Link permanente">¶</a></h3>
 <p>Sul circuito ci sono 4 pin, sono:</p>
 <table>
@@ -2884,9 +2916,9 @@
 </tbody>
 </table>
 <p>Se hai ricevuto un <a href="https://www.seeedstudio.com/Base-Shield-V2.html">Shield di base</a> da Seeedstudio, la connessione è semplice, come sotto,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/3.jpg"/></p>
 <p>Se non possiedi il Base Shield, hai bisogno di alcuni cavi Dupont e devi collegare TX/RX ai pin di ingresso/uscita del tuo Arduino, qui collegiamo TX/RX ai pin D2/D3:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/2.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Nota</p>
 <p>Non tutti i pin sul Mega e sul Mega 2560 supportano gli interruzioni di cambiamento, quindi solo i seguenti possono essere utilizzati per RX: 10, 11, 12, 13, 14, 15, 50, 51, 52, 53, A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), A15 (69).</p>
@@ -2906,7 +2938,7 @@
 <h3 id="test-the-board">Prova la scheda<a class="headerlink" href="#test-the-board" title="Link permanente">¶</a></h3>
 <p>Ecco un esempio che vi mostra come la scheda funzioni con il CAN Bus. </p>
 <p>La connessione come descritta qui, utilizziamo il Seeeduino + modulo seriale CAN come ricevitore e un modulo USB2Uart + modulo seriale CAN come mittente.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/1.jpg"/></p>
 <p>Se invii il comando di invio di un frame al modulo USB2Uart, apri il monitor seriale di Arduino e riceverai i dati dal CAN Bus. </p>
 <h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="Link permanente">¶</a></h2>
 <hr/>

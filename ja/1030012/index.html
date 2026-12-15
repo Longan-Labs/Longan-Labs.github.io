@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CAN FD シールド — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="CAN FD シールド (1030012) — DB9 と Arduino のピン配置、CAN FD ライブラリの導入、車両データの読み取り例を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CAN FD シールド · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>CAN FD シールド (1030012) · ピン配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030012/">
+    <meta property="og:title" content="CAN FD シールド (1030012) · ピン配置">
+    <meta property="og:description" content="CAN FD シールド (1030012) — DB9 と Arduino のピン配置、CAN FD ライブラリの導入、車両データの読み取り例を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CAN FD シールド (1030012) · ピン配置">
+    <meta name="twitter:description" content="CAN FD シールド (1030012) — DB9 と Arduino のピン配置、CAN FD ライブラリの導入、車両データの読み取り例を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030012", "name": "CAN FD \u30b7\u30fc\u30eb\u30c9"}, "description": "CAN FD \u30b7\u30fc\u30eb\u30c9 (1030012) \u2014 DB9 \u3068 Arduino \u306e\u30d4\u30f3\u914d\u7f6e\u3001CAN FD \u30e9\u30a4\u30d6\u30e9\u30ea\u306e\u5c0e\u5165\u3001\u8eca\u4e21\u30c7\u30fc\u30bf\u306e\u8aad\u307f\u53d6\u308a\u4f8b\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "CAN FD \u30b7\u30fc\u30eb\u30c9 (1030012) \u00b7 \u30d4\u30f3\u914d\u7f6e", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030012/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030012/", "name": "CAN FD \u30b7\u30fc\u30eb\u30c9", "position": 3}]}}, "name": "CAN FD \u30b7\u30fc\u30eb\u30c9", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030012/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CAN FD シールド · 製品ガイド
+              CAN FD シールド
             
           </span>
         </div>
@@ -2251,11 +2264,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CAN FD シールド</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030012/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2264,7 +2296,7 @@
 
   <h1>CAN FD シールド</h1>
 
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg"/></p>
+<p><img alt="CAN FD シールド" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/canfd_main.jpg"/></p>
 <p><strong>CAN-BUS</strong>は長距離通信、中程度の通信速度、高い信頼性を持つため、工業用バスとして一般的です。現代の機械工具に多く見られます。自動車診断バスなどに見られます。</p>
 <p>このCAN-FDシールドは<strong>MCP2517</strong>CANバスコントローラとSPIインターフェース、<strong>MCP2542</strong>CANトランスイバーを採用しており、ArduinoのCAN-BUS（CAN-FD）機能を提供します。<strong>OBD-II</strong>コンバータケーブルを追加し、OBD-IIライブラリをインポートすれば、オンボード診断装置やデータロガーの構築が可能です。</p>
 <div class="admonition note">
@@ -2399,7 +2431,7 @@
 </div>
 <h2 id="hardware-overview">ハードウェア概要<a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/hardware_overview.png"/></p>
+<p><img alt="CAN FD シールド — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/hardware_overview.png"/></p>
 <ol>
 <li><strong>DB9インターフェイス</strong> - DBG-OBDケーブルを使ってOBDIIインターフェースに接続する</li>
 <li><strong>V_OBD</strong> - OBDIIインターフェース（DB9）から電源を受ける</li>
@@ -2484,13 +2516,13 @@
 <p class="admonition-title">注記</p>
 <p>写真には別のボードが示されていますが、それは関係ありません。操作方法は同じです。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CAN FD シールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>出荷時は OBD 側のランドが接続されています。刃物で OBD 側の接続を切り離し、CAN Open 側のランドをはんだで接続します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
+<p><img alt="CAN FD シールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
+<img alt="CAN FD シールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
+<img alt="CAN FD シールド — DB9 コネクタ" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
 <h3 id="pin-map">ピンマップ<a class="headerlink" href="#pin-map" title="パーマリンク">¶</a></h3>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/pin_map.png"/></p>
+<p><img alt="CAN FD シールド — ピン配置" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/pin_map.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <ul>
@@ -2498,9 +2530,9 @@
 </ul>
 </div>
 <p><strong>寸法</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
 <h2 id="getting-started">はじめに<a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
 <hr/>
 <p>ここではCAN-BUSシールドがどのように動作するかを示す簡単な例を紹介します。この例では、CAN-BUSシールド2枚およびLongan Core 01が必要です。</p>
@@ -2535,7 +2567,7 @@
 </table>
 <p><strong>手順 2 · ハードウェアの接続</strong></p>
 <p>各CAN-BUSシールドをLongan Core 01に挿入し、2本のジャンパーウィアを介して2つのCAN-BUSシールドを接続します。下記の画像に示されています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
+<p><img alt="CAN FD シールド — 配線" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>CAN_H から CAN_H、CAN_L から CAN_L へ</p>
@@ -2553,12 +2585,12 @@
 <p><strong>CANFD_RECV_INT</strong>の例(<strong>File &gt; Examples &gt; Longan_CANFD &gt; CANFD_RECV_INT</strong>)を開き、<strong>スラーバー</strong>にアップロードしてください。</p>
 <p><strong>STEP4: 結果を見る</strong></p>
 <p>Arduino IDE(<strong>スラーバー</strong>) のシリアルモニタをオープンし、マスターから送信されたデータを取得します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/serial_data.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/serial_data.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>車両データの読み取り</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="パーマリンク">¶</a></h2>
 <p>CANFD Shieldを使って車両からのデータを取得できます。ここでは車両の速度を例に取ります。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Module CAN I2C — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+        <meta name="description" content="Module CAN I2C (1030017) — Consultez les registres I2C pour filtrer et échanger des trames CAN avec Arduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Module CAN I2C · Guides produits - Longan Docs</title>
-      
-    
+  <title>Module CAN I2C (1030017) · Registres I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/fr/1030017/">
+    <meta property="og:title" content="Module CAN I2C (1030017) · Registres I2C">
+    <meta property="og:description" content="Module CAN I2C (1030017) — Consultez les registres I2C pour filtrer et échanger des trames CAN avec Arduino.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Module CAN I2C (1030017) · Registres I2C">
+    <meta name="twitter:description" content="Module CAN I2C (1030017) — Consultez les registres I2C pour filtrer et échanger des trames CAN avec Arduino.">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030017", "name": "Module CAN I2C"}, "description": "Module CAN I2C (1030017) \u2014 Consultez les registres I2C pour filtrer et \u00e9changer des trames CAN avec Arduino.", "headline": "Module CAN I2C (1030017) \u00b7 Registres I2C", "inLanguage": "fr", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/fr/1030017/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/", "name": "Guides produits", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/#can-bus", "name": "Bus CAN", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/fr/1030017/", "name": "Module CAN I2C", "position": 3}]}}, "name": "Module CAN I2C", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/fr/1030017/"}</script>
   
   
     
@@ -146,7 +156,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Module CAN I2C · Guides produits
+              Module CAN I2C
             
           </span>
         </div>
@@ -2595,11 +2605,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guides produits">
+      
+        
+          <a href="../">Guides produits</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">Bus CAN</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Module CAN I2C</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
       <a href="../../1030017/" data-lang-link="en">Original anglais</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2610,7 +2639,7 @@
 
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="Module CAN série" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p>Nous avons lancé <a href="https://www.longan-labs.cc/1030001.html">Module CAN série</a> il y a des années, qui est très pratique et facile à utiliser. Aujourd'hui, nous avons légèrement modifié le module CAN Bus série, écrit un firmware spécial, et lancé ce module CAN Bus I2C.</p>
 <p>Le module I2C CAN Bus utilise le bus I2C pour la communication. La carte est petite et flexible, ce qui permet son utilisation rapide dans tout système disposant d'une interface I2C.</p>
 <p>Le module I2C CAN Bus est basé sur le contrôleur CAN MCP2515 de haute performance et sur le récepteur CAN MCP2551, il offre une vitesse de communication sur le bus CAN jusqu'à 1Mb/s.</p>
@@ -2730,7 +2759,7 @@
 </div>
 <h2 id="partlist"><em><strong>Liste des composants</strong></em><a class="headerlink" href="#partlist" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="Module CAN I2C — Liste des composants" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>Caractéristiques</strong></em><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
 <hr/>
 <ul>
@@ -2747,7 +2776,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Présentation du matériel</strong></em><a class="headerlink" href="#hardware-overview" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="Module CAN I2C — Présentation du matériel" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>Connecteur à 4 broches (2.0mm) (identique au connecteur Grove de Seeedstudio)</li>
 <li>Indicateur d'alimentation et d'état<ul>
@@ -2765,8 +2794,8 @@
 </div>
 <h3 id="120-terminal-resistor">Résistor terminal de 120 bornes<a class="headerlink" href="#120-terminal-resistor" title="Lien permanent">¶</a></h3>
 <p>Si vous avez besoin du résistor terminal de 120Ω, vous devez utiliser un soudage, comme indiqué ci-dessous :</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="Module CAN I2C — Terminaison CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Remarque</p>
 <p>La photo montre le module série CAN Bus, mais il est également applicable au module I2C CAN Bus</p>
@@ -3105,7 +3134,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">Résistance de terminaison de 120Ω<a class="headerlink" href="#120-terminal-resistor_1" title="Lien permanent">¶</a></h3>
 <p>Comme il n'y a que le périphérique de bus série 2, il a besoin de la résistance 120Ω, il y a un P1 à l'arrière, s'il vous plaît souder P1 pour obtenir la résistance 120Ω, comme indiqué ci-dessous,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="Module CAN I2C — Terminaison CAN" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">Remarque</p>
 <p>La photo montre le module série CAN Bus, mais il est également applicable au module I2C CAN Bus</p>
@@ -3144,9 +3173,9 @@
 </tbody>
 </table>
 <p>Si vous avez reçu un <a href="https://www.seeedstudio.com/Base-Shield-V2.html">Shield de base</a> de Seeedstudio, la connexion est simple, comme ci-dessous,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg"/></p>
+<p><img alt="Module CAN I2C — Raccordement" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg"/></p>
 <p>Si vous n'avez pas de carte de base, vous devez utiliser des câbles Dupont et connecter SCL/SDA aux entrées de votre Arduino, ici nous connectons SCL/SDA à A5/A4 :</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg"/></p>
+<p><img alt="Module CAN I2C — Raccordement" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg"/></p>
 <h3 id="software">Logiciel<a class="headerlink" href="#software" title="Lien permanent">¶</a></h3>
 <p>Nous fournissons une bibliothèque Arduino pour ce circuit. </p>
 <p>Veuillez le télécharger à <a href="https://github.com/Longan-Labs/I2C_CAN_Arduino">Github</a></p>
@@ -3161,7 +3190,7 @@
 <h3 id="test-the-board">Vérifier le circuit imprimé<a class="headerlink" href="#test-the-board" title="Lien permanent">¶</a></h3>
 <p>Ici, nous faisons un exemple pour vous montrer comment le circuit fonctionne avec le bus CAN. </p>
 <p>La connexion suivante, ici nous utilisons <a href="https://www.longan-labs.cc/1040009.html">Longan Core 01</a> + module CAN Bus I2C comme récepteur, et un <a href="https://www.longan-labs.cc/1030008.html">CANBed V1</a> comme émetteur CAN Bus.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg"/></p>
+<p><img alt="Module CAN I2C — Raccordement" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg"/></p>
 <p>Téléchargez <a href="https://github.com/Longan-Labs/I2C_CAN_Arduino/blob/main/examples/recv/recv.ino">exemple de recv</a> sur Longan Core 01</p>
 <div class="highlight"><pre><span></span><code><span class="cm">/*  receive a frame from can bus</span>
 <span class="cm">    support@longan-labs.cc</span>
@@ -3256,7 +3285,7 @@
 <p>Nous pouvons utiliser ce module pour obtenir des données d'un véhicule, nous prenons la vitesse du véhicule pour un exemple ici. </p>
 <p>Cet exemple montre comment lire la vitesse du véhicule et le régime moteur avec notre matériel. Il utilise le <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">Protocole des PID OBD</a>. Notre assistance porte sur le matériel et ne couvre pas les fonctions OBD avancées. Vous devrez peut-être consulter le protocole du véhicule.</p>
 <p>Voici le connecteur OBD.</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Il faut raccorder 4 broches.</p>
 <table>
 <thead>
@@ -3369,7 +3398,7 @@ Si vous souhaitez obtenir d'autres données via les PIDs, vous pouvez vous réf�
 <p>Vous pouvez programmer le microcontrôleur embarqué (Atmega168PA) avec l'IDE Arduino.</p>
 <p>Premièrement, vous avez besoin d'un board USB à série, quelque chose comme le <a href="https://www.longan-labs.cc/1016006.html">Carte de programmation</a></p>
 <p>Ici, nous prendrons la Carte Programmeur comme exemple,</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Remarque</p>
 <p>La photo montre le module bus CAN en série, mais il est également applicable à ce module bus CAN en I2C</p>
@@ -3377,16 +3406,16 @@ Si vous souhaitez obtenir d'autres données via les PIDs, vous pouvez vous réf�
 <p>Ensuite, nous devons configurer votre Arduino IDE. </p>
 <p>Démarrez la Arduino IDE.</p>
 <p>Copiez et collez le lien ci-dessous dans l'option URLs du gestionnaire <strong>Cartes supplémentaires</strong> dans <strong>Préférences Arduino IDE</strong> (<strong>File &gt; Preferences</strong>).</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Les cartes Longan AVR fournies dans le paquet incluent des supports pour Longan Card, Carduino 328, Carduino 32U4.</p>
 <p>Une fois terminé, cliquez sur le bouton <strong>OK</strong> pour enregistrer les nouvelles configurations.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="Module CAN I2C — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p>Dans le menu <strong>Tools -&gt; Board</strong>, ouvrez le gestionnaire de cartes (Boards Manager).</p>
 <p>Sélectionnez <strong>Tout</strong> dans le menu déroulant Type. Entrez ensuite <strong>longan</strong> dans la barre de recherche supérieure. En tapant, vous verrez apparaître les <strong>Colis Longan AVR</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="Module CAN I2C — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p>Cliquez sur <strong>Longan AVR par Longan Labs</strong> puis sur le bouton <strong>Install</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="Module CAN I2C — Configuration Arduino IDE" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>Une fois installé, fermez la fenêtre <strong>Gestionnaire de cartes</strong>.</p>
 <p>Ensuite, vous pouvez trouver <em><strong>Module CAN série</strong></em> dans la liste des boards.</p>
 <h2 id="update-the-firmware"><em><strong>Mettre à jour le firmware</strong></em><a class="headerlink" href="#update-the-firmware" title="Lien permanent">¶</a></h2>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="PIR 传感器卡 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="PIR 传感器卡 (1011003) · 已停产 — 查看 PIR 探测范围、引脚和运动检测示例。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>PIR 传感器卡 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>PIR 传感器卡 (1011003) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/1011003/">
+    <meta property="og:title" content="PIR 传感器卡 (1011003) · I2C">
+    <meta property="og:description" content="PIR 传感器卡 (1011003) · 已停产 — 查看 PIR 探测范围、引脚和运动检测示例。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PIR 传感器卡 (1011003) · I2C">
+    <meta name="twitter:description" content="PIR 传感器卡 (1011003) · 已停产 — 查看 PIR 探测范围、引脚和运动检测示例。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011003", "name": "PIR \u4f20\u611f\u5668\u5361"}, "description": "PIR \u4f20\u611f\u5668\u5361 (1011003) \u00b7 \u5df2\u505c\u4ea7 \u2014 \u67e5\u770b PIR \u63a2\u6d4b\u8303\u56f4\u3001\u5f15\u811a\u548c\u8fd0\u52a8\u68c0\u6d4b\u793a\u4f8b\u3002", "headline": "PIR \u4f20\u611f\u5668\u5361 (1011003) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/1011003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#cards", "name": "Cards \u7cfb\u5217", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/1011003/", "name": "PIR \u4f20\u611f\u5668\u5361", "position": 3}]}}, "name": "PIR \u4f20\u611f\u5668\u5361", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/1011003/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              PIR 传感器卡 · 产品指南
+              PIR 传感器卡
             
           </span>
         </div>
@@ -2185,11 +2198,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards 系列</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">PIR 传感器卡</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../1011003/" data-lang-link="en">英文原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2204,7 +2236,7 @@
 <p>可按需小批量生产，100 件起（含 100 件）。询价请发邮件至 <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>。</p>
 </div>
 <h2 id="introduction"><em><strong>产品简介</strong></em><a class="headerlink" href="#introduction" title="永久链接">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg"/></p>
+<p><img alt="PIR 传感器卡" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/1011003-1.jpg"/></p>
 <p>这个 Longan PIR 传感器卡允许您感知其范围内任何物体的运动。传感器集成一个 ADC 转换器(Analog-to-Digital conversioner),输出 HIGH,当任何人在其检测范围移动时。</p>
 <p>该产品采用S16-L221D 6引脚SMD红外测温传感器，尺寸仅为3.6×3.6mm。</p>
 <h2 id="specifications"><em><strong>技术规格</strong></em><a class="headerlink" href="#specifications" title="永久链接">¶</a></h2>
@@ -2217,10 +2249,10 @@
 <li>探测距离 - 3-5m</li>
 <li>探测角度 - 80 度</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/field-of-view.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/field-of-view.png"/></p>
 <h2 id="i2c-address"><em><strong>I2C 地址</strong></em><a class="headerlink" href="#i2c-address" title="永久链接">¶</a></h2>
 <p>卡片背面印有默认 I2C 地址 0x03。可通过卡片固件修改地址。 有关修改默认 I2C 地址的步骤，请参阅 Wiki。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/i2c-address.png"/></p>
+<p><img alt="PIR 传感器卡 — I2C 地址" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011003/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>引脚</strong></em><a class="headerlink" href="#pins" title="永久链接">¶</a></h2>
 <p>板边连接器（金手指）共有 30 个触点，每面 15 个。</p>
 <p>PIR Sensor card 正面的白色箭头指向引脚 #1。金手指上标有 1、15、29。从右向左，由 1 开始按奇数递增。原文列举的编号有 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29。</p>

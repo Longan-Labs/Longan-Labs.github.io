@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="OBD-II CAN バス開発キット — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="OBD-II CAN バス開発キット (1030002) — シリアル CAN モジュールと OBD-II ケーブルの接続方法、Arduino の設定例を紹介します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN バス開発キット · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN バス開発キット (1030002) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030002/">
+    <meta property="og:title" content="OBD-II CAN バス開発キット (1030002) · Arduino">
+    <meta property="og:description" content="OBD-II CAN バス開発キット (1030002) — シリアル CAN モジュールと OBD-II ケーブルの接続方法、Arduino の設定例を紹介します。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN バス開発キット (1030002) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN バス開発キット (1030002) — シリアル CAN モジュールと OBD-II ケーブルの接続方法、Arduino の設定例を紹介します。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030002", "name": "OBD-II CAN \u30d0\u30b9\u958b\u767a\u30ad\u30c3\u30c8"}, "description": "OBD-II CAN \u30d0\u30b9\u958b\u767a\u30ad\u30c3\u30c8 (1030002) \u2014 \u30b7\u30ea\u30a2\u30eb CAN \u30e2\u30b8\u30e5\u30fc\u30eb\u3068 OBD-II \u30b1\u30fc\u30d6\u30eb\u306e\u63a5\u7d9a\u65b9\u6cd5\u3001Arduino \u306e\u8a2d\u5b9a\u4f8b\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002", "headline": "OBD-II CAN \u30d0\u30b9\u958b\u767a\u30ad\u30c3\u30c8 (1030002) \u00b7 Arduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030002/", "name": "OBD-II CAN \u30d0\u30b9\u958b\u767a\u30ad\u30c3\u30c8", "position": 3}]}}, "name": "OBD-II CAN \u30d0\u30b9\u958b\u767a\u30ad\u30c3\u30c8", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030002/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OBD-II CAN バス開発キット · 製品ガイド
+              OBD-II CAN バス開発キット
             
           </span>
         </div>
@@ -2207,11 +2220,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN バス開発キット</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030002/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2222,7 +2254,7 @@
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg"/></p>
+<p><img alt="OBD-II CAN バス開発キット — 部品一覧" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/part_list.jpg"/></p>
 <p>このキットは、自動車のOBD-IIインターフェースと接続できるようにするものである。キットにはシリアルCANバスモジュールおよびOBD-II接続端子が含まれており、これにより自動車からのデータを簡単に取得できる。Arduinoに基づいたチュートリアルを提供している。</p>
 <p>OBD-II（On-Board Diagnostics、第二世代）は、自動車からの排気ガスの排出を制御するためのコンピュータベースのシステムを実装するための基準集合である。1994年にアメリカで初めて導入され、1996年以降のすべての米国車に必須となった。カナダ、ヨーロッパの一部、日本、オーストラリア、ブラジルなど、多くの国が類似の規制を導入した。現代の自動車の大部分はOBD-IIまたはその地域別のバリエーションをサポートしている。</p>
 <h3 id="can-bus-products-list-of-longan-labs"><em><strong>Longan Labs CAN バス製品一覧</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="パーマリンク">¶</a></h3>
@@ -2357,7 +2389,7 @@
 </div>
 <h2 id="hardware-overview-of-serial-can-bus-module"><em><strong>シリアルCANバスモジュールのハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview-of-serial-can-bus-module" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="OBD-II CAN バス開発キット — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4ピン2.0mm Grove接続器</li>
 <li>電源および状態を示すLEDインジケータ</li>
@@ -2367,16 +2399,16 @@
 </ol>
 <h2 id="hardware-connection"><em><strong>ハードウェアの接続</strong></em><a class="headerlink" href="#hardware-connection" title="パーマリンク">¶</a></h2>
 <p>このキットにはOBD-II接続端子が含まれており、以下に接続端子のピン定義を示す。 </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obdii%20port.jpg"/></p>
 <p>キットにはケーブルが含まれています。ケーブルをコンネクタに接続するには、溶接ironが必要です。以下に示されています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png"/> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/connect.png"/> </p>
 <p>OBD-II接続は以下の通りです：</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png"/> </p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/obd_wire.png"/> </p>
 <h2 id="getting-started-with-arduino"><em><strong>Arduinoでの始め方</strong></em><a class="headerlink" href="#getting-started-with-arduino" title="パーマリンク">¶</a></h2>
 <p>ここでは、Arduinoを使って車両からいくつかの値を読み取るデモを作成します。</p>
 <p>ボードのArduinoライブラリを<a href="https://github.com/Longan-Labs/Serial_CAN_Arduino">Github</a>からダウンロードしてください</p>
 <p>"obd_demo" という例を開きます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/obdkit/arduinocode.png"/></p>
 <p>この例では、ソフトウェアシリアルのRXをD2、TXをD3とします。したがって、D2をシリアルCANバスモジュールのTXに、D3をRXに接続してください。 </p>
 <p>Arduinoにスケッチをアップロードした後、OBD-II接続器を車両に接続して試してみてください。 </p>
 <p>シリアルモニタを開き、OBD-PIDsを入力してみて、車両から値を取得できるか確認してください。 </p>

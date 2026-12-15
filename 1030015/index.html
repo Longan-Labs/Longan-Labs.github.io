@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="OBD-II RF Dev Kit (1030015) · Discontinued — Use the RF transmitter with the serial receiver and configure CAN bit rates and filters.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II RF Dev Kit - Longan Docs</title>
-      
-    
+  <title>OBD-II RF Dev Kit (1030015) · AT commands - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030015/">
+    <meta property="og:title" content="OBD-II RF Dev Kit (1030015) · AT commands">
+    <meta property="og:description" content="OBD-II RF Dev Kit (1030015) · Discontinued — Use the RF transmitter with the serial receiver and configure CAN bit rates and filters.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II RF Dev Kit (1030015) · AT commands">
+    <meta name="twitter:description" content="OBD-II RF Dev Kit (1030015) · Discontinued — Use the RF transmitter with the serial receiver and configure CAN bit rates and filters.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030015", "name": "OBD-II RF Dev Kit"}, "description": "OBD-II RF Dev Kit (1030015) \u00b7 Discontinued \u2014 Use the RF transmitter with the serial receiver and configure CAN bit rates and filters.", "headline": "OBD-II RF Dev Kit (1030015) \u00b7 AT commands", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030015/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030015/", "name": "OBD-II RF Dev Kit", "position": 3}]}}, "name": "OBD-II RF Dev Kit", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030015/"}</script>
   
   
     
@@ -2541,6 +2554,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II RF Dev Kit</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2555,7 +2587,7 @@
 </div>
 <h2 id="introduction"><em><strong>INTRODUCTION</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><a href=""><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg" /></a></p>
+<p><a href=""><img alt="OBD-II RF Dev Kit" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></a></p>
 <p>Usually there is an OBD-II interface on the vehicla, allowing the user to read some data through the CAN-Bus interface, such as vehicle speed, engin speed, oil temperature, etc. We have also made some OBD-II related products, such as OBD-II CAN-Bus GPS Dev Kit, which is able to store the data read through OBD-II to SD card.</p>
 <p>During the use of OBD, an OBD-II cable is usually required to connect to the vehicle. Wiring is easy, but hiding the cable is hard. For this reason we designed this OBD-II RF Dev Kit. </p>
 <p>This kit contains two parts, which we call the transmitter and receiver. The transmitter is inserted into the OBD-II interface of the vehicle, and the transmitter is integrated with CAN-Bus interface and RF communication, which can transmit the data read by CAN-Bus to the remote end through RF. The receiver is a Serial RF Module, which can send the data from the receiving end to the microcontroller through the serial port.</p>
@@ -2695,7 +2727,7 @@
 <li>The receiver module</li>
 <li>Grove Cable</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/main.jpg"/></p>
 <h2 id="usage"><em><strong>USAGE</strong></em><a class="headerlink" href="#usage" title="Permanent link">&para;</a></h2>
 <hr />
 <h3 id="arduino-code">ARDUINO CODE<a class="headerlink" href="#arduino-code" title="Permanent link">&para;</a></h3>
@@ -2719,15 +2751,15 @@
 <h3 id="hardware-connection">Hardware Connection<a class="headerlink" href="#hardware-connection" title="Permanent link">&para;</a></h3>
 <p>First, we insert the AAA Battery Shield to Longan Core 01, then insert the I2C_LCD into the I2C port on the AAA Battery Shield, and insert the Serial RF module in the OBD-II RF Dev Kit into the A0 port.</p>
 <p>As shown below:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect1.jpg"/></p>
 <p>As for the transmitter, plug it into the OBD-II interface of your vehicle, as shown below:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/connect2car.jpg"/></p>
 <h3 id="upload-the-code">Upload the code<a class="headerlink" href="#upload-the-code" title="Permanent link">&para;</a></h3>
 <p>We procide an <a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library">Arduino library for OBD-II RF Dev kit</a>, you have to install the library first. 
 You have to install the <a href="https://github.com/SparkingStudio/I2C_LCD/raw/master/resources/I2C_LCD_Library.zip">Library for I2C_LCD</a> as well.
 Then, download the <a href="https://github.com/Longan-Labs/OBD_II_RF_Dev_Kit_Library/blob/main/examples/obd_demo2/obd_demo2.ino">code for the demo</a>, and upload it to Longan Core 01.</p>
 <p>If nothing unexpected happens, there's should be values of speed and engin speed displaied on the LCD, as shown below:</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030015/result1.jpg"/></p>
 <p>If you want to read other parameters, you can refer to <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-II_PIDs</a></p>
 <h2 id="at-command"><em><strong>AT Command</strong></em><a class="headerlink" href="#at-command" title="Permanent link">&para;</a></h2>
 <hr />

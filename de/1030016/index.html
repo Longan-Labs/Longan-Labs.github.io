@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CAN Bus Shield — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="CAN Bus Shield (1030016) — DB9-Pinbelegung, CAN-Beispiel für Arduino und Eagle-Schaltplan des Shields finden.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>CAN Bus Shield · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>CAN Bus Shield (1030016) · Pinbelegung - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1030016/">
+    <meta property="og:title" content="CAN Bus Shield (1030016) · Pinbelegung">
+    <meta property="og:description" content="CAN Bus Shield (1030016) — DB9-Pinbelegung, CAN-Beispiel für Arduino und Eagle-Schaltplan des Shields finden.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CAN Bus Shield (1030016) · Pinbelegung">
+    <meta name="twitter:description" content="CAN Bus Shield (1030016) — DB9-Pinbelegung, CAN-Beispiel für Arduino und Eagle-Schaltplan des Shields finden.">
+    
+      <meta property="og:image" content="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg">
+      <meta name="twitter:image" content="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030016", "name": "CAN Bus Shield"}, "description": "CAN Bus Shield (1030016) \u2014 DB9-Pinbelegung, CAN-Beispiel f\u00fcr Arduino und Eagle-Schaltplan des Shields finden.", "headline": "CAN Bus Shield (1030016) \u00b7 Pinbelegung", "image": "https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1030016/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#can-bus", "name": "CAN-Bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1030016/", "name": "CAN Bus Shield", "position": 3}]}}, "name": "CAN Bus Shield", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1030016/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CAN Bus Shield · Produkthandbücher
+              CAN Bus Shield
             
           </span>
         </div>
@@ -2273,11 +2286,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN-Bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">CAN Bus Shield</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1030016/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2286,7 +2318,7 @@
 
   <h1>CAN Bus Shield</h1>
 
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg"/></p>
+<p><img alt="CAN Bus Shield" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-2.jpg"/></p>
 <p><strong>CAN-BUS</strong> ist ein allgemeiner industrieller Bus aufgrund seiner langen Strecken, mittleren Kommunikationsgeschwindigkeit und hoher Zuverlässigkeit. Er ist auf modernen Maschinen, wie beispielsweise einem Fahrzeugdiagnosebus, verbreitet.</p>
 <p>Diese CAN-Bus-Schutzplatine verwendet einen <strong>MCP2515</strong> CAN-Bus-Controller mit SPI-Schnittstelle und einen <strong>MCP2551</strong> CAN-Transceiver, um Ihrer Arduino-Platte CAN-Bus-Fähigkeiten zu verleihen. Mit einem <strong>OBD-II</strong>-Umsetzerkabel und der Importierung der OBD-II-Bibliothek sind Sie bereit, ein Onboard-Diagnosegerät oder ein Datenspeichergerät zu erstellen.</p>
 <div class="admonition note">
@@ -2419,7 +2451,7 @@
 <p>CAN-Bus-Schirm arbeitet gut mit Arduino UNO (ATmega328), Arduino Mega (ATmega1280/2560) sowie Arduino Leonardo (ATmega32U4) zusammen.</p>
 </div>
 <h2 id="part-list">Teileliste<a class="headerlink" href="#part-list" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-1.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/1030016-1.jpg"/></p>
 <ol>
 <li>CAN-Bus-Schutzplatine x 1</li>
 <li>6-Pin-Header x 1</li>
@@ -2432,7 +2464,7 @@
 </ol>
 <h2 id="hardware-overview">Hardwareübersicht<a class="headerlink" href="#hardware-overview" title="Permanentlink">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/hardware_overview.png"/></p>
+<p><img alt="CAN Bus Shield — Hardwareübersicht" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/hardware_overview.png"/></p>
 <ol>
 <li><strong>DB9-Schnittstelle</strong> - Um mit dem OBDII-Interface über einen DBG-OBD-Kabel zu verbinden.</li>
 <li><strong>V_OBD</strong> - Er erhält die Spannung vom OBDII-Interface (aus DB9)</li>
@@ -2513,13 +2545,13 @@
 <p class="admonition-title">Hinweis</p>
 <p>Bild zeigt eine andere Platine, aber das spielt keine Rolle, der Betrieb ist gleich.</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p><img alt="CAN Bus Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
 <p>Standardmäßig sind die Lötpads auf der OBD-Seite verbunden. Trennen Sie die Verbindung auf der OBD-Seite mit einer Klinge und verbinden Sie die Pads auf der CAN Open-Seite mit dem Lötkolben.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
-<img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
+<p><img alt="CAN Bus Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s1.jpg"/>
+<img alt="CAN Bus Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s3.jpg"/>
+<img alt="CAN Bus Shield — DB9-Stecker" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/db9_s2.jpg"/></p>
 <h3 id="pin-map">Pin-Belegung<a class="headerlink" href="#pin-map" title="Permanentlink">¶</a></h3>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/pin_defines.png"/></p>
+<p><img alt="CAN Bus Shield — Pinbelegung" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/pin_defines.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Hinweis</p>
 <ul>
@@ -2527,9 +2559,9 @@
 </ul>
 </div>
 <p><strong>Abmessungen</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/CAN_BUS_SHIELD_RES/raw/main/images/drawing1.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing2.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/drawing3.png"/></p>
 <h2 id="getting-started">Erste Schritte<a class="headerlink" href="#getting-started" title="Permanentlink">¶</a></h2>
 <hr/>
 <p>Hier ist ein einfaches Beispiel, um Ihnen zu zeigen, wie CAN-BUS Shield funktioniert. In diesem Beispiel benötigen wir 2 Teile CAN-BUS Shields sowie Longan Core 01 (oder andere Arduino UNO wie Board).</p>
@@ -2564,7 +2596,7 @@
 </table>
 <p><strong>Schritt 2 · Hardware anschließen</strong></p>
 <p>Legen Sie jeden CAN-BUS-Schild in Longan Core 01 (oder andere Arduino UNO wie Board) ein und verbinden Sie den 2 CAN-BUS-Schild über 2 Brückenkabel miteinander. Gezeigt wie unten Bilder.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
+<p><img alt="CAN Bus Shield — Anschlüsse" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030012/connection.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">Hinweis</p>
 <p>CAN_H bis CAN_H, CAN_L bis CAN_L</p>
@@ -2586,7 +2618,7 @@
 <p>Wir können CANBus Shield verwenden, um Daten von einem Fahrzeug zu erhalten, wir nehmen die Fahrzeuggeschwindigkeit für ein Beispiel hier. </p>
 <p>Dieses Beispiel zeigt, wie Sie mit unserer Hardware die Fahrzeuggeschwindigkeit und die Motordrehzahl auslesen. Es verwendet das <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-PID-Protokoll</a>. Unser Support konzentriert sich auf die Hardware und deckt weiterführende OBD-Fragen derzeit nicht ab. Eventuell benötigen Sie die Protokollbeschreibung des Fahrzeugs.</p>
 <p>Die folgende Abbildung zeigt den OBD-Anschluss.</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Schließen Sie 4 Pins an.</p>
 <table>
 <thead>

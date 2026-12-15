@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Módulo GPS/BDS — Consulta la distribución de pines, los pasos de configuración y ejemplos de código para tu dispositivo.">
+        <meta name="description" content="Módulo GPS/BDS (1040005) · Descatalogado — Ajusta la velocidad serie y la frecuencia de salida del módulo Grove con comandos AT.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Módulo GPS/BDS · Guías de productos - Longan Docs</title>
-      
-    
+  <title>Módulo GPS/BDS (1040005) · Comandos AT - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/es/1040005/">
+    <meta property="og:title" content="Módulo GPS/BDS (1040005) · Comandos AT">
+    <meta property="og:description" content="Módulo GPS/BDS (1040005) · Descatalogado — Ajusta la velocidad serie y la frecuencia de salida del módulo Grove con comandos AT.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Módulo GPS/BDS (1040005) · Comandos AT">
+    <meta name="twitter:description" content="Módulo GPS/BDS (1040005) · Descatalogado — Ajusta la velocidad serie y la frecuencia de salida del módulo Grove con comandos AT.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1040005", "name": "M\u00f3dulo GPS/BDS"}, "description": "M\u00f3dulo GPS/BDS (1040005) \u00b7 Descatalogado \u2014 Ajusta la velocidad serie y la frecuencia de salida del m\u00f3dulo Grove con comandos AT.", "headline": "M\u00f3dulo GPS/BDS (1040005) \u00b7 Comandos AT", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg", "inLanguage": "es", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/es/1040005/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/", "name": "Gu\u00edas de productos", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/#electronics", "name": "Electr\u00f3nica", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/es/1040005/", "name": "M\u00f3dulo GPS/BDS", "position": 3}]}}, "name": "M\u00f3dulo GPS/BDS", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/es/1040005/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Módulo GPS/BDS · Guías de productos
+              Módulo GPS/BDS
             
           </span>
         </div>
@@ -2251,11 +2264,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Guías de productos">
+      
+        
+          <a href="../">Guías de productos</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">Electrónica</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Módulo GPS/BDS</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Traducción automática. Comprueba las conexiones y los datos técnicos en el original en inglés.
       <a href="../../1040005/" data-lang-link="en">Original en inglés</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2271,7 +2303,7 @@
 </div>
 <h2 id="introduction"><em><strong>Introducción</strong></em><a class="headerlink" href="#introduction" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg"/></p>
+<p><img alt="Módulo GPS/BDS" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps.jpg"/></p>
 <p>Este módulo Grove - GPS/BDS se basa en el bajo coste y el módulo TD1030 de alta perfermoncia. Soporta GPS, BDS y el sistema GLONAS.</p>
 <p>La sensibilidad del seguimiento y la adquisición alcanza hasta -163dBm, lo que hace que sea una gran opción para proyectos de navegación personal y servicios de ubicación, así como una excelente entre los productos de la misma clase de precios.</p>
 <h2 id="partlist"><em><strong>Lista de componentes</strong></em><a class="headerlink" href="#partlist" title="Enlace permanente">¶</a></h2>
@@ -2299,7 +2331,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>Descripción del hardware</strong></em><a class="headerlink" href="#hardware-overview" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png"/></p>
+<p><img alt="Módulo GPS/BDS — Descripción del hardware" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1040005/gps_hw.png"/></p>
 <ol>
 <li>Conector Grove de 4 pines de 2.0mm</li>
 <li>Indicador de alimentación</li>
@@ -2407,7 +2439,7 @@
 <h2 id="gps-usage"><em><strong>Uso del GPS</strong></em><a class="headerlink" href="#gps-usage" title="Enlace permanente">¶</a></h2>
 <p>El módulo GPS utiliza la interfaz serial para emitir los datos GPS, solo necesitas conectar este módulo a tu PC mediante el cable USB tipo C, utilizando cualquier herramienta serial como PuTTY, podrás obtener los datos GPS.</p>
 <p>Como se muestra a continuación:</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <p>Para interpretar los datos GPS recibidos, debes consultar el <a href="http://aprs.gids.nl/nmea/">http://aprs.gids.nl/nmea/</a>.</p>
 <h2 id="reference"><em><strong>Referencias</strong></em><a class="headerlink" href="#reference" title="Enlace permanente">¶</a></h2>
 <hr/>

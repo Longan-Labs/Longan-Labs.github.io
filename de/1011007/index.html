@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Drehwinkelkarte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="Drehwinkelkarte (1011007) · Eingestellt — Drehpotenziometer auslesen und die Kartenfirmware aktualisieren.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Drehwinkelkarte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>Drehwinkelkarte (1011007) · I2C - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1011007/">
+    <meta property="og:title" content="Drehwinkelkarte (1011007) · I2C">
+    <meta property="og:description" content="Drehwinkelkarte (1011007) · Eingestellt — Drehpotenziometer auslesen und die Kartenfirmware aktualisieren.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Drehwinkelkarte (1011007) · I2C">
+    <meta name="twitter:description" content="Drehwinkelkarte (1011007) · Eingestellt — Drehpotenziometer auslesen und die Kartenfirmware aktualisieren.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011007", "name": "Drehwinkelkarte"}, "description": "Drehwinkelkarte (1011007) \u00b7 Eingestellt \u2014 Drehpotenziometer auslesen und die Kartenfirmware aktualisieren.", "headline": "Drehwinkelkarte (1011007) \u00b7 I2C", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1011007/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1011007/", "name": "Drehwinkelkarte", "position": 3}]}}, "name": "Drehwinkelkarte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1011007/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Drehwinkelkarte · Produkthandbücher
+              Drehwinkelkarte
             
           </span>
         </div>
@@ -2285,11 +2298,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Drehwinkelkarte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1011007/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2304,7 +2336,7 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
+<p><img alt="Drehwinkelkarte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-1.jpg"/></p>
 <p>Die Rotary Angle Karte erzeugt mit Carduino eine digitale Ausgabe zwischen 0 und 1023. Der Winkelbereich des Potentiometers beträgt 300 Grad bei linearer Wertänderung. Die Drehwinkelkarte wandelt den analogen Potentiometerstand mit dem internen ADC-Wandler in digital um. Die Ausgabe reicht von 0-1023 und kann über I2C gelesen werden.</p>
 <h2 id="specifications"><em><strong>Technische Daten</strong></em><a class="headerlink" href="#specifications" title="Permanentlink">¶</a></h2>
 <ul>
@@ -2315,10 +2347,10 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C-Adresse</strong></em><a class="headerlink" href="#i2c-address" title="Permanentlink">¶</a></h2>
 <p>Die voreingestellte I2C-Adresse 0x07 steht auf der Rückseite der Karte. Sie können sie über die Firmware der Karte ändern.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/1011007-2.jpg"/></p>
 <p>Die Rotary Angle-Karte verfügt über einen ATmaga168PA-Mikroprozessor, auf dem die Kartenfirmware ausgeführt wird.<a href="https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card">https://github.com/Longan-Labs/Card_Firmware/tree/master/SKU1011007_Rotary_Angle_Card</a>). Die Karten-Firmware liest Daten aus dem Potentiometer und schreibt mit Hilfe der Software I2C in den I2C-Bus.</p>
 <p>Die Rotary Angle-Karte funktioniert als I2C-Slave-Gerät. Sie können die Wire-Bibliothek (<a href="https://www.arduino.cc/en/reference/wire">https://www.arduino.cc/en/reference/wire</a>) verwenden, um Daten von der Karte zu lesen. Die Daten können ab dem Register „Sensor value“ an der Adresse 0x30 abgerufen werden. Der Sensorwert besteht aus 4 Bytes. Im folgenden Diagramm ist das Format des Sensorwerts dargestellt.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/sensor-value.png"/></p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanentlink">¶</a></h2>
 <p>Der Platinenstecker hat 30 vergoldete Kontakte, 15 auf jeder Seite.</p>
 <p>Auf der Vorderseite (Rotary Angle card) zeigt der weiße Pfeil auf Pin #1. Die Kontakte 1, 15 und 29 sind beschriftet. Zählen Sie ab 1 von rechts nach links in ungeraden Zahlen. Das Original nennt als Beispiele 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>
@@ -2340,7 +2372,7 @@
 <ul>
 <li>Nehmen Sie die Rotary Angle-Karte und schrauben Sie die beiden UART-Steckplätze auf der Rückseite auf.</li>
 </ul>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/IMG_20190508_173529R_2.jpg"/></p>
 <ul>
 <li>
 <p>Stecken Sie die Rotary Angle-Karte in eine der Edge-Connector-Slots des Extension-Boards.</p>
@@ -2393,7 +2425,7 @@
 </ul>
 <h3 id="reading-senosr-data"><em><strong>Senosr-Daten lesen</strong></em><a class="headerlink" href="#reading-senosr-data" title="Permanentlink">¶</a></h3>
 <p>Der Beispielcode kann in Ihre Arduino-IDE geladen werden, indem Sie auf <strong>File &gt; Examples &gt; LonganCards &gt; ReadSensor</strong> klicken.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
+<p><img alt="Drehwinkelkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-1.png"/></p>
 <p>Wenn Sie Schwierigkeiten haben, den ReadSensor-Code aus den Beispielen zu laden, können Sie den folgenden Code in den Arduino-Editor einfügen.</p>
 <div class="highlight"><pre><span></span><code>#include &lt;Wire.h&gt;
 #include "CardsDfs.h"
@@ -2471,16 +2503,16 @@ float getValue(int s)
 // END FILE
 </code></pre></div>
 <p>Zuerst müssen Sie in der Arduino IDE die Carduino auswählen. Dazu klicken Sie auf <strong>Tools &gt; Board &gt; Carduino 32U4</strong> unter <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
+<p><img alt="Drehwinkelkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-2.png"/></p>
 <p>Als nächstes wählen Sie den richtigen Port in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong> aus.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
+<p><img alt="Drehwinkelkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-3.png"/></p>
 <p>Laden Sie das Programm dann durch Klicken auf <strong>Sketch &gt; Upload</strong> hoch.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
+<p><img alt="Drehwinkelkarte — Arduino IDE einrichten" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/arduino-ide-setup-4.png"/></p>
 <p>Es dauert einige Zeit, bis der Sketch auf die Carduino hochgeladen wird.</p>
 <p>Nach dem Hochladen öffnen Sie den Serial Monitor über Klicken auf <strong>Tools &gt; Serial Monitor</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
+<p><img alt="Drehwinkelkarte — Serieller Monitor" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-1.png"/></p>
 <p>Wählen Sie im seriellen Monitor 115200 Baud aus. Geben Sie eine Ziffer oder ein Zeichen ein, etwa 1, und klicken Sie auf <strong>Send</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
+<p><img alt="Drehwinkelkarte — Serieller Monitor" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011007/serial-monitor-2.png"/></p>
 <p>Zuerst wird die Geräteinformation Ihres Rotary Angle-Karts ausgegeben, wie z. B. die I2C-Adresse, Geräte-ID, Anzahl der Sensoren, Namenlänge, Name, SKU und Version. Drehen Sie nun den Potentiometerknopf im Uhrzeigersinn. Der Serial Monitor zeigt dann die Potentiometerwerte zwischen 0 und 1023 an. (Ein Uhrzeigersinn-Drehen erhöht die Werte, ein gegen den Uhrzeigersinn-Drehen verringert sie.)</p>
 <p>Die blaue LED des ATmega 168PA-Moduls blinkt während des Sensordatenlesens von Carduino mit dem I2C-Kommunikationsprotokoll schnell und kontinuierlich.</p>
 <h2 id="resources"><em><strong>Ressourcen</strong></em><a class="headerlink" href="#resources" title="Permanentlink">¶</a></h2>

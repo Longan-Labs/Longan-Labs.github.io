@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="Buzzer Card (1012002) · Discontinued — Compare BUZ_CARD and BUZ_MCU modes and play tones with Carduino.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>Buzzer Card - Longan Docs</title>
-      
-    
+  <title>Buzzer Card (1012002) · Carduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1012002/">
+    <meta property="og:title" content="Buzzer Card (1012002) · Carduino">
+    <meta property="og:description" content="Buzzer Card (1012002) · Discontinued — Compare BUZ_CARD and BUZ_MCU modes and play tones with Carduino.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Buzzer Card (1012002) · Carduino">
+    <meta name="twitter:description" content="Buzzer Card (1012002) · Discontinued — Compare BUZ_CARD and BUZ_MCU modes and play tones with Carduino.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1012002", "name": "Buzzer Card"}, "description": "Buzzer Card (1012002) \u00b7 Discontinued \u2014 Compare BUZ_CARD and BUZ_MCU modes and play tones with Carduino.", "headline": "Buzzer Card (1012002) \u00b7 Carduino", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1012002/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#cards", "name": "Cards", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1012002/", "name": "Buzzer Card", "position": 3}]}}, "name": "Buzzer Card", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1012002/"}</script>
   
   
     
@@ -2297,6 +2310,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">Buzzer Card</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2310,7 +2342,7 @@
 <p>We offer small-batch production for orders of <strong>100 units or more</strong>. Email <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> for a quote.</p>
 </div>
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png" /></p>
+<p><img alt="Buzzer Card" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-front.png"/></p>
 <p>Buzzer card allows you to make sounds and music, or alerts when something interesting happens. The buzzer card works by making use of a single I/O pins on a Carduino.</p>
 <h2 id="specifications"><em><strong>Specifications</strong></em><a class="headerlink" href="#specifications" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2342,17 +2374,17 @@ GND: To be connected to the system ground (Front: pin #3, #27 / Back: pin #4, #2
 </ul>
 <h3 id="buz_card-mode"><em><strong>BUZ_CARD Mode</strong></em><a class="headerlink" href="#buz_card-mode" title="Permanent link">&para;</a></h3>
 <p>The BUZ_CARD mode allows you to control your Buzzer card with the Carduino pin 11 which is equivalent to the Arduino Leonardo digital pin 5. To enable this mode, slide the switch of the Buzzer card to the GAME BOARD  position. </p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/2ch-switch.png"/></p>
 <p>Following figure shows the BUZ_CARD mode in detail.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-card-mode.png"/></p>
 <p>When you slide the switch to the GAME BOARD position, the BUZ and BUZ_CARD will connect together. Also, BUZ_CARD connects with the Carduino pin 11 (Arduino Leonardo digital pin 5, this is also a PWM pin). When you write a sketch, initialize the digital pin 5 as an output.</p>
 <h3 id="buz_mcu-mode"><em><strong>BUZ_MCU Mode</strong></em><a class="headerlink" href="#buz_mcu-mode" title="Permanent link">&para;</a></h3>
 <p>BUZ_MCU mode connects the buzzer with the ATmega 168P (Arduino Mini digital pin 9) and allows you to program your Carduino to communicate the Buzzer card with I2C communication protocol. Slide the switch of the Buzzer card to the NORMAL position. </p>
 <p>Following figure shows the BUZ_MCU mode in detail.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buz-mcu-mode.png"/></p>
 <p>When you slide the switch to the NORMAL position, the BUZ and BUZ_MCU will connect together. Also, BUZ_MCU connects with the ATmega 168P (Arduino Mini digital pin 9, this is also a PWM pin).</p>
 <p>The I2C address of the Buzzer card which is 0x42 can be found on the back of the card.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png" /></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/buzzer-card-back.png"/></p>
 <h2 id="how-to-use"><em><strong>How to Use</strong></em><a class="headerlink" href="#how-to-use" title="Permanent link">&para;</a></h2>
 <p>The Buzzer card can be plugged into an edge connector slot of one of the following Longan boards.</p>
 <ul>
@@ -2398,11 +2430,11 @@ void loop(){
 <p>Connect the Type-C USB cable to the USB connector of the Carduino and connect the other end to your computer.</p>
 <p>Slide the switch on the Buzzer card to the GAME BOARD position.</p>
 <p>Next, tell the Arduino IDE to use the Carduino. To do this, click <strong>Tools &gt; Board &gt; Carduino 32U4</strong> under <strong>Longen AVR Boards</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png" /></p>
+<p><img alt="Buzzer Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-1.png"/></p>
 <p>After that, select the proper port in <strong>Tools &gt; Port &gt; (the Serial/COM port of your Carduino)</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png" /></p>
+<p><img alt="Buzzer Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-2.png"/></p>
 <p>Then upload the program by clicking <strong>Sketch &gt; Upload</strong>.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png" /></p>
+<p><img alt="Buzzer Card — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1012002/arduino-ide-3.png"/></p>
 <p>It will take some time to compile and upload the sketch into the Carduino. Once uploaded, the buzzer will play a beep-beep sound at 1000 Hz continually.</p>
 
 

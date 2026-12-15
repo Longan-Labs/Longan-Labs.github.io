@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="I2C CAN バスモジュール — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+        <meta name="description" content="I2C CAN バスモジュール (1030017) — I2C レジスター表を使って CAN フィルターを設定し、Arduino でフレームを送受信します。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>I2C CAN バスモジュール · 製品ガイド - Longan Docs</title>
-      
-    
+  <title>I2C CAN バスモジュール (1030017) · I2C レジスター - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,18 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/ja/1030017/">
+    <meta property="og:title" content="I2C CAN バスモジュール (1030017) · I2C レジスター">
+    <meta property="og:description" content="I2C CAN バスモジュール (1030017) — I2C レジスター表を使って CAN フィルターを設定し、Arduino でフレームを送受信します。">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="I2C CAN バスモジュール (1030017) · I2C レジスター">
+    <meta name="twitter:description" content="I2C CAN バスモジュール (1030017) — I2C レジスター表を使って CAN フィルターを設定し、Arduino でフレームを送受信します。">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030017", "name": "I2C CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb"}, "description": "I2C CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb (1030017) \u2014 I2C \u30ec\u30b8\u30b9\u30bf\u30fc\u8868\u3092\u4f7f\u3063\u3066 CAN \u30d5\u30a3\u30eb\u30bf\u30fc\u3092\u8a2d\u5b9a\u3057\u3001Arduino \u3067\u30d5\u30ec\u30fc\u30e0\u3092\u9001\u53d7\u4fe1\u3057\u307e\u3059\u3002", "headline": "I2C CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb (1030017) \u00b7 I2C \u30ec\u30b8\u30b9\u30bf\u30fc", "inLanguage": "ja", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/ja/1030017/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/", "name": "\u88fd\u54c1\u30ac\u30a4\u30c9", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/#can-bus", "name": "CAN \u30d0\u30b9", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/ja/1030017/", "name": "I2C CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb", "position": 3}]}}, "name": "I2C CAN \u30d0\u30b9\u30e2\u30b8\u30e5\u30fc\u30eb", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/ja/1030017/"}</script>
   
   
     
@@ -146,7 +156,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              I2C CAN バスモジュール · 製品ガイド
+              I2C CAN バスモジュール
             
           </span>
         </div>
@@ -2595,11 +2605,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="製品ガイド">
+      
+        
+          <a href="../">製品ガイド</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN バス</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">I2C CAN バスモジュール</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
       <a href="../../1030017/" data-lang-link="en">英語原文</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2610,7 +2639,7 @@
 
 <h2 id="introduction"><em><strong>製品概要</strong></em><a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
+<p><a href="https://www.longan-labs.cc/1030001.html"><img alt="シリアル CAN バスモジュール" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/CAN-4.jpg"/></a></p>
 <p><a href="https://www.longan-labs.cc/1030001.html">シリアル CAN バスモジュール</a>年前にリリースしたが、非常に実用的で使いやすい。現在、シリアルCANバスモジュールをわずかに改良し、特別なファームウェアを書き換えて、このI2C CANバスモジュールをリリースした。</p>
 <p>I2C CANバスモジュールはI2Cで通信を行います。このボードは小型かつ柔軟で、I2Cインターフェースを持つ任意のシステムに迅速に適用できます。</p>
 <p>I2C CANバスモジュールは高性能のMCP2515 CANバスコントローラおよびMCP2551 CANバストランスイバーをベースに構成されており、CANバス通信速度は最大1Mb/sまで可能です。</p>
@@ -2730,7 +2759,7 @@
 </div>
 <h2 id="partlist"><em><strong>部品一覧</strong></em><a class="headerlink" href="#partlist" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — 部品一覧" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/partlist.jpg"/></p>
 <h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
 <hr/>
 <ul>
@@ -2747,7 +2776,7 @@
 </ul>
 <h2 id="hardware-overview"><em><strong>ハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
+<p><img alt="I2C CAN バスモジュール — ハードウェア概要" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/hw.png"/></p>
 <ol>
 <li>4ピン2.0mmコンネクタ（SeeedstudioのGroveコンネクタと同様）</li>
 <li>電源および状態を示すLEDインジケータ<ul>
@@ -2765,8 +2794,8 @@
 </div>
 <h3 id="120-terminal-resistor">120端子抵抗<a class="headerlink" href="#120-terminal-resistor" title="パーマリンク">¶</a></h3>
 <p>120Ωの端子抵抗が必要な場合は、スoldering ironが必要です。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/solderpads.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>図にはシリアルCANバスモジュールが示されていますが、I2C CANバスモジュールにも適用可能です。</p>
@@ -3105,7 +3134,7 @@
 <hr/>
 <h3 id="120-terminal-resistor_1">120Ω 終端抵抗<a class="headerlink" href="#120-terminal-resistor_1" title="パーマリンク">¶</a></h3>
 <p>CANバスデバイスが2つしかないため、120Ωの抵抗が必要です。裏面にP1がありますので、P1にスolderをはめることで120Ωの抵抗を取得してください。以下に示します。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — CAN 終端抵抗" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/Longan_Site_Images/master/SerialCAN/120ohm.jpg"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>図にはシリアルCANバスモジュールが示されていますが、I2C CANバスモジュールにも適用可能です。</p>
@@ -3144,9 +3173,9 @@
 </tbody>
 </table>
 <p><a href="https://www.seeedstudio.com/Base-Shield-V2.html">ベースシールド</a>をSeeedStudioから購入した場合、接続は以下の通り簡単です。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — 配線" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection1.jpg"/></p>
 <p>ベースシールドがなければ、ダプントケーブルが必要で、SCL/SDAをArduinoのIOに接続します。ここではSCL/SDAをA5/A4に接続しています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — 配線" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection2.jpg"/></p>
 <h3 id="software">ソフトウェア<a class="headerlink" href="#software" title="パーマリンク">¶</a></h3>
 <p>ボード用にArduinoライブラリを提供しています。 </p>
 <p><a href="https://github.com/Longan-Labs/I2C_CAN_Arduino">Github</a>からダウンロードしてください。</p>
@@ -3161,7 +3190,7 @@
 <h3 id="test-the-board">ボードをテストします<a class="headerlink" href="#test-the-board" title="パーマリンク">¶</a></h3>
 <p>ここでは、ボードがCANバスとどのように動作するかを例として示します。 </p>
 <p>以下の接続方法です。ここでは<a href="https://www.longan-labs.cc/1040009.html">Longan Core 01</a>とI2C CANバスモジュールを受信側として、<a href="https://www.longan-labs.cc/1030008.html">CANBed V1</a>をCANバス送信側として使用しています。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg"/></p>
+<p><img alt="I2C CAN バスモジュール — 配線" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030017/connection3.jpg"/></p>
 <p>Longan Core 01に<a href="https://github.com/Longan-Labs/I2C_CAN_Arduino/blob/main/examples/recv/recv.ino">recv の例</a>をアップロードします。</p>
 <div class="highlight"><pre><span></span><code><span class="cm">/*  receive a frame from can bus</span>
 <span class="cm">    support@longan-labs.cc</span>
@@ -3256,7 +3285,7 @@
 <p>このモジュールを使って車両からのデータを取得できます。ここでは車両の速度を例に取ります。 </p>
 <p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
 <p>OBD コネクタを以下に示します。</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>4 本のピンを接続します。</p>
 <table>
 <thead>
@@ -3369,7 +3398,7 @@ PIDで他のデータを取得したい場合は、上記の例を参照し、�
 <p>ボード内にあるMCU（Atmega168PA）はArduino IDEでプログラムできます。</p>
 <p>まず、USBからシリアルボードが必要です。<a href="https://www.longan-labs.cc/1016006.html">書き込み用カード</a>のようなものが必要です。</p>
 <p>ここではプログラマーカードを例に取ります。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/canbus/serial_can_program.png"/></p>
 <div class="admonition note">
 <p class="admonition-title">注記</p>
 <p>図にはシリアルCANバスモジュールが示されていますが、このI2C CANバスモジュールにも適用可能です。</p>
@@ -3377,16 +3406,16 @@ PIDで他のデータを取得したい場合は、上記の例を参照し、�
 <p>次に、Arduino IDEをセットアップする必要があります。 </p>
 <p>Arduino IDE を起動します。</p>
 <p>以下のリンクを<strong>追加ボード</strong>マネージャーのURLオプションに<strong>Arduino IDEの好み</strong>（<strong>File &gt; Preferences</strong>）に貼り付ける。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/preferences.png"/></p>
 <p><a href="https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json">https://raw.githubusercontent.com/Longan-Labs/Longan-Board/master/package_longan_boards_index.json</a></p>
 <p>Longan AVRボードがパッケージに含まれているものは、Longan Card、Carduino 328、Carduino 32U4に対応しています。</p>
 <p>完了後、<strong>OK</strong>ボタンをクリックして新しい設定を保存する。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
+<p><img alt="I2C CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-5.png"/></p>
 <p><strong>Tools -&gt; Board</strong> メニューからボードマネージャー（Boards Manager）を開きます。</p>
 <p>タイプのドロップダウンメニューから<strong>すべて</strong>を選択し、上部の検索バーに<strong>longan</strong>を入力してください。入力中に<strong>Longan AVRのパッケージ</strong>が表示されます。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
+<p><img alt="I2C CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-7.png"/></p>
 <p><strong>Longan Labs による Longan AVR</strong>をクリックし、その後<strong>Install</strong>ボタンをクリックする。</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
+<p><img alt="I2C CAN バスモジュール — Arduino IDE の設定" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1013001/arduino-ide-setup-8.png"/></p>
 <p>インストール後、<strong>ボードマネージャー</strong>ウィンドウを閉じてください。</p>
 <p>その後、ボードリストに<em><strong>シリアル CAN バスモジュール</strong></em>が見つかります。</p>
 <h2 id="update-the-firmware"><em><strong>ファームウェアを更新</strong></em><a class="headerlink" href="#update-the-firmware" title="パーマリンク">¶</a></h2>

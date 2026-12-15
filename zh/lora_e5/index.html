@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="LoRa E5 — 查找开发板和模块的引脚定义、配置步骤与示例代码。">
+        <meta name="description" content="LoRa-E5 CAN FD · 已停产 — 使用 STM32CubeIDE 构建 LoRaWAN 示例，设置区域参数并查阅 CAN FD 寄存器。">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>LoRa E5 · 产品指南 - Longan Docs</title>
-      
-    
+  <title>LoRa-E5 CAN FD · LoRaWAN 配置 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/zh/lora_e5/">
+    <meta property="og:title" content="LoRa-E5 CAN FD · LoRaWAN 配置">
+    <meta property="og:description" content="LoRa-E5 CAN FD · 已停产 — 使用 STM32CubeIDE 构建 LoRaWAN 示例，设置区域参数并查阅 CAN FD 寄存器。">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LoRa-E5 CAN FD · LoRaWAN 配置">
+    <meta name="twitter:description" content="LoRa-E5 CAN FD · 已停产 — 使用 STM32CubeIDE 构建 LoRaWAN 示例，设置区域参数并查阅 CAN FD 寄存器。">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "name": "LoRa-E5 CAN FD"}, "description": "LoRa-E5 CAN FD \u00b7 \u5df2\u505c\u4ea7 \u2014 \u4f7f\u7528 STM32CubeIDE \u6784\u5efa LoRaWAN \u793a\u4f8b\uff0c\u8bbe\u7f6e\u533a\u57df\u53c2\u6570\u5e76\u67e5\u9605 CAN FD \u5bc4\u5b58\u5668\u3002", "headline": "LoRa-E5 CAN FD \u00b7 LoRaWAN \u914d\u7f6e", "image": "https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png", "inLanguage": "zh-Hans", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/zh/lora_e5/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/", "name": "\u4ea7\u54c1\u6307\u5357", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/#electronics", "name": "\u7535\u5b50\u6a21\u5757", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/zh/lora_e5/", "name": "LoRa-E5 CAN FD", "position": 3}]}}, "name": "LoRa-E5 CAN FD", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/zh/lora_e5/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              LoRa E5 · 产品指南
+              LoRa E5
             
           </span>
         </div>
@@ -2695,13 +2708,32 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="产品指南">
+      
+        
+          <a href="../">产品指南</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#electronics">电子模块</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">LoRa-E5 CAN FD</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       本页含机器翻译，接线和参数请核对英文原文。
       <a href="../../lora_e5/" data-lang-link="en">英文原文</a>
       
         <p>英文简介中灵敏度范围的一端为 -116.5 dBm，规格表写成 116.5 dBm。请根据模块数据手册核实符号。</p>
       
-    </aside>
+    </div>
   
   
                   
@@ -2715,7 +2747,7 @@
 <p>本产品已停止常规生产。我们保留这份指南，供现有用户查阅。</p>
 <p>可按需小批量生产，100 件起（含 100 件）。询价请发邮件至 <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>。</p>
 </div>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
+<p><img alt="LoRa-E5 CAN FD" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
 <p>LoRa-E5 CAN FD 开发板是一款紧凑型开发工具，可帮助您充分发挥 <a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-p-4745.html">LoRa-E5 STM32WLE5JC</a> 的强大性能，以及实现 CAN FD 和 RS485 通信。我们还提供了一个简易防水外壳和太阳能充电接口，您可以轻松地将传感器节点部署在户外。</p>
 <p>LoRa-E5 Dev 板块嵌入了 LoRa-E5 STM32WLE5JC 模块，支持全球频带上的 LoRaWAN 协议。它引导 LoRa-E5 的全 GPIOs 支持各种数据协议和接口，包括 RS-485,Grove,男/女头等。这将是一个完美的选择 快速测试和快速原型 你 LoRa IOT 项目。</p>
 <p>LoRa-E5 开发板搭载 LoRa-E5 STM32WLE5JC 模块。原文将其描述为首款集成 LoRa 射频和 MCU 的单芯片方案，其中 FCC 和 CE 认证说明针对模块。该方案采用 ARM Cortex-M4 内核和 Semtech SX126X LoRa 射频技术，支持全球多个频段的 LoRaWAN、LoRa 协议及 (G)FSK、BPSK、(G)MSK、LoRa 调制。</p>
@@ -2750,7 +2782,7 @@
 </ul>
 <h2 id="harware-overview"><strong>硬件概述</strong><a class="headerlink" href="#harware-overview" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
+<p><img alt="LoRa-E5 CAN FD — 硬件概览" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
 <p>1 - 2x9接头</p>
 <p>2 - SWD 接口</p>
 <p>3 - C 型 USB 闭塞器</p>
@@ -2871,7 +2903,7 @@
 <p><strong>步骤 3。</strong> 尝试发送"AT"，您将看到响应。</p>
 </li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
 <h4 id="12-basic-at-commands"><em><strong>1.2 基本 AT 命令</strong></em><a class="headerlink" href="#12-basic-at-commands" title="永久链接">¶</a></h4>
 <ul>
 <li>
@@ -2930,15 +2962,15 @@
 <ul>
 <li>步骤 1：登录 TTN 网站，上传 <a href="https://www.thethingsnetwork.org">https://www.thethingsnetwork.org</a> 并创建账户，然后进入“控制台”，首先点击“应用程序”</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
 <ul>
 <li>步骤 2: 添加应用程序</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
 <ul>
 <li>Step3: 复制 <code>APPLICATION EUIS</code> 并单击“注册设备”按钮，将设备添加到 TTN</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
 <ul>
 <li>
 <p>Step4: 发送 AT 命令 <code>AT+ID=DevEu</code>我获取您的设备 EUI, 发送 AT 命令 <code>AT+KEY=APPKEY,"11223344556677889900112233445566"</code> 设置 App 密钥，并发送 AT 命令 <code>AT+ID=AppEui,"APPLICATION EUIS you copy just now"</code> 设置 App EUI, 最终填充所有这些 EUIs 和 密钥到页面以注册您的设备
@@ -2949,7 +2981,7 @@ Rx: +KEY: APPKEY 11223344556677889900112233445566
 Tx: AT+ID=AppEui,"70B3D57ED003F06A"
 Rx: +ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
 </code></pre></div>
-<img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
+<img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
 </li>
 <li>
 <p>步骤 5：在 TTN 控制台注册您的 LoRaWAN 网关，请参考 <a href="https://wiki.seeedstudio.com/The-Things-Indoor-Gateway/#step-2-gateway-registration-on-ttn-console">The Things Indoor Gateway Wiki 页面：The Things Indoor Gateway 使用 SenseCAP 入门</a> 中的说明</p>
@@ -2986,7 +3018,7 @@ Rx: +JOIN: Start
 +JOIN: Done
 </code></pre></div>
 <p>如果在串口控制台中看到 <code>+JOIN: Network joined</code>，恭喜您，您的设备已成功连接到 TTN！您也可以在“概览”页面检查设备状态。</p>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
 <ul>
 <li>步骤 7: 输入以下 AT 命令以发送数据到 TTN</li>
 </ul>
@@ -3001,7 +3033,7 @@ Tx: AT+MSGHEX="00 11 22 33 44"
 Rx: +MSGHEX: Start
 +MSGHEX: Done
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
 <ul>
 <li>第8步：关于AT指令的更多信息，请参考<a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">LoRa-E5 AT 命令规格</a></li>
 </ul>
@@ -3130,7 +3162,7 @@ Rx: +MSGHEX: Start
 <p>点击 <code>Build Debug</code> 查看此示例，它应能正常运行且无任何错误。</p>
 </li>
 </ul>
-<p><img alt="build" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
+<p><img alt="build" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
 <h4 id="24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region">2.4 修改您的设备 EUI, 应用程序 EUI, 应用程序 KEY 和您的 LoRawan 区域<a class="headerlink" href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" title="永久链接">¶</a></h4>
 <ul>
 <li>请跟随 <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#13-connect-and-send-data-to-ttn">指南</a> 在此设置您的 TTN 应用程序，获取您的应用程序 EUI 并将其复制到宏定义 <code>LORAWAN_JOIN_EUI</code> in <code>LoRaWAN/App/se-identity.h</code> 例如，我的应用程序 EUI 是 <code>70 B3 D5 7E D0 03 F0 6A</code> :</li>
@@ -3157,7 +3189,7 @@ Rx: +MSGHEX: Start
 <span class="cm"> */</span>
 <span class="cp">#define LORAWAN_NWK_KEY                                    2B,7E,15,16,28,AE,D2,A6,AB,F7,15,88,09,CF,4F,3C</span>
 </code></pre></div>
-<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" src="../images/recovered/lora_e5-key.png"/></p>
+<p><img alt="LoRa-E5, STM32CubeWL 1.0.0, se-identity.h" loading="lazy" src="../images/recovered/lora_e5-key.png"/></p>
 <ul>
 <li>默认的LoRaWAN区域为<code>EU868</code>，您可以通过设置宏定义<code>ACTIVE_REGION</code>在<code>LoRaWAN/App/lora_app.h</code>中进行修改</li>
 </ul>
@@ -3167,19 +3199,19 @@ Rx: +MSGHEX: Start
 <span class="cm">/* Available: LORAMAC_REGION_AS923, LORAMAC_REGION_AU915, LORAMAC_REGION_EU868, LORAMAC_REGION_KR920, LORAMAC_REGION_IN865, LORAMAC_REGION_US915, LORAMAC_REGION_RU864 */</span>
 <span class="cp">#define ACTIVE_REGION                               LORAMAC_REGION_EU868</span>
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
 <ul>
 <li>修改完成后，请 <strong>重建示例</strong> 并将程序烧录到您的 LoRa-E5。打开 <code>STM32CubeProgrammer</code>，将 ST-LINK 连接到您的 PC，按住设备的 <code>RESET Button</code>，然后点击 <code>Connect</code> 并释放 <code>RESET Button</code>：</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
 <ul>
 <li>请确保读出保护功能为 <code>AA</code>，如果显示为 <code>BB</code>，请选择 <code>AA</code> 并点击 <code>Apply</code>：</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
 <ul>
 <li>现在，请进入 <code>Erasing &amp; Programming</code> 页面，选择您的 hex 文件路径（我的路径是 <code>E:\en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node\STM32CubeIDE\LoRaWAN_End_Node_Debug.hex</code>），按照下图所示选择编程选项，然后点击 <code>Start Programming</code>！编程完成后，</li>
 </ul>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
 <h4 id="25-connect-to-ttn">2.5 连接到TTN<a class="headerlink" href="#25-connect-to-ttn" title="永久链接">¶</a></h4>
 <ul>
 <li>如果您的 LoRaWAN 网关和 TTN 已配置好，LoRa-E5 在复位后将成功加入！每 30 秒会向 TTN 发送一次确认的 LoRaWAN 包。如果加入成功，串口将输出以下日志：</li>
@@ -3219,7 +3251,7 @@ MW_RADIO_VERSION:   V0.6.1
 
 ###### ========== MCPS-Confirm =============
 </code></pre></div>
-<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
+<p><img alt="" loading="lazy" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
 <ul>
 <li>太棒了！您已经成功将LoRa-E5连接到LoRaWAN网络！期待看到您开发出一些精彩的LoRaWAN终端应用！</li>
 </ul>
@@ -3237,7 +3269,7 @@ MW_RADIO_VERSION:   V0.6.1
 <li>Grove 3.3V 输出</li>
 </ul>
 <p>如下所示的原理图，</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
+<p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
 <ul>
 <li>要为CAN/485接口开启3.3V电源，请将PA9设置为高电平</li>
 <li>要为Grove接口开启3.3V电源，请将PB10设置为高电平</li>
@@ -3501,7 +3533,7 @@ MW_RADIO_VERSION:   V0.6.1
 <h2 id="tech-support"><em><strong>技术支持</strong></em><a class="headerlink" href="#tech-support" title="永久链接">¶</a></h2>
 <hr/>
 <p>请将任何技术问题提交至我们的 <a href="http://forum.seeedstudio.com/">论坛</a>。</p>
-<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
+<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img loading="lazy" src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
 
 
 

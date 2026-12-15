@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="RTC-Karte — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+        <meta name="description" content="RTC-Karte (1011012) · Eingestellt — I2C-Adresse, Batterietyp und Beispiel für die DS1307-Uhr nachschlagen.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>RTC-Karte · Produkthandbücher - Longan Docs</title>
-      
-    
+  <title>RTC-Karte (1011012) · DS1307 - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/de/1011012/">
+    <meta property="og:title" content="RTC-Karte (1011012) · DS1307">
+    <meta property="og:description" content="RTC-Karte (1011012) · Eingestellt — I2C-Adresse, Batterietyp und Beispiel für die DS1307-Uhr nachschlagen.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RTC-Karte (1011012) · DS1307">
+    <meta name="twitter:description" content="RTC-Karte (1011012) · Eingestellt — I2C-Adresse, Batterietyp und Beispiel für die DS1307-Uhr nachschlagen.">
+    
+      <meta property="og:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/1011012-1.jpg">
+      <meta name="twitter:image" content="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/1011012-1.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1011012", "name": "RTC-Karte"}, "description": "RTC-Karte (1011012) \u00b7 Eingestellt \u2014 I2C-Adresse, Batterietyp und Beispiel f\u00fcr die DS1307-Uhr nachschlagen.", "headline": "RTC-Karte (1011012) \u00b7 DS1307", "image": "https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/1011012-1.jpg", "inLanguage": "de", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/de/1011012/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/", "name": "Produkthandb\u00fccher", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/#cards", "name": "Cards-Serie", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/de/1011012/", "name": "RTC-Karte", "position": 3}]}}, "name": "RTC-Karte", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/de/1011012/"}</script>
   
   
     
@@ -146,7 +159,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              RTC-Karte · Produkthandbücher
+              RTC-Karte
             
           </span>
         </div>
@@ -2185,11 +2198,30 @@
               <article class="md-content__inner md-typeset">
                 
   
-    <aside class="ll-translation">
+    <nav class="ll-crumbs" aria-label="Produkthandbücher">
+      
+        
+          <a href="../">Produkthandbücher</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#cards">Cards-Serie</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">RTC-Karte</span>
+        
+      
+    </nav>
+  
+  
+    <div class="ll-translation" data-nosnippet>
       Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
       <a href="../../1011012/" data-lang-link="en">Englisches Original</a>
       
-    </aside>
+    </div>
   
   
                   
@@ -2204,7 +2236,7 @@
 <p>Kleinserien sind ab 100 Stück möglich. Angebote erhalten Sie unter <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
 </div>
 <h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/1011012-1.jpg"/></p>
+<p><img alt="RTC-Karte" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/1011012-1.jpg"/></p>
 <p>Die Longan RTC Karte basiert auf dem DS1307 Chip, der das I2C Protokoll unterstützt. Die Karte benötigt eine Lithium-Batterie (CR1225), um eine lange Zeit kontinuierlich zu arbeiten.</p>
 <p>Die Uhr liefert folgende Parameter:</p>
 <ul>
@@ -2232,7 +2264,7 @@
 </ul>
 <h2 id="i2c-address"><em><strong>I2C-Adresse</strong></em><a class="headerlink" href="#i2c-address" title="Permanentlink">¶</a></h2>
 <p>Die voreingestellte I2C-Adresse 0x0C steht auf der Rückseite der Karte. Sie können sie über die Firmware der Karte ändern. Wie Sie die I2C-Adresse ändern, erfahren Sie im Wiki.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/i2c-address.png"/></p>
+<p><img alt="RTC-Karte — I2C-Adresse" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1011012/i2c-address.png"/></p>
 <h2 id="pins"><em><strong>Pins</strong></em><a class="headerlink" href="#pins" title="Permanentlink">¶</a></h2>
 <p>Der Platinenstecker hat 30 vergoldete Kontakte, 15 auf jeder Seite.</p>
 <p>Auf der Vorderseite (RTC card) zeigt der weiße Pfeil auf Pin #1. Die Kontakte 1, 15 und 29 sind beschriftet. Zählen Sie ab 1 von rechts nach links in ungeraden Zahlen. Das Original nennt als Beispiele 1, 3, 7, 9, 11, 15, 17, 19, 21, 23, 27, 29.</p>

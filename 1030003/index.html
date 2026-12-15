@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Hardware guides, pinouts, code examples and schematics for Longan Labs products.">
+        <meta name="description" content="OBD-II CAN Bus GPS Dev Kit (1030003) — Review the GPS kit pinout and Arduino IDE setup before running the OBD-II example.">
       
       
         <meta name="author" content="Stephen Lo">
@@ -26,10 +26,8 @@
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
-      
-        <title>OBD-II CAN Bus GPS Dev Kit - Longan Docs</title>
-      
-    
+  <title>OBD-II CAN Bus GPS Dev Kit (1030003) · Arduino - Longan Docs</title>
+
     
       <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
@@ -71,6 +69,21 @@
 
     
     
+  
+  
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Longan Docs">
+    <meta property="og:url" content="https://docs.longan-labs.cc/1030003/">
+    <meta property="og:title" content="OBD-II CAN Bus GPS Dev Kit (1030003) · Arduino">
+    <meta property="og:description" content="OBD-II CAN Bus GPS Dev Kit (1030003) — Review the GPS kit pinout and Arduino IDE setup before running the OBD-II example.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OBD-II CAN Bus GPS Dev Kit (1030003) · Arduino">
+    <meta name="twitter:description" content="OBD-II CAN Bus GPS Dev Kit (1030003) — Review the GPS kit pinout and Arduino IDE setup before running the OBD-II example.">
+    
+      <meta property="og:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+      <meta name="twitter:image" content="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "about": {"@type": "Thing", "identifier": "1030003", "name": "OBD-II CAN Bus GPS Dev Kit"}, "description": "OBD-II CAN Bus GPS Dev Kit (1030003) \u2014 Review the GPS kit pinout and Arduino IDE setup before running the OBD-II example.", "headline": "OBD-II CAN Bus GPS Dev Kit (1030003) \u00b7 Arduino", "image": "https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://docs.longan-labs.cc/1030003/", "@type": "WebPage", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://docs.longan-labs.cc/", "name": "Product guides", "position": 1}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/#can-bus", "name": "CAN bus", "position": 2}, {"@type": "ListItem", "item": "https://docs.longan-labs.cc/1030003/", "name": "OBD-II CAN Bus GPS Dev Kit", "position": 3}]}}, "name": "OBD-II CAN Bus GPS Dev Kit", "publisher": {"@type": "Organization", "name": "Longan Labs", "url": "https://longan-labs.cc/"}, "url": "https://docs.longan-labs.cc/1030003/"}</script>
   
   
     
@@ -2429,6 +2442,25 @@
               <article class="md-content__inner md-typeset">
                 
   
+    <nav class="ll-crumbs" aria-label="Product guides">
+      
+        
+          <a href="../">Product guides</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <a href="../#can-bus">CAN bus</a>
+          <span aria-hidden="true">›</span>
+        
+      
+        
+          <span aria-current="page">OBD-II CAN Bus GPS Dev Kit</span>
+        
+      
+    </nav>
+  
+  
   
                   
 
@@ -2438,7 +2470,7 @@
 
 <h2 id="introduction"><em><strong>Introduction</strong></em><a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <hr />
-<p><a href=""><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg" /></a></p>
+<p><a href=""><img alt="OBD-II CAN Bus GPS Dev Kit" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
 <p>The OBD Ⅱ Slaver allows you to hack your vehicle with the integrated OBD port and output all the data via serial interface. It supports the CAN bus protocol, integrates micro SD card slot. On top of that, with the help of a build-in Atmega32U4 (RP2040 for V2), it's compatible with arduino. Which means you can code it like a ardunio, then just plug it into your car's OBD port, you will get the output data via the Type C USB port or you can store all the data into your micro-SD card (TF card), easy-peasy.</p>
 <p>This Serial CAN Bus module is based on <strong>MCP2551</strong> and <strong>MCP2515</strong>, which can provide can baud rate from <strong>5kb/s</strong> to <strong>1Mb/s</strong>. </p>
 <p>One more thing, we integrate the GPS module, you can even track your car with this fantastic little module. It is obviously that you will love it, happy hacking！</p>
@@ -2624,10 +2656,10 @@
 <li>Plastic Case x 1</li>
 <li>Screw Driver x 1</li>
 </ul>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
 <h3 id="pin-out">Pin out<a class="headerlink" href="#pin-out" title="Permanent link">&para;</a></h3>
 <p><em><strong>Base Board</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
 <p><strong>1.OBD-II Connector:</strong> </p>
 <p>On-board diagnostics (OBD) is an automotive term referring to a vehicle's self-diagnostic and reporting capability. OBD-II is an improvement over OBD-I in both capability and standardization. The OBD-II standard specifies the type of diagnostic connector and its pinout.</p>
 <p><strong>2.Reset Button:</strong></p>
@@ -2657,15 +2689,15 @@ interfaces with microcontrollers (MCUs) via an industry standard Serial Peripher
 <p><strong>C.TF Card slot</strong></p>
 <p><strong>D.120Ω resister</strong></p>
 <p>ISO 11898 requires a cable with a nominal impedance of 120 Ω; therefore, you should use 120 Ω resistors for termination. If you place multiple devices along the cable, only the devices on the ends of the cable need termination resistors. Figure 1 shows an example of how to terminate a high-speed network.</p>
-<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif" /></p>
+<p style="text-align:center"><img alt="OBD-II CAN Bus GPS Dev Kit — CAN termination" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
 
 <p>So if you use this slaver on the end of the CAN bus, you need to solder a 120Ω resister between the two pad, if not just leave them alone. For more detail about the CAN bus protocol, please refer to the
 <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
 <p><strong>E.ICSP pads for burning bootloader</strong></p>
 <p><em><strong>GPS Board</strong></em></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
 <p><strong>1.GPS Antenna</strong></p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
 <p><strong>2.2x8Pin header</strong></p>
 <p><strong>3. GPS module</strong></p>
 <p><strong>4. External Antenna Port</strong></p>
@@ -2712,7 +2744,7 @@ interfaces with microcontrollers (MCUs) via an industry standard Serial Peripher
 <p>Once done, click OK button to save the new preference settings.</p>
 <p>Now open the Boards Manager by navigating to the <strong>Tools -&gt; Board</strong> menu.</p>
 <p>Select All from the Type drop-down menu. Then type longan in the top search bar. While typing, you will see the Longan RP2040 Boards package.</p>
-<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png" /></p>
+<p><img alt="OBD-II CAN Bus GPS Dev Kit — Arduino IDE setup" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
 <p>Click on the Longan RP2040 Boards by Longan Labs and then click on Install button.</p>
 <p>Once installed, close the Boards Manager window.</p>
 <h2 id="assembly-and-hardware-connection"><em><strong>Assembly and Hardware Connection</strong></em><a class="headerlink" href="#assembly-and-hardware-connection" title="Permanent link">&para;</a></h2>
@@ -2721,13 +2753,13 @@ interfaces with microcontrollers (MCUs) via an industry standard Serial Peripher
 <p>It is assembled when you get the development board. If you disassemble it, you can reassemble it by following the steps.</p>
 <p><em>Step 1.</em><br />
 Please check each part.</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
 <p><em>Step 2.</em><br />
 Mount the base board to the bottom housing.</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
 <p><em>Step 3.</em><br />
 Insert the GPS board on the baseboard.</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
 <div class="admonition attention">
 <p class="admonition-title">Attention</p>
 <div class="codehilite"><pre><span></span><code>When inserting the GPS board, be careful to align the white triangles of the GPS and Base boards.
@@ -2736,12 +2768,12 @@ Insert the GPS board on the baseboard.</p>
 </div>
 <p><em>Step 4.</em><br />
 Close the top cover and fix it with screws.</p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
 <h2 id="get-data-from-a-vehicle"><em><strong>Get data from a Vehicle</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="Permanent link">&para;</a></h2>
 <p>We can use this kit to get data from a vehicle, we take the vehicle speed for an example here. </p>
 <p>You can use our products to read data from cars. Here we provide a simple example by which you can read the speed and revs from a car. This is the <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-based PIDs protocol</a>. Regarding the deeper technology of OBD, we can't provide support at present. You may need to have some understanding of the car's protocol. After all, we are more of a hardware supplier.</p>
 <p>The interface of OBD is as follows,</p>
-<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png" /></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" loading="lazy" src="../images/obdkit/obd_wire.png"/></p>
 <p>Upload the following code to the development board, then open the serial monitor, you get the speed from the car now.</p>
 <p><div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp_can.h"</span>
@@ -2875,7 +2907,7 @@ If you want to get other data by PIDs, you can refer to the above example, and r
 <span class="c1">// END FILE</span>
 </code></pre></div>
 <p>The open your serial monitor, </p>
-<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg" /></p>
+<p><img alt="" loading="lazy" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
 <h2 id="can-bus-usage">CAN BUS Usage<a class="headerlink" href="#can-bus-usage" title="Permanent link">&para;</a></h2>
 <hr />
 <h3 id="arduino-code"><em><strong>Arduino Code</strong></em><a class="headerlink" href="#arduino-code" title="Permanent link">&para;</a></h3>
