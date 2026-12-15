@@ -1,0 +1,2970 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="OBD-II-CAN-Bus-Entwicklungskit mit GPS — Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+      
+      
+        <meta name="author" content="Stephen Lo">
+      
+      
+        <link rel="canonical" href="https://docs.longan-labs.cc/de/1030003/">
+      
+      
+        <link rel="prev" href="../1030002/">
+      
+      
+        <link rel="next" href="../1030012/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>OBD-II-CAN-Bus-Entwicklungskit mit GPS · Produkthandbücher - Longan Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/longan.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","UA-101995557-1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","UA-101995557-1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=UA-101995557-1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+      <link rel="alternate" hreflang="en" href="https://docs.longan-labs.cc/1030003/">
+    
+      <link rel="alternate" hreflang="zh-Hans" href="https://docs.longan-labs.cc/zh/1030003/">
+    
+      <link rel="alternate" hreflang="fr" href="https://docs.longan-labs.cc/fr/1030003/">
+    
+      <link rel="alternate" hreflang="de" href="https://docs.longan-labs.cc/de/1030003/">
+    
+      <link rel="alternate" hreflang="es" href="https://docs.longan-labs.cc/es/1030003/">
+    
+      <link rel="alternate" hreflang="it" href="https://docs.longan-labs.cc/it/1030003/">
+    
+      <link rel="alternate" hreflang="ja" href="https://docs.longan-labs.cc/ja/1030003/">
+    
+    <link rel="alternate" hreflang="x-default" href="https://docs.longan-labs.cc/1030003/">
+    <script src="../javascripts/language.js" data-lang="de"
+            data-pages='{"de": {"canonical": "https://docs.longan-labs.cc/de/1030003/", "href": "./", "name": "Deutsch", "tag": "de"}, "en": {"canonical": "https://docs.longan-labs.cc/1030003/", "href": "../../1030003/", "name": "English", "tag": "en"}, "es": {"canonical": "https://docs.longan-labs.cc/es/1030003/", "href": "../../es/1030003/", "name": "Espa\u00f1ol", "tag": "es"}, "fr": {"canonical": "https://docs.longan-labs.cc/fr/1030003/", "href": "../../fr/1030003/", "name": "Fran\u00e7ais", "tag": "fr"}, "it": {"canonical": "https://docs.longan-labs.cc/it/1030003/", "href": "../../it/1030003/", "name": "Italiano", "tag": "it"}, "ja": {"canonical": "https://docs.longan-labs.cc/ja/1030003/", "href": "../../ja/1030003/", "name": "\u65e5\u672c\u8a9e", "tag": "ja"}, "zh": {"canonical": "https://docs.longan-labs.cc/zh/1030003/", "href": "../../zh/1030003/", "name": "\u7b80\u4f53\u4e2d\u6587", "tag": "zh-Hans"}}'></script>
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#introduction" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href=".." title="Longan Docs" class="md-header__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Longan Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              OBD-II-CAN-Bus-Entwicklungskit mit GPS · Produkthandbücher
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      
+  <details class="ll-languages">
+    <summary aria-label="Sprache wechseln">
+      <span class="md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      DE
+    </summary>
+    <div>
+      
+        <a href="../../1030003/" data-lang-link="en" lang="en"
+           >English</a>
+      
+        <a href="../../zh/1030003/" data-lang-link="zh" lang="zh-Hans"
+           >简体中文</a>
+      
+        <a href="../../fr/1030003/" data-lang-link="fr" lang="fr"
+           >Français</a>
+      
+        <a href="./" data-lang-link="de" lang="de"
+           aria-current="page">Deutsch</a>
+      
+        <a href="../../es/1030003/" data-lang-link="es" lang="es"
+           >Español</a>
+      
+        <a href="../../it/1030003/" data-lang-link="it" lang="it"
+           >Italiano</a>
+      
+        <a href="../../ja/1030003/" data-lang-link="ja" lang="ja"
+           >日本語</a>
+      
+    </div>
+  </details>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Longan Docs" class="md-nav__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Longan Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Produkthandbücher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN-Bus
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CAN-Bus
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles CAN-Bus-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../114992978/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles CAN-FD-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I2C-CAN-Bus-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed V1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed RP2040
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed Dual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-CAN-Bus-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-CAN-Bus-Entwicklungskit mit GPS
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-CAN-Bus-Entwicklungskit mit GPS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einführung
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Einführung">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#version-track" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versionstracking:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-bus-products-list-of-longan-labs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN-Bus-Produkte von Longan Labs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Merkmale
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technische Daten
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardwareübersicht
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hardwareübersicht">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teileliste
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pin-out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pinbelegung
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arduino-ide-setup-for-v2-rp2040-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino IDE Setup für V2 (RP2040 Version)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copy-and-paste-the-link-below-into-the-additional-boards-manager-urls-option-in-the-arduino-ide-preferences-file-preferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kopieren und einfügen des folgenden Links in die Option „Additional Boards Manager URLs“ im Arduino-IDE-Präferenzen-Menu (File > Preferences).
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-and-hardware-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Montage und Hardwareverbindung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-data-from-a-vehicle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fahrzeugdaten auslesen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gps-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GPS-Nutzung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-bus-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN-Bus-Nutzung
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CAN-Bus-Nutzung">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arduino-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino-Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-get-data-from-the-car" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fahrzeugdaten auslesen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referenzen
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD Shield
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-RF-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN Bus Shield
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed mit Gehäuse (ATmega32U4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elektronik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Elektronik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lora_e5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../can_esp32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wio ESP32 CAN-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IRduino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight-Relais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040004/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tastatur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHT20 Temperatur- und Feuchtesensor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPS/BDS-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shield für AAA-Batterien
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Longan Core 01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet mit CAN FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles Funkmodul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards-Serie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cards-Serie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cards-system-summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick über das Cards-System
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AAA-Batteriekarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 32U4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spielplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Temperatursensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Summerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lichtsensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Erweiterungsplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sensor-Anzeigeplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BME280-Karte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1014001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OLED-Anzeigekarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drehwinkelkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programmierkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 328
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011027/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tasterkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011029/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IR-Empfängerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schallsensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIR-Sensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RTC-Karte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9-Achsen-Sensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motortreiberkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relaiskarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011032/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linienfolgerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lizenz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Einführung
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Einführung">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#version-track" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Versionstracking:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-bus-products-list-of-longan-labs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN-Bus-Produkte von Longan Labs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Merkmale
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technische Daten
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardwareübersicht
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hardwareübersicht">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teileliste
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pin-out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pinbelegung
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arduino-ide-setup-for-v2-rp2040-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino IDE Setup für V2 (RP2040 Version)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copy-and-paste-the-link-below-into-the-additional-boards-manager-urls-option-in-the-arduino-ide-preferences-file-preferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kopieren und einfügen des folgenden Links in die Option „Additional Boards Manager URLs“ im Arduino-IDE-Präferenzen-Menu (File > Preferences).
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-and-hardware-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Montage und Hardwareverbindung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-data-from-a-vehicle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fahrzeugdaten auslesen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gps-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GPS-Nutzung
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-bus-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN-Bus-Nutzung
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CAN-Bus-Nutzung">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arduino-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino-Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-get-data-from-the-car" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fahrzeugdaten auslesen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referenzen
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    <aside class="ll-translation">
+      Maschinelle Übersetzung. Prüfen Sie Anschlussbelegung und technische Daten im englischen Original.
+      <a href="../../1030003/" data-lang-link="en">Englisches Original</a>
+      
+    </aside>
+  
+  
+                  
+
+
+
+  <h1>OBD-II-CAN-Bus-Entwicklungskit mit GPS</h1>
+
+<h2 id="introduction"><em><strong>Einführung</strong></em><a class="headerlink" href="#introduction" title="Permanentlink">¶</a></h2>
+<hr/>
+<p><a href=""><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></a></p>
+<p>Der OBD Ⅱ Slaver ermöglicht es, Ihr Fahrzeug zu hacken, indem Sie den integrierten OBD-Anschluss nutzen und alle Daten über die serielle Schnittstelle ausgeben. Er unterstützt das CAN-Bus-Protokoll, verfügt über einen Micro SD-Kartensteckplatz. Zusätzlich ist der integrierte Atmega32U4 (RP2040 für Version V2) mit Arduino kompatibel. Damit können Sie ihn wie ein Arduino programmieren, und sobald Sie ihn an den OBD-Anschluss Ihres Autos anschließen, erhalten Sie die Ausgabedaten über den USB-C-Anschluss oder speichern Sie alle Daten auf Ihre Micro-SD-Karte (TF-Karte), einfach und klar.</p>
+<p>Dieser Serial-CAN-Bus-Modul basiert auf <strong>MCP2551</strong> und <strong>MCP2515</strong>, wobei die CAN-Baudrate von <strong>5kb/s</strong> bis <strong>1Mb/s</strong> betragen kann.</p>
+<p>Noch eine Sache, wir integrieren das GPS-Modul, Sie können sogar Ihr Auto mit diesem fantastischen kleinen Modul verfolgen. Es ist offensichtlich, dass Sie es lieben werden, Happy Hacking!</p>
+<h3 id="version-track">Versionstracking:<a class="headerlink" href="#version-track" title="Permanentlink">¶</a></h3>
+<ul>
+<li>V1.0 - Originalversion, Atmega32U4 MCU.</li>
+<li>V2.0 - MCU auf RP2040 ändern</li>
+</ul>
+<h2 id="can-bus-products-list-of-longan-labs"><em><strong>CAN-Bus-Produkte von Longan Labs</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="Permanentlink">¶</a></h2>
+<hr/>
+<p><a href="https://www.longan-labs.cc/blog/post/can-bus-product-summary/"><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN_BUS_PRODUCT.png"/></a></p>
+<p>Die folgende Übersicht hilft Ihnen bei der Auswahl eines passenden CAN-Bus-Produkts.</p>
+<table>
+<thead>
+<tr>
+<th>Produktname</th>
+<th>LINK</th>
+<th>Preis</th>
+<th>MCU</th>
+<th>CHIP</th>
+<th>Protokoll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Serielles CAN-Bus-Modul</td>
+<td><a href="https://www.longan-labs.cc/1030001.html">LINK</a></td>
+<td>$19.9</td>
+<td>ATMEGA168PA</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>I2C-CAN-Bus-Modul</td>
+<td><a href="https://www.longan-labs.cc/1030017.html">LINK</a></td>
+<td>$19.9</td>
+<td>ATMEGA168PA</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>OBD-II Serial CAN Bus Dev Kit</td>
+<td><a href="https://www.longan-labs.cc/1030002.html">LINK</a></td>
+<td>$20.9</td>
+<td>ATMEGA168PA</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>OBD-II-CAN-Bus-Entwicklungskit mit GPS</td>
+<td><a href="https://www.longan-labs.cc/1030003.html">LINK</a></td>
+<td>$29.9</td>
+<td>ATMEGA32U4 (RP2040 bei V2)</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>OBD-II CAN Bus Basic Dev Kit</td>
+<td><a href="https://www.longan-labs.cc/1030007.html">LINK</a></td>
+<td>$24.9</td>
+<td>ATMEGA32U4 (RP2040 bei V2)</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>CAN-FD Shield</td>
+<td><a href="https://www.longan-labs.cc/1030012.html">LINK</a></td>
+<td>$19.9</td>
+<td>Ohne MCU</td>
+<td>MCP2517FD</td>
+<td>CAN-FD</td>
+</tr>
+<tr>
+<td>CAN Bus Shield</td>
+<td><a href="https://www.longan-labs.cc/1030016.html">LINK</a></td>
+<td>$9.9</td>
+<td>Ohne MCU</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>CANBed</td>
+<td><a href="https://www.longan-labs.cc/1030008.html">LINK</a></td>
+<td>$24.9</td>
+<td>ATMEGA32U4</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+<tr>
+<td>CANBed-FD</td>
+<td><a href="https://www.longan-labs.cc/1030009.html">LINK</a></td>
+<td>$29.9</td>
+<td>ATMEGA32U4</td>
+<td>MCP2517FD</td>
+<td>CAN-FD</td>
+</tr>
+<tr>
+<td>CANBed M4</td>
+<td><a href="https://www.longan-labs.cc/1030013.html">LINK</a></td>
+<td>$49.9</td>
+<td>ATSAME51</td>
+<td>-</td>
+<td>CAN-FD</td>
+</tr>
+<tr>
+<td>OBD-II-RF-Entwicklungskit</td>
+<td><a href="https://www.longan-labs.cc/1030015.html">LINK</a></td>
+<td>$19.9</td>
+<td>ATmega168PA</td>
+<td>MCP2515</td>
+<td>CAN2.0</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Hinweis</p>
+<p>Die Preise in der Tabelle können veraltet sein. Den aktuellen Preis finden Sie auf der Produktseite.</p>
+</div>
+<h2 id="features"><strong>Merkmale</strong><a class="headerlink" href="#features" title="Permanentlink">¶</a></h2>
+<hr/>
+<ul>
+<li>ODB Ⅱ-Anschluss</li>
+<li>UART-Communication mit CAN-Bus</li>
+<li>Build-in Atmega32U4 (RP2040 für V2)</li>
+<li>Integriertes GPS-Modul</li>
+<li>Integrierte Micro-SD-Karte (TF)</li>
+<li>AT-Befehlsunterstützung</li>
+<li>UART mit bis zu 115200 Baud (Standard 9600)</li>
+<li>Baudrate des CAN-Bus bis 1Mb/s</li>
+<li>TX- und RX-LED-Anzeige</li>
+<li>Einfache Arduino-Bibliothek</li>
+</ul>
+<h2 id="specifications"><strong>Technische Daten</strong><a class="headerlink" href="#specifications" title="Permanentlink">¶</a></h2>
+<hr/>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Wert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCU</td>
+<td>Atmega32U4<br/>(mit Arduino-Leonardo-Bootloader) / RP2040 für V2</td>
+</tr>
+<tr>
+<td>Taktfrequenz</td>
+<td>16MHz</td>
+</tr>
+<tr>
+<td>Flash-Speicher</td>
+<td>32KB</td>
+</tr>
+<tr>
+<td>SRAM</td>
+<td>2.5KB</td>
+</tr>
+<tr>
+<td>EERROM</td>
+<td>1KB</td>
+</tr>
+<tr>
+<td>Betriebsspannung</td>
+<td>5V</td>
+</tr>
+<tr>
+<td>Eingangsinterface</td>
+<td>OBD-II</td>
+</tr>
+<tr>
+<td>Ausgangsinterface</td>
+<td>USB Typ C</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hardware-overview"><em><strong>Hardwareübersicht</strong></em><a class="headerlink" href="#hardware-overview" title="Permanentlink">¶</a></h2>
+<hr/>
+<h3 id="part-list">Teileliste<a class="headerlink" href="#part-list" title="Permanentlink">¶</a></h3>
+<ul>
+<li>OBD-II Slaver Grundplatine × 1</li>
+<li>GPS-Platine x 1</li>
+<li>Kunststoffgehäuse x 1</li>
+<li>Schraubendreher x 1</li>
+</ul>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-6.jpg"/></p>
+<h3 id="pin-out">Pinbelegung<a class="headerlink" href="#pin-out" title="Permanentlink">¶</a></h3>
+<p><em><strong>Grundplatine</strong></em></p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/allpin.png"/></p>
+<p><strong>1. OBD-II-Anschluss:</strong> </p>
+<p>On-Board-Diagnose (OBD) ist ein automobiler Begriff, der die selbstdiagnostische und berichtende Fähigkeit eines Fahrzeugs beschreibt. OBD-II ist im Vergleich zu OBD-I in Bezug auf Funktionalität und Standardisierung verbessert. Das OBD-II-Standard spezifiziert den Typ des Diagnoseanschlusses und seine Pinbelegung.</p>
+<p><strong>2.Reset-Taste:</strong></p>
+<p>Setzen Sie das On-Board-Atmega-Chip zurück, beachten Sie, dass die Taste in der neuesten Version entfernt wurde.</p>
+<p><strong>3.78L05:</strong></p>
+<p>Bieten Sie eine stabile 5V für das gesamte System.</p>
+<p><strong>4.Atmega32U4: (RP2040 für V2)</strong></p>
+<p>Der Master des gesamten Moduls, hauptsächlich zur Speicherung von Daten auf der TF-Karte oder zum Übertragen von Daten an das Computer über das Type-C-Kabel verwendet. Außerdem ist das Modul Arduino-kompatibel und kann daher zur Umsetzung einfacher Steuerungen verwendet werden, beispielsweise zum Aktivieren eines Piezotons, wenn die Geschwindigkeit einen bestimmten Wert überschreitet.</p>
+<p><strong>5.MCP2515:</strong></p>
+<p>Der MCP2515 von Microchip Technology ist ein eigenständiger Controller Area Network (CAN)-Controller, der die CAN-Spezifikation, Version 2.0B, umsetzt. Er kann sowohl Standard- als auch erweiterte Daten- und Remote-Frames senden und empfangen. Der MCP2515 verfügt über zwei Akzeptanzmasks und sechs Akzeptanzfilter, die unerwünschte Nachrichten filtern und so den Aufwand der Host-MCU reduzieren. Der MCP2515 kommuniziert über einen industriestandardspezifischen Serial Peripheral Interface (SPI) mit Mikrokontrollern (MCUs).</p>
+<p><strong>6.MCP2551</strong></p>
+<p>High-Speed-CAN-Transceiver: Der MCP2551 ist ein hochfrequenter, fehlerresistenter CAN-Gerät, das die Schnittstelle zwischen einem CAN-Protokollcontroller und dem physikalischen Bus darstellt. Typischerweise muss jedes Knoten in einem CAN-System ein Gerät besitzen, um die digitalen Signale des CAN-Controllers in Signale umzuwandeln, die für die Übertragung über die Buskabel geeignet sind (differenzielle Ausgabe). Außerdem bietet er einen Puffer zwischen dem CAN-Controller und den Hochspannungsstößen, die durch äußere Quellen (EMI, ESD, elektrische Störungen usw.) auf dem CAN-Bus entstehen können.</p>
+<p><strong>7.2x8Pin Female Header für GPS-Modul</strong></p>
+<p>Siehe den Abschnitt GPS für die spezifischen Pinbelegungen.</p>
+<div class="admonition attention">
+<p class="admonition-title">Achtung</p>
+<div class="codehilite"><pre><span></span><code> It should be noted that when assembling the GPS module, please align the white triangle on the development board and the module, otherwise the GPS module may be damaged.
+</code></pre></div>
+</div>
+<p><strong>8.CAN RX/TX Indikator</strong></p>
+<p><strong>9. Betriebs-LED</strong></p>
+<p><strong>Ein Micro-USB-Stecker für die Programmierung</strong></p>
+<p><strong>B.User LED, Verbindung zu D13 (D18 für RP2040 Version)</strong></p>
+<p><strong>C.TF-Kartenanschluss</strong></p>
+<p><strong>D. 120Ω-Abschlusswiderstand</strong></p>
+<p>ISO 11898 erfordert einen Kabelwiderstand von 120 Ω; daher sollten Sie 120 Ω-Widerstände für die Termination verwenden. Wenn Sie mehrere Geräte entlang des Kabels platzieren, benötigen nur die Geräte an den Enden Terminationswiderstände. Abbildung 1 zeigt ein Beispiel für die Termination eines Hochgeschwindigkeitsnetzwerks.</p>
+<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p>Wenn Sie diesen Slaver am Ende des CAN-Bus verwenden, müssen Sie einen 120Ω-Widerstand zwischen den beiden Anschlussflächen schrauben, sonst lassen Sie sie einfach unverändert. Weitere Informationen zum CAN-Bus-Protokoll finden Sie in <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a></p>
+<p><strong>E.ICSP-Pads zum Hochladen des Bootloaders</strong></p>
+<p><em><strong>GPS-Platine</strong></em></p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS.jpg"/></p>
+<p><strong>1.GPS-Antenne</strong></p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/Antenna.png"/></p>
+<p><strong>2.2x8Pin Header</strong></p>
+<p><strong>3. GPS-Modul</strong></p>
+<p><strong>4. externer Antennenanschluss</strong></p>
+<p>NEO-6-Module sind für den Einsatz mit passiven und active13-Antennen konzipiert.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Spezifikation</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antennentyp</td>
+<td></td>
+<td>Passive und aktive Antenne</td>
+</tr>
+<tr>
+<td></td>
+<td>Minimale Empfangsleistung</td>
+<td>15 dB (um das Signalverlust in einem RF-Kabel auszugleichen)</td>
+</tr>
+<tr>
+<td></td>
+<td>Maximale Empfangsleistung</td>
+<td>50 dB</td>
+</tr>
+<tr>
+<td></td>
+<td>Maximale Rauschzahl</td>
+<td>1.5 dB</td>
+</tr>
+</tbody>
+</table>
+<h2 id="arduino-ide-setup-for-v2-rp2040-version"><em><strong>Arduino IDE Setup für V2 (RP2040 Version)</strong></em><a class="headerlink" href="#arduino-ide-setup-for-v2-rp2040-version" title="Permanentlink">¶</a></h2>
+<p>Wenn Sie die V1 (Atmega32U4-Version) verwenden, überspringen Sie bitte dieses Kapitel. </p>
+<p>Laden Sie die Arduino IDE von <a href="https://www.arduino.cc/en/Main/Software">https://www.arduino.cc/en/Main/Software</a> herunter. Sie läuft unter Windows, Linux und Mac OS X. Führen Sie das Installationsprogramm für Ihr System aus. Unter Windows können Sie alternativ die ZIP-Datei herunterladen und auf der Festplatte entpacken.</p>
+<p>Starten Sie nach der Installation die Arduino IDE.</p>
+<h2 id="copy-and-paste-the-link-below-into-the-additional-boards-manager-urls-option-in-the-arduino-ide-preferences-file-preferences">Kopieren und einfügen des folgenden Links in die Option „Additional Boards Manager URLs“ im Arduino-IDE-Präferenzen-Menu (<strong>File &gt; Preferences</strong>).<a class="headerlink" href="#copy-and-paste-the-link-below-into-the-additional-boards-manager-urls-option-in-the-arduino-ide-preferences-file-preferences" title="Permanentlink">¶</a></h2>
+<div class="codehilite"><pre><span></span><code>https://raw.githubusercontent.com/Longan-Labs/Longan-RP2040/main/package_rp2040_index.json
+</code></pre></div>
+<p>Klicken Sie nach Abschluss auf die OK-Taste, um die neuen Einstellungen zu speichern.</p>
+<p>Öffnen Sie im Menü <strong>Tools -&gt; Board</strong> den Boardverwalter (Boards Manager).</p>
+<p>Wählen Sie „Alle“ im Dropdown-Menü aus. Geben Sie dann „longan“ in die obere Suchleiste ein. Während Sie eingeben, sehen Sie das Longan RP2040 Boards-Paket.</p>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/arduino-ide-setup-7.png"/></p>
+<p>Klicken Sie auf Longan RP2040 Boards von Longan Labs und klicken dann auf die Schaltfläche Installieren.</p>
+<p>Sobald installiert, schließen Sie das Boards-Manager-Fenster.</p>
+<h2 id="assembly-and-hardware-connection"><em><strong>Montage und Hardwareverbindung</strong></em><a class="headerlink" href="#assembly-and-hardware-connection" title="Permanentlink">¶</a></h2>
+<hr/>
+<p><strong>Montage</strong></p>
+<p>Sie ist beim Erhalten der Entwicklungsbrett montiert. Wenn Sie das Board auseinandernehmen, können Sie es wieder zusammenbauen, indem Sie die Schritte befolgen.</p>
+<p><em>Schritt 1.</em><br/>
+Bitte überprüfen Sie jedes Teil.</p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-4.jpg"/></p>
+<p><em>Schritt 2.</em><br/>
+Befestigen Sie die Baseboard an der Unterseite des Gehäuses.</p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-3.jpg"/></p>
+<p><em>Schritt 3.</em><br/>
+Befestigen Sie die GPS-Platine an der Baseboard.</p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-2.jpg"/></p>
+<div class="admonition attention">
+<p class="admonition-title">Achtung</p>
+<div class="codehilite"><pre><span></span><code>When inserting the GPS board, be careful to align the white triangles of the GPS and Base boards.
+</code></pre></div>
+</div>
+<p><em>Schritt 4.</em><br/>
+Schließen Sie das Oberteil und befestigen Sie es mit Schrauben.</p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/1030003-1.jpg"/></p>
+<h2 id="get-data-from-a-vehicle"><em><strong>Fahrzeugdaten auslesen</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="Permanentlink">¶</a></h2>
+<p>Wir können dieses Kit verwenden, um Daten von einem Fahrzeug zu erhalten, wir nehmen die Fahrzeuggeschwindigkeit für ein Beispiel hier. </p>
+<p>Dieses Beispiel zeigt, wie Sie mit unserer Hardware die Fahrzeuggeschwindigkeit und die Motordrehzahl auslesen. Es verwendet das <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD-PID-Protokoll</a>. Unser Support konzentriert sich auf die Hardware und deckt weiterführende OBD-Fragen derzeit nicht ab. Eventuell benötigen Sie die Protokollbeschreibung des Fahrzeugs.</p>
+<p>Die folgende Abbildung zeigt den OBD-Anschluss.</p>
+<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus-Case-Dimension/Case-Dimension-07.png"/></p>
+<p>Laden Sie den folgende Code auf die Entwicklungsbrett, öffnen Sie dann den seriellen Monitor und Sie erhalten die Geschwindigkeit des Fahrzeugs jetzt.</p>
+<p><div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp_can.h"</span>
+
+<span class="cm">/* Please modify SPI_CS_PIN to adapt to different baords.</span>
+
+<span class="cm">   CANBed V1        - 17</span>
+<span class="cm">   CANBed M0        - 3</span>
+<span class="cm">   CAN Bus Shield   - 9</span>
+<span class="cm">   CANBed 2040      - 9</span>
+<span class="cm">   CANBed Dual      - 9</span>
+<span class="cm">   OBD-2G Dev Kit   - 9</span>
+<span class="cm">   Hud Dev Kit      - 9</span>
+<span class="cm">*/</span>
+
+<span class="cp">#define SPI_CS_PIN  9</span>
+
+<span class="n">MCP_CAN</span><span class="w"> </span><span class="nf">CAN</span><span class="p">(</span><span class="n">SPI_CS_PIN</span><span class="p">);</span><span class="w">                                    </span><span class="c1">// Set CS pin</span>
+
+<span class="cp">#define PID_ENGIN_PRM       0x0C</span>
+<span class="cp">#define PID_VEHICLE_SPEED   0x0D</span>
+<span class="cp">#define PID_COOLANT_TEMP    0x05</span>
+
+<span class="cp">#define CAN_ID_PID          0x7DF</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nf">set_mask_filt</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="c1">// set mask, set both the mask to 0x3ff</span>
+
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Mask</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7FC</span><span class="p">);</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Mask</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7FC</span><span class="p">);</span>
+
+<span class="w">    </span><span class="c1">// set filter, we can receive id from 0x04 ~ 0x09</span>
+
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span><span class="w">                 </span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span><span class="w"> </span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nf">sendPid</span><span class="p">(</span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">__pid</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">tmp</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="n">__pid</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">};</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">sendMsgBuf</span><span class="p">(</span><span class="n">CAN_ID_PID</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="n">tmp</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kr">bool</span><span class="w"> </span><span class="nf">getSpeed</span><span class="p">(</span><span class="kr">int</span><span class="w"> </span><span class="o">*</span><span class="n">s</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">sendPid</span><span class="p">(</span><span class="n">PID_VEHICLE_SPEED</span><span class="p">);</span>
+<span class="w">    </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">long</span><span class="w"> </span><span class="n">__timeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">millis</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="nf">millis</span><span class="p">()</span><span class="o">-</span><span class="n">__timeout</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1000</span><span class="p">)</span><span class="w">      </span><span class="c1">// 1s time out</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">buf</span><span class="p">[</span><span class="mi">8</span><span class="p">];</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">CAN_MSGAVAIL</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">CAN</span><span class="p">.</span><span class="n">checkReceive</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w">                </span><span class="c1">// check if get data</span>
+<span class="w">            </span><span class="n">CAN</span><span class="p">.</span><span class="n">readMsgBuf</span><span class="p">(</span><span class="o">&amp;</span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">buf</span><span class="p">);</span><span class="w">    </span><span class="c1">// read data,  len: data length, buf: data buf</span>
+
+<span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">buf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mh">0x41</span><span class="p">)</span>
+<span class="w">            </span><span class="p">{</span>
+<span class="w">                </span><span class="o">*</span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">buf</span><span class="p">[</span><span class="mi">3</span><span class="p">];</span>
+<span class="w">                </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinPwrCtrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">12</span><span class="p">;</span><span class="w">          </span><span class="c1">// for RP2040 verison</span>
+<span class="c1">//const int pinPwrCtrl = A3;        // for Atmaega32U4 version</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="mi">115200</span><span class="p">);</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="o">!</span><span class="nf">Serial</span><span class="p">);</span>
+
+<span class="w">    </span><span class="nf">pinMode</span><span class="p">(</span><span class="n">pinPwrCtrl</span><span class="p">,</span><span class="w"> </span><span class="kr">OUTPUT</span><span class="p">);</span><span class="w">        </span><span class="c1">// Enable power for GPS and CAN Bus</span>
+<span class="w">    </span><span class="nf">digitalWrite</span><span class="p">(</span><span class="n">pinPwrCtrl</span><span class="p">,</span><span class="w"> </span><span class="kr">HIGH</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">CAN_OK</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CAN</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="n">CAN_500KBPS</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w">             </span><span class="c1">// init can bus : baudrate = 500k</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init fail, retry..."</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">delay</span><span class="p">(</span><span class="mi">100</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init ok!"</span><span class="p">);</span>
+<span class="w">    </span><span class="n">set_mask_filt</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">loop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="kr">int</span><span class="w"> </span><span class="n">__speed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kr">int</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">getSpeed</span><span class="p">(</span><span class="o">&amp;</span><span class="n">__speed</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">ret</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">print</span><span class="p">(</span><span class="s">"Vehicle Speed: "</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">print</span><span class="p">(</span><span class="n">__speed</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">" kmh"</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nf">delay</span><span class="p">(</span><span class="mi">500</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">// END FILE</span>
+</code></pre></div>
+Wenn Sie andere Daten über PIDs erhalten möchten, können Sie sich an das obige Beispiel halten und sich an <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">dieser Link</a></p>
+<h2 id="gps-usage">GPS-Nutzung<a class="headerlink" href="#gps-usage" title="Permanentlink">¶</a></h2>
+<hr/>
+<p>Das GPS-Modul gibt die GPS-Daten über eine serielle Schnittstelle aus. Sie müssen dieses Modul nur über einen USB-Type-C-Kabel an Ihr PC anschließen und mit einem beliebigen seriellen Tool wie Putty können Sie die GPS-Daten erhalten.</p>
+<p>Bitte laden Sie den folgenden Code auf das Board hoch,</p>
+<div class="highlight"><pre><span></span><code><span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">pinPwrCtrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">12</span><span class="p">;</span><span class="w">      </span><span class="c1">// for RP2040 verison</span>
+<span class="c1">//const int pinPwrCtrl = A3;      // for Atmaega32U4 version</span>
+<span class="kr">void</span><span class="w"> </span><span class="nb">setup</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="nf">pinMode</span><span class="p">(</span><span class="n">pinPwrCtrl</span><span class="p">,</span><span class="w"> </span><span class="kr">OUTPUT</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">digitalWrite</span><span class="p">(</span><span class="n">pinPwrCtrl</span><span class="p">,</span><span class="w"> </span><span class="kr">HIGH</span><span class="p">);</span><span class="w">         </span><span class="c1">// power on</span>
+
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="mi">9600</span><span class="p">);</span>
+<span class="w">    </span><span class="n">Serial1</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="mi">9600</span><span class="p">);</span>
+<span class="p">}</span>
+
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">loop</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="n">Serial1</span><span class="p">.</span><span class="nf">available</span><span class="p">())</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">write</span><span class="p">(</span><span class="n">Serial1</span><span class="p">.</span><span class="nf">read</span><span class="p">());</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="c1">// END FILE</span>
+</code></pre></div>
+<p>Öffnen Sie Ihren seriellen Monitor, </p>
+<p><img alt="" src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/GPS_DATA.jpg"/></p>
+<h2 id="can-bus-usage">CAN-Bus-Nutzung<a class="headerlink" href="#can-bus-usage" title="Permanentlink">¶</a></h2>
+<hr/>
+<h3 id="arduino-code"><em><strong>Arduino-Code</strong></em><a class="headerlink" href="#arduino-code" title="Permanentlink">¶</a></h3>
+<p>Wir bieten ein Arduino <a href="https://github.com/Longan-Labs/OBD-II-CAN-BUS-DEV-KIT">Bibliothek für die Entwicklungsbrett</a> an.</p>
+<p>Die Bibliothek enthält die folgenden Beispiele.</p>
+<ul>
+<li><em><strong>send</strong></em> - Wie ein Frame an den CAN-Bus gesendet wird</li>
+<li><em><strong>recv</strong></em> - Wie ein Frame vom CAN-Bus empfangen wird</li>
+</ul>
+<h2 id="how-to-get-data-from-the-car">Fahrzeugdaten auslesen<a class="headerlink" href="#how-to-get-data-from-the-car" title="Permanentlink">¶</a></h2>
+<hr/>
+<p>Es gibt ein <em><strong>OBDII_PIDs</strong></em> Sketch in der Bibliothek. Öffnen Sie das Sketch und laden Sie es auf die Platine.</p>
+<p>Öffnen Sie dann den seriellen Monitor, geben Sie einen PID ein, dann erhalten Sie eine Antwort vom Fahrzeug. Die Eingabe muss mit '\n' enden.</p>
+<h2 id="reference">Referenzen<a class="headerlink" href="#reference" title="Permanentlink">¶</a></h2>
+<hr/>
+<ul>
+<li><a href="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/base_board.zip">Basistabelle in Eagle-Datei für die Atmega32U4-Version</a></li>
+<li>[Grundplatine Eagle-Datei für die RP2040-Version]</li>
+<li><a href="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/gps_board.zip">GPS-Platine Eagle-Datei</a></li>
+<li><a href="https://github.com/Longan-Labs/Aruino_CAN_BUS_MCP2515">Arduino-Bibliothek</a></li>
+<li><a href="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/NEO-6_DataSheet_(GPS.G6-HW-09005).pdf">NEO-6 Datenblatt</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2017 Longan Labs
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      
+    
+  </body>
+</html>

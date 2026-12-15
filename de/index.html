@@ -1,0 +1,2604 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.">
+      
+      
+        <meta name="author" content="Stephen Lo">
+      
+      
+        <link rel="canonical" href="https://docs.longan-labs.cc/de/">
+      
+      
+      
+        <link rel="next" href="1030001/">
+      
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Longan Labs Dokumentation - Longan Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/longan.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","UA-101995557-1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","UA-101995557-1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=UA-101995557-1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+      <link rel="alternate" hreflang="en" href="https://docs.longan-labs.cc/">
+    
+      <link rel="alternate" hreflang="zh-Hans" href="https://docs.longan-labs.cc/zh/">
+    
+      <link rel="alternate" hreflang="fr" href="https://docs.longan-labs.cc/fr/">
+    
+      <link rel="alternate" hreflang="de" href="https://docs.longan-labs.cc/de/">
+    
+      <link rel="alternate" hreflang="es" href="https://docs.longan-labs.cc/es/">
+    
+      <link rel="alternate" hreflang="it" href="https://docs.longan-labs.cc/it/">
+    
+      <link rel="alternate" hreflang="ja" href="https://docs.longan-labs.cc/ja/">
+    
+    <link rel="alternate" hreflang="x-default" href="https://docs.longan-labs.cc/">
+    <script src="javascripts/language.js" data-lang="de"
+            data-pages='{"de": {"canonical": "https://docs.longan-labs.cc/de/", "href": "./", "name": "Deutsch", "tag": "de"}, "en": {"canonical": "https://docs.longan-labs.cc/", "href": "../", "name": "English", "tag": "en"}, "es": {"canonical": "https://docs.longan-labs.cc/es/", "href": "../es/", "name": "Espa\u00f1ol", "tag": "es"}, "fr": {"canonical": "https://docs.longan-labs.cc/fr/", "href": "../fr/", "name": "Fran\u00e7ais", "tag": "fr"}, "it": {"canonical": "https://docs.longan-labs.cc/it/", "href": "../it/", "name": "Italiano", "tag": "it"}, "ja": {"canonical": "https://docs.longan-labs.cc/ja/", "href": "../ja/", "name": "\u65e5\u672c\u8a9e", "tag": "ja"}, "zh": {"canonical": "https://docs.longan-labs.cc/zh/", "href": "../zh/", "name": "\u7b80\u4f53\u4e2d\u6587", "tag": "zh-Hans"}}'></script>
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#support-and-contributions" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="." title="Longan Docs" class="md-header__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Longan Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Longan Labs Dokumentation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      
+  <details class="ll-languages">
+    <summary aria-label="Sprache wechseln">
+      <span class="md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      DE
+    </summary>
+    <div>
+      
+        <a href="../" data-lang-link="en" lang="en"
+           >English</a>
+      
+        <a href="../zh/" data-lang-link="zh" lang="zh-Hans"
+           >简体中文</a>
+      
+        <a href="../fr/" data-lang-link="fr" lang="fr"
+           >Français</a>
+      
+        <a href="./" data-lang-link="de" lang="de"
+           aria-current="page">Deutsch</a>
+      
+        <a href="../es/" data-lang-link="es" lang="es"
+           >Español</a>
+      
+        <a href="../it/" data-lang-link="it" lang="it"
+           >Italiano</a>
+      
+        <a href="../ja/" data-lang-link="ja" lang="ja"
+           >日本語</a>
+      
+    </div>
+  </details>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Longan Docs" class="md-nav__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Longan Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Produkthandbücher
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Produkthandbücher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#support-and-contributions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Support und Mitarbeit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#license" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lizenz
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN-Bus
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CAN-Bus
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles CAN-Bus-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="114992978/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles CAN-FD-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I2C-CAN-Bus-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed V1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed RP2040
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed Dual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-CAN-Bus-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-CAN-Bus-Entwicklungskit mit GPS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD Shield
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II-RF-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN Bus Shield
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1030022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed mit Gehäuse (ATmega32U4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elektronik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Elektronik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lora_e5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="can_esp32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wio ESP32 CAN-Entwicklungskit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IRduino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight-Relais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040004/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tastatur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHT20 Temperatur- und Feuchtesensor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPS/BDS-Modul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shield für AAA-Batterien
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Longan Core 01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1050001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1050003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet mit CAN FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1040010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Serielles Funkmodul
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards-Serie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cards-Serie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cards-system-summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Überblick über das Cards-System
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1016007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AAA-Batteriekarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1013007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 32U4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1017008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spielplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Temperatursensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1012002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Summerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lichtsensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1017002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Erweiterungsplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1017007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sensor-Anzeigeplatine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BME280-Karte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1014001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OLED-Anzeigekarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drehwinkelkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1016006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programmierkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1013001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 328
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011027/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tasterkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011029/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IR-Empfängerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schallsensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIR-Sensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RTC-Karte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9-Achsen-Sensorkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1012003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motortreiberkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1012001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relaiskarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="1011032/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linienfolgerkarte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lizenz
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#support-and-contributions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Support und Mitarbeit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#license" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lizenz
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+  <div class="ll-home">
+    <section class="ll-intro" aria-labelledby="documentation-for-longan-labs">
+      <h1 id="documentation-for-longan-labs">Longan Labs Dokumentation</h1>
+      <p>Hier finden Sie Pinbelegungen, Anleitungen zur Einrichtung und Codebeispiele für Ihre Hardware.</p>
+      <div id="ll-filter" hidden>
+        <label for="ll-query">Nach Modell oder SKU suchen</label>
+        <input id="ll-query" type="search" placeholder="CANBed oder 1030018" autocomplete="off" aria-controls="ll-list">
+        <span role="status" id="ll-count"
+              data-one="Produkt"
+              data-many="Produkte"
+              data-empty="Keine Treffer. Versuchen Sie einen kürzeren Namen oder die Suche oben auf der Seite."></span>
+      </div>
+    </section>
+
+    <section id="ll-featured" aria-labelledby="canbed">
+      <h2 id="canbed">Schnelleinstieg mit CANBed</h2>
+      <div class="ll-boards">
+        
+          
+            <div class="ll-board">
+              <a href="1030018/"><img src="images/1030018/main.png" alt="">CANBed RP2040</a>
+              <div>
+                <a href="1030018/#getting-started-with-arduino-ide">Arduino einrichten</a>
+                <a href="1030018/#pin-out">Pinbelegung</a>
+              </div>
+            </div>
+          
+        
+          
+            <div class="ll-board">
+              <a href="1030008/"><img src="images/1030008/db9.jpg" alt="">CANBed V1</a>
+              <div>
+                <a href="1030008/#getting-started">Arduino einrichten</a>
+                <a href="1030008/#pin-out">Pinbelegung</a>
+              </div>
+            </div>
+          
+        
+          
+            <div class="ll-board">
+              <a href="1030009/"><img src="images/1030009/db9.jpg" alt="">CANBed FD</a>
+              <div>
+                <a href="1030009/#getting-started">Arduino einrichten</a>
+                <a href="1030009/#pin-out">Pinbelegung</a>
+              </div>
+            </div>
+          
+        
+      </div>
+    </section>
+
+    <div id="ll-list">
+      
+        <section>
+          <h2 id="can-bus">CAN-Bus
+            
+          </h2>
+          <ul>
+            
+              
+              <li data-model="Serial CAN Bus Module"><a href="1030001/"><span>Serielles CAN-Bus-Modul
+                
+              </span>
+                <small>1030001</small>
+              </a></li>
+            
+              
+              <li data-model="Serial CAN FD Module"><a href="114992978/"><span>Serielles CAN-FD-Modul
+                
+              </span>
+                <small>114992978</small>
+              </a></li>
+            
+              
+              <li data-model="I2C CAN Bus Module"><a href="1030017/"><span>I2C-CAN-Bus-Modul
+                
+              </span>
+                <small>1030017</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed V1"><a href="1030008/"><span>CANBed V1
+                
+              </span>
+                <small>1030008</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed FD"><a href="1030009/"><span>CANBed FD
+                
+              </span>
+                <small>1030009</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed M0"><a href="1030014/"><span>CANBed M0
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1030014</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed M4"><a href="1030013/"><span>CANBed M4
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1030013</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed RP2040"><a href="1030018/"><span>CANBed RP2040
+                
+              </span>
+                <small>1030018</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed Dual"><a href="1030019/"><span>CANBed Dual
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1030019</small>
+              </a></li>
+            
+              
+              <li data-model="OBD-II CAN Bus Dev Kit"><a href="1030002/"><span>OBD-II-CAN-Bus-Entwicklungskit
+                
+              </span>
+                <small>1030002</small>
+              </a></li>
+            
+              
+              <li data-model="OBD-II CAN Bus GPS Dev Kit"><a href="1030003/"><span>OBD-II-CAN-Bus-Entwicklungskit mit GPS
+                
+              </span>
+                <small>1030003</small>
+              </a></li>
+            
+              
+              <li data-model="CAN FD Shield"><a href="1030012/"><span>CAN FD Shield
+                
+              </span>
+                <small>1030012</small>
+              </a></li>
+            
+              
+              <li data-model="OBD-II RF Dev Kit"><a href="1030015/"><span>OBD-II-RF-Entwicklungskit
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1030015</small>
+              </a></li>
+            
+              
+              <li data-model="CAN Bus Shield"><a href="1030016/"><span>CAN Bus Shield
+                
+              </span>
+                <small>1030016</small>
+              </a></li>
+            
+              
+              <li data-model="CANBed with Case (ATmega32U4)"><a href="1030022/"><span>CANBed mit Gehäuse (ATmega32U4)
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1030022</small>
+              </a></li>
+            
+          </ul>
+        </section>
+      
+        <section>
+          <h2 id="electronics">Elektronik
+            
+          </h2>
+          <ul>
+            
+              
+              <li data-model="LoRa E5"><a href="lora_e5/"><span>LoRa E5
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                
+              </a></li>
+            
+              
+              <li data-model="Wio ESP32 CAN Dev Kit"><a href="can_esp32/"><span>Wio ESP32 CAN-Entwicklungskit
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                
+              </a></li>
+            
+              
+              <li data-model="IRduino"><a href="1040001/"><span>IRduino
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040001</small>
+              </a></li>
+            
+              
+              <li data-model="Heelight Core"><a href="1040002/"><span>Heelight Core
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040002</small>
+              </a></li>
+            
+              
+              <li data-model="Heelight Relay"><a href="1040003/"><span>Heelight-Relais
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040003</small>
+              </a></li>
+            
+              
+              <li data-model="Keyboard"><a href="1040004/"><span>Tastatur
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040004</small>
+              </a></li>
+            
+              
+              <li data-model="AHT20 Temp&amp;Humi Sensor"><a href="1040006/"><span>AHT20 Temperatur- und Feuchtesensor
+                
+              </span>
+                <small>1040006</small>
+              </a></li>
+            
+              
+              <li data-model="GPS/BDS Module"><a href="1040005/"><span>GPS/BDS-Modul
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040005</small>
+              </a></li>
+            
+              
+              <li data-model="AAA Battery Shield"><a href="1040007/"><span>Shield für AAA-Batterien
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040007</small>
+              </a></li>
+            
+              
+              <li data-model="Longan Core 01"><a href="1040009/"><span>Longan Core 01
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040009</small>
+              </a></li>
+            
+              
+              <li data-model="Squama Ethernet"><a href="1050001/"><span>Squama Ethernet
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1050001</small>
+              </a></li>
+            
+              
+              <li data-model="Squama Ethernet with CAN FD"><a href="1050003/"><span>Squama Ethernet mit CAN FD
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1050003</small>
+              </a></li>
+            
+              
+              <li data-model="Serial RF Module"><a href="1040010/"><span>Serielles Funkmodul
+                
+                  <span class="ll-status">Eingestellt</span>
+                
+              </span>
+                <small>1040010</small>
+              </a></li>
+            
+          </ul>
+        </section>
+      
+        <section>
+          <h2 id="cards">Cards-Serie
+            <span class="ll-status">Eingestellt</span>
+          </h2>
+          <ul>
+            
+              
+              <li data-model="Cards System Summary"><a href="cards-system-summary/"><span>Überblick über das Cards-System
+                
+              </span>
+                
+              </a></li>
+            
+              
+              <li data-model="AAA Battery Card"><a href="1016007/"><span>AAA-Batteriekarte
+                
+              </span>
+                <small>1016007</small>
+              </a></li>
+            
+              
+              <li data-model="Carduino 32U4"><a href="1013007/"><span>Carduino 32U4
+                
+              </span>
+                <small>1013007</small>
+              </a></li>
+            
+              
+              <li data-model="Game Board"><a href="1017008/"><span>Spielplatine
+                
+              </span>
+                <small>1017008</small>
+              </a></li>
+            
+              
+              <li data-model="Temperature Card"><a href="1011001/"><span>Temperatursensorkarte
+                
+              </span>
+                <small>1011001</small>
+              </a></li>
+            
+              
+              <li data-model="Buzzer Card"><a href="1012002/"><span>Summerkarte
+                
+              </span>
+                <small>1012002</small>
+              </a></li>
+            
+              
+              <li data-model="Light Sensor Card"><a href="1011010/"><span>Lichtsensorkarte
+                
+              </span>
+                <small>1011010</small>
+              </a></li>
+            
+              
+              <li data-model="Extension Board"><a href="1017002/"><span>Erweiterungsplatine
+                
+              </span>
+                <small>1017002</small>
+              </a></li>
+            
+              
+              <li data-model="Sensor Display Board"><a href="1017007/"><span>Sensor-Anzeigeplatine
+                
+              </span>
+                <small>1017007</small>
+              </a></li>
+            
+              
+              <li data-model="BME280 Card"><a href="1011008/"><span>BME280-Karte
+                
+              </span>
+                <small>1011008</small>
+              </a></li>
+            
+              
+              <li data-model="OLED Display Card"><a href="1014001/"><span>OLED-Anzeigekarte
+                
+              </span>
+                <small>1014001</small>
+              </a></li>
+            
+              
+              <li data-model="Rotary Angle Card"><a href="1011007/"><span>Drehwinkelkarte
+                
+              </span>
+                <small>1011007</small>
+              </a></li>
+            
+              
+              <li data-model="Programmer Card"><a href="1016006/"><span>Programmierkarte
+                
+              </span>
+                <small>1016006</small>
+              </a></li>
+            
+              
+              <li data-model="Carduino 328"><a href="1013001/"><span>Carduino 328
+                
+              </span>
+                <small>1013001</small>
+              </a></li>
+            
+              
+              <li data-model="Button Input Card"><a href="1011027/"><span>Tasterkarte
+                
+              </span>
+                <small>1011027</small>
+              </a></li>
+            
+              
+              <li data-model="IR Receiver Card"><a href="1011029/"><span>IR-Empfängerkarte
+                
+              </span>
+                <small>1011029</small>
+              </a></li>
+            
+              
+              <li data-model="Sound Sensor Card"><a href="1011002/"><span>Schallsensorkarte
+                
+              </span>
+                <small>1011002</small>
+              </a></li>
+            
+              
+              <li data-model="PIR Sensor Card"><a href="1011003/"><span>PIR-Sensorkarte
+                
+              </span>
+                <small>1011003</small>
+              </a></li>
+            
+              
+              <li data-model="RTC Card"><a href="1011012/"><span>RTC-Karte
+                
+              </span>
+                <small>1011012</small>
+              </a></li>
+            
+              
+              <li data-model="9-Dof Sensor Card"><a href="1011021/"><span>9-Achsen-Sensorkarte
+                
+              </span>
+                <small>1011021</small>
+              </a></li>
+            
+              
+              <li data-model="Motor Driver Card"><a href="1012003/"><span>Motortreiberkarte
+                
+              </span>
+                <small>1012003</small>
+              </a></li>
+            
+              
+              <li data-model="Relay Card"><a href="1012001/"><span>Relaiskarte
+                
+              </span>
+                <small>1012001</small>
+              </a></li>
+            
+              
+              <li data-model="Line Finder Card"><a href="1011032/"><span>Linienfolgerkarte
+                
+              </span>
+                <small>1011032</small>
+              </a></li>
+            
+          </ul>
+        </section>
+      
+    </div>
+    <p><span id="contributions"></span>
+<span id="to-contact"></span></p>
+<h2 id="support-and-contributions">Support und Mitarbeit<a class="headerlink" href="#support-and-contributions" title="Permanentlink">¶</a></h2>
+<p>Schreiben Sie an <a href="mailto:stephen@longan-labs.cc?subject=Longan%20Docs">stephen@longan-labs.cc</a> und nennen Sie Modell, Platinenversion, Softwareversion und Fehlermeldung.</p>
+<p>Für Korrekturen <a href="https://github.com/Longan-Labs/docs_mkdocs/issues">erstellen Sie ein Issue</a> und geben Sie die URL und den Änderungsvorschlag an. Wir freuen uns auch über Beispiele, Fotos und Übersetzungen.</p>
+<p><span id="mkdocs"></span></p>
+<p>Diese Website verwendet <a href="https://squidfunk.github.io/mkdocs-material/">Material for MkDocs</a>.</p>
+<h2 id="license">Lizenz<a class="headerlink" href="#license" title="Permanentlink">¶</a></h2>
+<p><span id="documents-and-images"></span></p>
+<p>Copyright © 2016–2017 Longan Labs. Produktdokumentation und zugehörige Bilder stehen unter <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Siehe auch die <a href="license/">MIT-Lizenz</a>.</p>
+<p><span id="third-party-content"></span></p>
+<p>Für Datenblätter, Softwarebeispiele und andere Ressourcen Dritter gelten die jeweiligen Lizenzen. Alle Marken gehören ihren jeweiligen Inhabern.</p>
+  </div>
+  <script src="javascripts/product-filter.js" defer></script>
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2017 Longan Labs
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="javascripts/extra.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      
+    
+  </body>
+</html>

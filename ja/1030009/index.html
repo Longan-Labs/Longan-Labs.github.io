@@ -1,0 +1,3057 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="CANBed FD — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+      
+      
+        <meta name="author" content="Stephen Lo">
+      
+      
+        <link rel="canonical" href="https://docs.longan-labs.cc/ja/1030009/">
+      
+      
+        <link rel="prev" href="../1030008/">
+      
+      
+        <link rel="next" href="../1030014/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>CANBed FD · 製品ガイド - Longan Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/longan.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","UA-101995557-1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","UA-101995557-1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=UA-101995557-1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+      <link rel="alternate" hreflang="en" href="https://docs.longan-labs.cc/1030009/">
+    
+      <link rel="alternate" hreflang="zh-Hans" href="https://docs.longan-labs.cc/zh/1030009/">
+    
+      <link rel="alternate" hreflang="fr" href="https://docs.longan-labs.cc/fr/1030009/">
+    
+      <link rel="alternate" hreflang="de" href="https://docs.longan-labs.cc/de/1030009/">
+    
+      <link rel="alternate" hreflang="es" href="https://docs.longan-labs.cc/es/1030009/">
+    
+      <link rel="alternate" hreflang="it" href="https://docs.longan-labs.cc/it/1030009/">
+    
+      <link rel="alternate" hreflang="ja" href="https://docs.longan-labs.cc/ja/1030009/">
+    
+    <link rel="alternate" hreflang="x-default" href="https://docs.longan-labs.cc/1030009/">
+    <script src="../javascripts/language.js" data-lang="ja"
+            data-pages='{"de": {"canonical": "https://docs.longan-labs.cc/de/1030009/", "href": "../../de/1030009/", "name": "Deutsch", "tag": "de"}, "en": {"canonical": "https://docs.longan-labs.cc/1030009/", "href": "../../1030009/", "name": "English", "tag": "en"}, "es": {"canonical": "https://docs.longan-labs.cc/es/1030009/", "href": "../../es/1030009/", "name": "Espa\u00f1ol", "tag": "es"}, "fr": {"canonical": "https://docs.longan-labs.cc/fr/1030009/", "href": "../../fr/1030009/", "name": "Fran\u00e7ais", "tag": "fr"}, "it": {"canonical": "https://docs.longan-labs.cc/it/1030009/", "href": "../../it/1030009/", "name": "Italiano", "tag": "it"}, "ja": {"canonical": "https://docs.longan-labs.cc/ja/1030009/", "href": "./", "name": "\u65e5\u672c\u8a9e", "tag": "ja"}, "zh": {"canonical": "https://docs.longan-labs.cc/zh/1030009/", "href": "../../zh/1030009/", "name": "\u7b80\u4f53\u4e2d\u6587", "tag": "zh-Hans"}}'></script>
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#canbed-fd" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href=".." title="Longan Docs" class="md-header__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Longan Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CANBed FD · 製品ガイド
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      
+  <details class="ll-languages">
+    <summary aria-label="言語切り替え">
+      <span class="md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      JA
+    </summary>
+    <div>
+      
+        <a href="../../1030009/" data-lang-link="en" lang="en"
+           >English</a>
+      
+        <a href="../../zh/1030009/" data-lang-link="zh" lang="zh-Hans"
+           >简体中文</a>
+      
+        <a href="../../fr/1030009/" data-lang-link="fr" lang="fr"
+           >Français</a>
+      
+        <a href="../../de/1030009/" data-lang-link="de" lang="de"
+           >Deutsch</a>
+      
+        <a href="../../es/1030009/" data-lang-link="es" lang="es"
+           >Español</a>
+      
+        <a href="../../it/1030009/" data-lang-link="it" lang="it"
+           >Italiano</a>
+      
+        <a href="./" data-lang-link="ja" lang="ja"
+           aria-current="page">日本語</a>
+      
+    </div>
+  </details>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Longan-Labs/docs_mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Longan Docs" class="md-nav__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Longan Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Longan-Labs/docs_mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    製品ガイド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN バス
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CAN バス
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル CAN バスモジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../114992978/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル CAN FD モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I2C CAN バスモジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed V1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        製品概要
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="製品概要">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-ideas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        活用例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#canbed-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANBed シリーズ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        特長
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        仕様
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ハードウェア概要
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ハードウェア概要">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        部品一覧
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pin-out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ピン配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#db9-connector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DB9 コネクタ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        はじめに
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="はじめに">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ide-and-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IDEとドライバ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#download-and-install-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ライブラリのダウンロードとインストール
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#open-the-code-and-upload-it-to-the-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        コードを開いてボードに書き込む
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-data-from-a-vehicle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        車両データの読み取り
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arduino-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino ライブラリ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAQ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回路図ビューア
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="回路図ビューア">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#v11-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V1.1バージョン
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#v11c-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V1.1C 版
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        参考資料
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed RP2040
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed Dual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II CAN バス開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II CAN バス GPS 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD シールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II RF 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN バスシールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ケース付き CANBed (ATmega32U4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    電子モジュール
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    電子モジュール
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lora_e5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../can_esp32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wio ESP32 CAN 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IRduino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight リレー
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040004/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    キーボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHT20 温湿度センサー
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPS/BDS モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    単4電池シールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Longan Core 01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD 搭載 Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル RF モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards シリーズ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cards シリーズ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cards-system-summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards システムの概要
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    単4電池カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 32U4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ゲームボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    温度センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ブザーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    光センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    拡張ボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    センサー表示ボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BME280 カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1014001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OLED 表示カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    回転角センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    書き込み用カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 328
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011027/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ボタン入力カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011029/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    赤外線受信カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    音センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIR センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RTC カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 軸センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    モータードライバーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    リレーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011032/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ライントレースカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ライセンス
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        製品概要
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="製品概要">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-ideas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        活用例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#canbed-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANBed シリーズ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        特長
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        仕様
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ハードウェア概要
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ハードウェア概要">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        部品一覧
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pin-out" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ピン配置
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#db9-connector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DB9 コネクタ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        はじめに
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="はじめに">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ide-and-driver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IDEとドライバ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#download-and-install-the-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ライブラリのダウンロードとインストール
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#open-the-code-and-upload-it-to-the-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        コードを開いてボードに書き込む
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-data-from-a-vehicle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        車両データの読み取り
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arduino-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arduino ライブラリ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAQ
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回路図ビューア
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="回路図ビューア">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#v11-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V1.1バージョン
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#v11c-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        V1.1C 版
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        参考資料
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    <aside class="ll-translation">
+      機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
+      <a href="../../1030009/" data-lang-link="en">英語原文</a>
+      
+        <p>英語版ではアナログ入力が概要で 3 系統、ピン配置で 4 系統となっています。基板のリビジョンに合った回路図をご確認ください。
+          
+        </p>
+      
+    </aside>
+  
+  
+                  
+
+
+
+<h1 id="canbed-fd">CANBed FD<a class="headerlink" href="#canbed-fd" title="パーマリンク">¶</a></h1>
+<nav aria-label="CANBed FD · 関連資料" class="ll-shortcuts">
+<a href="https://longan-labs.cc/ja/products/1030009">CANBed FD を購入</a>
+<a href="#pin-out">ピン配置</a>
+<a href="#getting-started">Arduino の設定</a>
+<a href="https://github.com/Longan-Labs/Longan_CANFD">Arduino ライブラリ</a>
+<a href="#reference">ダウンロード</a>
+</nav>
+<h2 id="introduction">製品概要<a class="headerlink" href="#introduction" title="パーマリンク">¶</a></h2>
+<p><a href="https://longan-labs.cc/ja/products/1030009"><img alt="CANBed FD development board" src="../images/1030009/db9.jpg"/></a></p>
+<p>CANBed FD は Atmega32U4 を搭載した CAN FD 開発ボードです。メモリは <strong>32KB</strong> のフラッシュと <strong>2.5KB</strong> の RAM で、動作周波数は <strong>16MHz</strong>で、多くの組み込み用途に適しています。 <strong>Arduino Leonardo ブートローダー</strong> を内蔵した <strong>Atmega32U4</strong>. Arduino IDE を使用した場合、プログラミングは問題ありません。 AVR Studio は、開発用として、ICSP インターフェースも提供しております。</p>
+<p>CANBed FD は <strong>MCP2517FD</strong> を CAN コントローラに、 <strong>MCP2542</strong> (<em>MCP2557</em>)高性能CANバス チップであるCANの受信機として、同時にCAN 2.0およびCAN FDの議定書で働くことができます。 マイクロがあります USB connector on the board, through which you can program the board or supply power to the board.There are one I2C, one UART, one SPI インターフェイス, 3 アナログの入力インターフェイスおよび 8 デジタルデジタル IO 基板上。</p>
+<p>CANインターフェースには柔軟な方法を採用しています。4ピンターミナルまたはDB9コネクタを使用できます。DB9コネクタはデフォルトでOBD-IIモードを使用します。ハードウェア上でCAN Openモードを設定することも可能です。CANインターフェースの電圧入力範囲は9V〜28Vで、安定した5V/1A出力が可能です。</p>
+<p>OBD-II接続については、<a href="https://longan-labs.cc/ja/products/2020011">DB9–OBD-II 変換ケーブル</a>を参照してください。</p>
+<div class="admonition note">
+<p class="admonition-title">注記</p>
+<p>輸送の都合上、キットの挿入部品は通常はんだ付けされていません。到着後にはんだ付けしてください。実装済みでの発送をご希望の場合は、ご購入後に <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
+</div>
+<h3 id="application-ideas"><em><strong>活用例</strong></em><a class="headerlink" href="#application-ideas" title="パーマリンク">¶</a></h3>
+<p>CANBed FD開発ボードを使用すると、</p>
+<ol>
+<li>CANバスおよびCAN FD通信について学ぶ</li>
+<li>製品プロトタイプの開発に使用します。プロトタイプ開発が完了したら、メーカーと協力して製品に統合し、生産をサポートいたします</li>
+<li>車からのデータを読み取る</li>
+<li>製品として、MCUおよびCANバスを別々に設計する必要はありません。他のハードウェア設計のみを実行すればよいです。</li>
+</ol>
+<h3 id="canbed-family">CANBed シリーズ<a class="headerlink" href="#canbed-family" title="パーマリンク">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>マイクロコントローラ</th>
+<th>クラシック CAN</th>
+<th>CAN FD と クラシック CAN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ATmega32U4</td>
+<td><a href="../1030008/">CANBed V1</a></td>
+<td><a href="./">CANBed FD</a></td>
+</tr>
+<tr>
+<td>RP2040</td>
+<td><a href="../1030018/">CANBed RP2040</a></td>
+<td><a href="../1030019/">CANBed Dual</a></td>
+</tr>
+<tr>
+<td>SAM D21</td>
+<td><a href="../1030014/">CANBed M0</a> (廃止)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SAM E51</td>
+<td>—</td>
+<td><a href="../1030013/">CANBed M4</a></td>
+</tr>
+</tbody>
+</table>
+<p><span id="can-bus-products-list-of-longan-labs"></span>
+<a href="../#can-bus">CAN バスの全モジュール、シールド、キットを見る</a></p>
+<h2 id="features"><em><strong>特長</strong></em><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
+<hr/>
+<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-12.jpg"/></p>
+<ul>
+<li>Arduino Leonardo ブートローダー</li>
+<li>CAN-FD および CAN 2.0 での作業</li>
+<li>工業標準9ピンsub-D接続器または4ピンターミナル。</li>
+<li>OBD-IIおよびCAN標準ピン配置がサブ-Dコネクタで選択可能</li>
+<li>2x4ピン接続器でGroveシステムと互換性のあるもの、<a href="https://www.seeedstudio.com/">Seeedstudio</a>から提供されています。</li>
+<li>SPI インターフェイス 10 MHz まで</li>
+<li>9〜28Vからの電源入力</li>
+<li>5V出力電流: 1A</li>
+</ul>
+<h2 id="specifications"><em><strong>仕様</strong></em><a class="headerlink" href="#specifications" title="パーマリンク">¶</a></h2>
+<hr/>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCU</td>
+<td>Atmega32U4<br/>(Arduino Leonardoのブートローダー付き)</td>
+</tr>
+<tr>
+<td>クロック周波数</td>
+<td>16MHz</td>
+</tr>
+<tr>
+<td>フラッシュメモリ</td>
+<td>32KB</td>
+</tr>
+<tr>
+<td>SRAM</td>
+<td>2.5KB</td>
+</tr>
+<tr>
+<td>EERROM</td>
+<td>1KB</td>
+</tr>
+<tr>
+<td>動作電圧</td>
+<td>7-28V</td>
+</tr>
+<tr>
+<td>入力インターフェース</td>
+<td>sub-Dまたは4ピン端子</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hardware-overview"><em><strong>ハードウェア概要</strong></em><a class="headerlink" href="#hardware-overview" title="パーマリンク">¶</a></h2>
+<hr/>
+<h3 id="part-list">部品一覧<a class="headerlink" href="#part-list" title="パーマリンク">¶</a></h3>
+<div class="admonition note">
+<p class="admonition-title">注記</p>
+<p>輸送の利便性およびコスト削減の観点から、手でスolderする必要があります。スolderingアイロンがなければ、当社のエンジニアに代行してもらうことも可能です。注文後、info@longan-labs までメールでご連絡ください。</p>
+</div>
+<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-07.jpg"/></p>
+<ol>
+<li>CANBed-FD PCBA</li>
+<li>sub-D接続端子</li>
+<li>4PIN ターミナル</li>
+<li>4PIN 2.0接続端子 x 2</li>
+<li>9x2 2.54ヘッダー x 1</li>
+<li>3x3 2.54ヘッダー x 1</li>
+<li>CAN バスの 120Ω 終端抵抗スイッチ</li>
+</ol>
+<h3 id="pin-out">ピン配置<a class="headerlink" href="#pin-out" title="パーマリンク">¶</a></h3>
+<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-02.png"/></p>
+<p><strong>1. GPIO · 9x2 I/O ピン配置</strong> </p>
+<p>Atmega32U4 の I/O は、ここからリストアウトされます。</p>
+<ul>
+<li>1 x UART (Serial1)</li>
+<li>1 x I2C</li>
+<li>4 x アナログ入力（デジタルIOとしても使用可能）</li>
+<li>8×デジタルI/O</li>
+</ul>
+<p><strong>2. マイクロUSB接続器（プログラミング用）</strong></p>
+<p>Arduino IDEを使用してボードをプログラムする場合、ボードとPCを接続するためのマイクロUSBケーブルが必要です。</p>
+<p><strong>3. SPI - ICSP接続端子</strong></p>
+<p>AVR Studioを使用してボードをプログラムする場合、このICSPコネクタを使用できます。また、SPIインターフェースとして利用可能です。 </p>
+<p><strong>4. CAN RX/TXインジケーター</strong></p>
+<p>CANバスがデータを送信しているとき、これらの二つのLEDが点滅します。 </p>
+<p><strong>5. DB9コネクタまたはCANバス用ターミナル</strong></p>
+<p><strong>6. CAN バスの 120Ω 終端抵抗スイッチ</strong></p>
+<p style="text-align:center"><img src="https://github.com/Longan-Labs/OBD-II_Slaver_GPS_kit/raw/master/HS_CAN_Termination.gif"/></p>
+<p>基板が CAN バスの端にある場合は、スイッチを 120Ω に設定します。CAN バスの詳細は <a href="http://www.ni.com/white-paper/9759/en/">NI CAN Physical Layer and Termination Guide</a> をご覧ください。</p>
+<p><strong>7. UART用Grove接続端子</strong></p>
+<p>コードでSerial1を使用する</p>
+<p><strong>8. I2C用Grove接続端子</strong></p>
+<p><strong>9. リセット</strong></p>
+<p>ボードをリセットするためにはクリックしてください。</p>
+<h2 id="db9-connector"><em><strong>DB9 コネクタ</strong></em><a class="headerlink" href="#db9-connector" title="パーマリンク">¶</a></h2>
+<p>CAN バスの DB9 コネクタには OBD と CAN Open の 二種類のピン配置があります。下表で確認できます。</p>
+<table>
+<thead>
+<tr>
+<th>ピン番号</th>
+<th>OBD(default)</th>
+<th>CAN OPEN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>GND</td>
+<td>N.C</td>
+</tr>
+<tr>
+<td>2</td>
+<td>GND</td>
+<td>CAN_L</td>
+</tr>
+<tr>
+<td>3</td>
+<td>CANH</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>4</td>
+<td>N.C</td>
+<td>N.C</td>
+</tr>
+<tr>
+<td>5</td>
+<td>CANL</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>6</td>
+<td>N.C</td>
+<td>N.C</td>
+</tr>
+<tr>
+<td>7</td>
+<td>N.C</td>
+<td>CAN_H</td>
+</tr>
+<tr>
+<td>8</td>
+<td>N.C</td>
+<td>N.C</td>
+</tr>
+<tr>
+<td>9</td>
+<td>CAN_V+</td>
+<td>CAN_V+</td>
+</tr>
+</tbody>
+</table>
+<p>OBD を使用する場合、ハードウェアの変更は不要です。</p>
+<p>CAN Open を使用する場合は、まず下図に示す基板裏面のランドを確認します。</p>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030009/CANBED_FD_DB9_SETTING.jpg"/></p>
+<p>出荷時は OBD 側のランドが接続されています。刃物で OBD 側の接続を切り離し、CAN Open 側のランドをはんだで接続します。</p>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030018/db9_setup.png"/></p>
+<h2 id="getting-started"><em><strong>はじめに</strong></em><a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>ここでは、Arduino IDEを用いてデモンストレーションを行う。本章を通じてCANBed FDの使い方を学べます。CANBed FD Devボードをコンピュータに接続するには、マイクロUSBケーブルが必要です。</p>
+<h3 id="ide-and-driver"><em><strong>IDEとドライバ</strong></em><a class="headerlink" href="#ide-and-driver" title="パーマリンク">¶</a></h3>
+<p>ボードにはArduino Leonardoのブートローダーがあります。 </p>
+<p><a href="https://www.arduino.cc/en/Main/Software">最新Arduino IDE</a>をクリックしてください。</p>
+<p>Arduino/drivers のフォルダーに Arduino Leonardo ドライバーがあります。</p>
+<p><span id="download-the-install-the-library"></span></p>
+<h3 id="download-and-install-the-library">ライブラリのダウンロードとインストール<a class="headerlink" href="#download-and-install-the-library" title="パーマリンク">¶</a></h3>
+<p><a href="https://github.com/Longan-Labs/Longan_CANFD">GitHubからLongan CAN FDライブラリを取得してください</a>.</p>
+<p>Arduino IDE で Sketch &gt; Include Library &gt; Add .ZIP Library を選択してライブラリをインストールします。 </p>
+<h3 id="open-the-code-and-upload-it-to-the-board"><em><strong>コードを開いてボードに書き込む</strong></em><a class="headerlink" href="#open-the-code-and-upload-it-to-the-board" title="パーマリンク">¶</a></h3>
+<p>Arduino IDEを開き、ここではCAN20_Send例を実行します。この例はCANバスにデータを連続的に送信できます。</p>
+<div class="highlight"><pre><span></span><code><span class="c1">// MCP2517/8 send a CAN frame</span>
+<span class="c1">// CAN FD Shield - https://www.longan-labs.cc/1030012.html</span>
+<span class="c1">// CANBed FD - https://www.longan-labs.cc/1030009.html</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp2518fd_can.h"</span>
+
+<span class="c1">// pins for CAN-FD Shield</span>
+<span class="c1">//const int SPI_CS_PIN = 9;</span>
+<span class="c1">//const int CAN_INT_PIN = 2;</span>
+
+<span class="c1">// pins for CANBed FD</span>
+<span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">SPI_CS_PIN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">17</span><span class="p">;</span>
+<span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">CAN_INT_PIN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">7</span><span class="p">;</span>
+
+<span class="n">mcp2518fd</span><span class="w"> </span><span class="nf">CAN</span><span class="p">(</span><span class="n">SPI_CS_PIN</span><span class="p">);</span><span class="w"> </span><span class="c1">// Set CS pin</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="mi">115200</span><span class="p">);</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="o">!</span><span class="nf">Serial</span><span class="p">){};</span>
+
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">CAN_OK</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CAN</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="n">CAN_500KBPS</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w">             </span><span class="c1">// init can bus : baudrate = 500k</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init fail, retry..."</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">delay</span><span class="p">(</span><span class="mi">100</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init ok!"</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">stmp</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">,</span><span class="w"> </span><span class="mi">7</span><span class="p">};</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">loop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">sendMsgBuf</span><span class="p">(</span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="n">stmp</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">delay</span><span class="p">(</span><span class="mi">10</span><span class="p">);</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">sendMsgBuf</span><span class="p">(</span><span class="mh">0x04</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="n">stmp</span><span class="p">);</span>
+<span class="w">    </span><span class="nf">delay</span><span class="p">(</span><span class="mi">500</span><span class="p">);</span><span class="w">                       </span><span class="c1">// send data per 100ms</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN BUS sendMsgBuf ok!"</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">// END FILE</span>
+</code></pre></div>
+<p>Arduino IDEのボード設定で<em><strong>Arduino Leonardo</strong></em>を選択し、正しいCOMポートを選択してください。その後、Arduino IDEのアップロードボタンを押すことで、CANBed FD開発ボードにプログラムをアップロードできます。</p>
+<h2 id="get-data-from-a-vehicle"><em><strong>車両データの読み取り</strong></em><a class="headerlink" href="#get-data-from-a-vehicle" title="パーマリンク">¶</a></h2>
+<p>車両からデータを取得するには、CANBed を利用することができます。ここでは、車両の速度を計測します。 </p>
+<p>この例では、当社のハードウェアで車速とエンジン回転数を読み取ります。使用するのは <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">OBD の PID プロトコル</a> です。サポートはハードウェアが中心で、現在 OBD の高度な機能には対応していません。車両固有の通信プロトコルをご確認ください。</p>
+<p>OBD コネクタを以下に示します。</p>
+<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus-Case-Dimension/Case-Dimension-07.png"/></p>
+<p>4 本のピンを接続します。</p>
+<table>
+<thead>
+<tr>
+<th>OBD ピン</th>
+<th>CANBed PIN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5. 信号グランド</td>
+<td>GND</td>
+</tr>
+<tr>
+<td>6. CAN(J-2234) High</td>
+<td>CANH</td>
+</tr>
+<tr>
+<td>14. CAN(J-2234) Low</td>
+<td>CANL</td>
+</tr>
+<tr>
+<td>16. バッテリー電源</td>
+<td>VIN</td>
+</tr>
+</tbody>
+</table>
+<p>OBD への接続には、当社の <a href="https://longan-labs.cc/ja/products/2020011">OBD-II–DB9 変換ケーブル</a> も利用できます。</p>
+<p>開発ボードに以下のコードをアップロードし、シリアルモニタをオープンしてください。これにより、現在の車の速度を取得できます。</p>
+<p><div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp2518fd_can.h"</span>
+
+<span class="c1">// pin for CAN-FD Shield</span>
+<span class="c1">//const int SPI_CS_PIN = 9;</span>
+<span class="c1">//const int CAN_INT_PIN = 2;</span>
+
+<span class="c1">// pin for CANBed FD</span>
+<span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">SPI_CS_PIN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">17</span><span class="p">;</span>
+<span class="kr">const</span><span class="w"> </span><span class="kr">int</span><span class="w"> </span><span class="n">CAN_INT_PIN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">7</span><span class="p">;</span>
+
+<span class="n">mcp2518fd</span><span class="w"> </span><span class="nf">CAN</span><span class="p">(</span><span class="n">SPI_CS_PIN</span><span class="p">);</span><span class="w"> </span><span class="c1">// Set CS pin</span>
+
+<span class="cp">#define PID_ENGIN_PRM       0x0C</span>
+<span class="cp">#define PID_VEHICLE_SPEED   0x0D</span>
+<span class="cp">#define PID_COOLANT_TEMP    0x05</span>
+
+<span class="cp">#define CAN_ID_PID          0x7DF</span>
+
+<span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">PID_INPUT</span><span class="p">;</span>
+<span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">getPid</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nf">set_mask_filt</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">init_Filt_Mask</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E8</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7FC</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nf">sendPid</span><span class="p">(</span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">__pid</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">tmp</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="n">__pid</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">};</span>
+<span class="w">    </span><span class="n">CAN</span><span class="p">.</span><span class="n">sendMsgBuf</span><span class="p">(</span><span class="n">CAN_ID_PID</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w"> </span><span class="n">tmp</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="kr">bool</span><span class="w"> </span><span class="nf">getSpeed</span><span class="p">(</span><span class="kr">int</span><span class="w"> </span><span class="o">*</span><span class="n">s</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">sendPid</span><span class="p">(</span><span class="n">PID_VEHICLE_SPEED</span><span class="p">);</span>
+<span class="w">    </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">long</span><span class="w"> </span><span class="n">__timeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">millis</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="nf">millis</span><span class="p">()</span><span class="o">-</span><span class="n">__timeout</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">1000</span><span class="p">)</span><span class="w">      </span><span class="c1">// 1s time out</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="kr">unsigned</span><span class="w"> </span><span class="kr">char</span><span class="w"> </span><span class="n">buf</span><span class="p">[</span><span class="mi">8</span><span class="p">];</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">CAN_MSGAVAIL</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">CAN</span><span class="p">.</span><span class="n">checkReceive</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w">                </span><span class="c1">// check if get data</span>
+<span class="w">            </span><span class="n">CAN</span><span class="p">.</span><span class="n">readMsgBuf</span><span class="p">(</span><span class="o">&amp;</span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">buf</span><span class="p">);</span><span class="w">    </span><span class="c1">// read data,  len: data length, buf: data buf</span>
+
+<span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">buf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mh">0x41</span><span class="p">)</span>
+<span class="w">            </span><span class="p">{</span>
+<span class="w">                </span><span class="o">*</span><span class="n">s</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">buf</span><span class="p">[</span><span class="mi">3</span><span class="p">];</span>
+<span class="w">                </span><span class="k">return</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="mi">115200</span><span class="p">);</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="o">!</span><span class="nf">Serial</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">CAN_OK</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">CAN</span><span class="p">.</span><span class="nf">begin</span><span class="p">(</span><span class="n">CANFD_500KBPS</span><span class="p">))</span><span class="w"> </span><span class="p">{</span><span class="w">             </span><span class="c1">// init can bus : baudrate = 500k</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init fail, retry..."</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">delay</span><span class="p">(</span><span class="mi">100</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">"CAN init ok!"</span><span class="p">);</span>
+<span class="w">    </span><span class="n">set_mask_filt</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="kr">void</span><span class="w"> </span><span class="nb">loop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">    </span><span class="kr">int</span><span class="w"> </span><span class="n">__speed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kr">int</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">getSpeed</span><span class="p">(</span><span class="o">&amp;</span><span class="n">__speed</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="p">(</span><span class="n">ret</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">print</span><span class="p">(</span><span class="s">"Vehicle Speed: "</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">print</span><span class="p">(</span><span class="n">__speed</span><span class="p">);</span>
+<span class="w">        </span><span class="nf">Serial</span><span class="p">.</span><span class="nf">println</span><span class="p">(</span><span class="s">" kmh"</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="nf">delay</span><span class="p">(</span><span class="mi">500</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">// END FILE</span>
+</code></pre></div>
+PIDで他のデータを取得したい場合は、上記の例を参照し、以下の例を参照してください <a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">こちらのリンク</a></p>
+<h2 id="arduino-library"><em><strong>Arduino ライブラリ</strong></em><a class="headerlink" href="#arduino-library" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>我々は<a href="https://github.com/Longan-Labs/Longan_CANFD">CANBed-FD用のArduinoライブラリ</a>を提供しています。</p>
+<div class="admonition note">
+<p class="admonition-title">注記</p>
+<p>CSピンを17に、INTピンを7に変更</p>
+</div>
+<p>ライブラリには次のサンプルが含まれています。</p>
+<ul>
+<li><em><strong>CAN20_RECV_CHECK</strong></em> - CAN2.0フレームをチェックモードで受信する</li>
+<li><em><strong>CAN20_RECV_INT</strong></em> - インタERRUPTモードでCAN2.0フレームを受信</li>
+<li><em><strong>CAN20_RECV_MASK_FILT</strong></em> - CAN2.0フレームをマスク/フィルタ設定で受信する</li>
+<li><em><strong>CAN20_SEND</strong></em> - CANバスにCAN 2.0でフレームを送信する</li>
+<li><em><strong>CANFD_RECV_CHECK</strong></em> - チェックモードでCAN FDフレームを受信</li>
+<li><em><strong>CANFD_RECV_INT</strong></em> - インタERRUPTモードでCAN FDフレームを受信</li>
+<li><em><strong>CANFD_RECV_MASK_FILT</strong></em> - CAN FDフレームをマスク/フィルタ設定で受信する</li>
+<li><em><strong>CANFD_SEND</strong></em> - CAN FD フレームを送信</li>
+<li><em><strong>OBDII_PIDs</strong></em> - 車両からデータを取得する</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">注記</p>
+<p>各デモの詳細については、デモコードを開いてください。コードには詳細なコメントを記載しています。</p>
+</div>
+<h2 id="faq"><em><strong>FAQ</strong></em><a class="headerlink" href="#faq" title="パーマリンク">¶</a></h2>
+<hr/>
+<div class="admonition tip">
+<p class="admonition-title">CANBed FDにコードをアップロードできません</p>
+<ul>
+<li>ボードがマイクロUSBケーブルでコンピュータに接続された場合、コンピュータ上に新しいCOMデバイスが表示されます。新しいデバイスが表示されない場合は、別のUSBケーブルを使用するか、別のコンピュータを使用してみてください。</li>
+<li>PCがCOMポートを認識している場合は、リセットボタンを押して、IDEがコンパイルされたときにArduino IDEのアップロードボタンをクリックし、リセットボタンをすぐに解放してください。*</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">RX/TX LED が点灯したままになる</p>
+<ul>
+<li>CAN バスのビットレートが正しいか確認します</li>
+<li>120Ωの端子抵抗のスイッチをオン・オフに切り替えてみてください。</li>
+<li>CANHおよびCANLが良好に接続されているか確認してください</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">技術サポートへのお問い合わせ</p>
+<p>技術サポートは <a href="mailto:support@longan-labs.cc">support@longan-labs.cc</a> までご連絡ください。営業日は通常 24 時間以内に返信します。迅速に対応できるよう、少なくとも以下の情報をお知らせください。</p>
+<ul>
+<li>購入時期と購入先</li>
+<li>製品のバージョン</li>
+<li>製品と配線がはっきりわかる高解像度の写真</li>
+<li>問題の詳細とご希望のサポート内容</li>
+</ul>
+</div>
+<h2 id="schematic-online-viewer"><em><strong>回路図ビューア</strong></em><a class="headerlink" href="#schematic-online-viewer" title="パーマリンク">¶</a></h2>
+<hr/>
+<h3 id="v11-version">V1.1バージョン<a class="headerlink" href="#v11-version" title="パーマリンク">¶</a></h3>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/Hardware_CANBed_Series/raw/master/CANBed%20FD/CANBed_FD_V1.1.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+<h3 id="v11c-version">V1.1C 版<a class="headerlink" href="#v11c-version" title="パーマリンク">¶</a></h3>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/Hardware_CANBed_Series/raw/master/CANBed%20FD/CANBed_FD_V1.1c.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+<h2 id="reference"><em><strong>参考資料</strong></em><a class="headerlink" href="#reference" title="パーマリンク">¶</a></h2>
+<hr/>
+<ul>
+<li><a href="https://github.com/Longan-Labs/Longan_CANFD">Arduino ライブラリ</a></li>
+<li><a href="https://github.com/Longan-Labs/Hardware_CANBed_Series/raw/master/CANBed%20FD/CANBed_FD_V1.1.zip">Eagle V1.1での回路図</a></li>
+<li><a href="https://github.com/Longan-Labs/CANBed_3D_Model/archive/refs/heads/main.zip">3D モデル</a></li>
+<li><a href="https://github.com/Longan-Labs/Hardware_CANBed_Series/raw/master/CANBed%20FD/CANBed_FD_V1.1c.zip">Eagle V1.1cでの回路図</a></li>
+<li><a href="https://www.mouser.com/datasheet/2/268/MCP2517FD-External-CAN-FD-Controller-with-SPI-Inte-1519186.pdf">MCP2517FD データシート</a></li>
+<li><a href="https://www.mouser.com/datasheet/2/268/20005514a-1102085.pdf">MCP2542FD データシート</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2017 Longan Labs
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      
+    
+  </body>
+</html>

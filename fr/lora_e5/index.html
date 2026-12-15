@@ -1,0 +1,3575 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="LoRa E5 — Retrouvez les brochages, les étapes de configuration et les exemples de code de votre matériel.">
+      
+      
+        <meta name="author" content="Stephen Lo">
+      
+      
+        <link rel="canonical" href="https://docs.longan-labs.cc/fr/lora_e5/">
+      
+      
+        <link rel="prev" href="../1030022/">
+      
+      
+        <link rel="next" href="../can_esp32/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>LoRa E5 · Guides produits - Longan Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/longan.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","UA-101995557-1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","UA-101995557-1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=UA-101995557-1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+      <link rel="alternate" hreflang="en" href="https://docs.longan-labs.cc/lora_e5/">
+    
+      <link rel="alternate" hreflang="zh-Hans" href="https://docs.longan-labs.cc/zh/lora_e5/">
+    
+      <link rel="alternate" hreflang="fr" href="https://docs.longan-labs.cc/fr/lora_e5/">
+    
+      <link rel="alternate" hreflang="de" href="https://docs.longan-labs.cc/de/lora_e5/">
+    
+      <link rel="alternate" hreflang="es" href="https://docs.longan-labs.cc/es/lora_e5/">
+    
+      <link rel="alternate" hreflang="it" href="https://docs.longan-labs.cc/it/lora_e5/">
+    
+      <link rel="alternate" hreflang="ja" href="https://docs.longan-labs.cc/ja/lora_e5/">
+    
+    <link rel="alternate" hreflang="x-default" href="https://docs.longan-labs.cc/lora_e5/">
+    <script src="../javascripts/language.js" data-lang="fr"
+            data-pages='{"de": {"canonical": "https://docs.longan-labs.cc/de/lora_e5/", "href": "../../de/lora_e5/", "name": "Deutsch", "tag": "de"}, "en": {"canonical": "https://docs.longan-labs.cc/lora_e5/", "href": "../../lora_e5/", "name": "English", "tag": "en"}, "es": {"canonical": "https://docs.longan-labs.cc/es/lora_e5/", "href": "../../es/lora_e5/", "name": "Espa\u00f1ol", "tag": "es"}, "fr": {"canonical": "https://docs.longan-labs.cc/fr/lora_e5/", "href": "./", "name": "Fran\u00e7ais", "tag": "fr"}, "it": {"canonical": "https://docs.longan-labs.cc/it/lora_e5/", "href": "../../it/lora_e5/", "name": "Italiano", "tag": "it"}, "ja": {"canonical": "https://docs.longan-labs.cc/ja/lora_e5/", "href": "../../ja/lora_e5/", "name": "\u65e5\u672c\u8a9e", "tag": "ja"}, "zh": {"canonical": "https://docs.longan-labs.cc/zh/lora_e5/", "href": "../../zh/lora_e5/", "name": "\u7b80\u4f53\u4e2d\u6587", "tag": "zh-Hans"}}'></script>
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#features" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href=".." title="Longan Docs" class="md-header__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Longan Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              LoRa E5 · Guides produits
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      
+  <details class="ll-languages">
+    <summary aria-label="Sélectionner la langue">
+      <span class="md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      FR
+    </summary>
+    <div>
+      
+        <a href="../../lora_e5/" data-lang-link="en" lang="en"
+           >English</a>
+      
+        <a href="../../zh/lora_e5/" data-lang-link="zh" lang="zh-Hans"
+           >简体中文</a>
+      
+        <a href="./" data-lang-link="fr" lang="fr"
+           aria-current="page">Français</a>
+      
+        <a href="../../de/lora_e5/" data-lang-link="de" lang="de"
+           >Deutsch</a>
+      
+        <a href="../../es/lora_e5/" data-lang-link="es" lang="es"
+           >Español</a>
+      
+        <a href="../../it/lora_e5/" data-lang-link="it" lang="it"
+           >Italiano</a>
+      
+        <a href="../../ja/lora_e5/" data-lang-link="ja" lang="ja"
+           >日本語</a>
+      
+    </div>
+  </details>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Longan Docs" class="md-nav__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Longan Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Longan-Labs/docs_mkdocs" title="Aller au dépôt" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guides produits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bus CAN
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bus CAN
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module CAN série
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../114992978/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module CAN FD série
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module CAN I2C
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed V1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed RP2040
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed Dual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kit de développement CAN OBD-II
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kit de développement GPS et CAN OBD-II
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shield CAN FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kit de développement RF OBD-II
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shield CAN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed avec boîtier (ATmega32U4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Électronique
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Électronique
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caractéristiques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liste des composants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#harware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APERÇU HARDWARE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SPECIFICATION
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APPLICATION
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="APPLICATION">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Remarques concernant la demande
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Premiers pas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Premiers pas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quick-start-of-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Démarrage rapide des commandes AT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Démarrage rapide des commandes AT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Préparation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-basic-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Commandes AT de base
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-connect-and-send-data-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Connecter et envoyer des données vers TTN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-develop-with-stm32cube-mcu-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Élaborer avec STM32Cube MCU Package
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Élaborer avec STM32Cube MCU Package">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-preparations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Préparations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-gpio-configuration-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Aperçu de la configuration des GPIO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-build-the-lorawan-end-node-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Construire l'exemple de nœud LoRaWAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Modifier votre appareil EUI, application EUI, application KEY et votre région LoRawan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-connect-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Connecter à TTN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestion de l'alimentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-fd-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Utilisation du CAN FD
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Utilisation du CAN FD">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#features-of-can-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonctionnalités du bus CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#register-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adresse de registre
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuring-can-fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuration de CAN FD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Envoyer un cadre CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lire un cadre CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application-notes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NOTES DE DEMANDE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schéma interactif
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ressources
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tech-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assistance technique
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../can_esp32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kit de développement Wio ESP32 CAN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IRduino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relais Heelight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040004/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clavier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capteur de température et d’humidité AHT20
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module GPS/BDS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shield pour piles AAA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Longan Core 01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet avec CAN FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module RF série
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Série Cards
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Série Cards
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cards-system-summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Présentation du système Cards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte pour piles AAA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 32U4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de jeu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de température
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte buzzer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de détection de lumière
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte d’extension
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte d’affichage des capteurs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte BME280
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1014001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte d’affichage OLED
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de mesure d’angle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de programmation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 328
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011027/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte d’entrée à bouton
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011029/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de réception IR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de détection sonore
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de détection PIR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte RTC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte capteur à 9 axes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de commande moteur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte relais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011032/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte de suivi de ligne
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Licence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caractéristiques
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Liste des composants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#harware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APERÇU HARDWARE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SPECIFICATION
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APPLICATION
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="APPLICATION">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Remarques concernant la demande
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Premiers pas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Premiers pas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quick-start-of-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Démarrage rapide des commandes AT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Démarrage rapide des commandes AT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Préparation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-basic-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Commandes AT de base
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-connect-and-send-data-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Connecter et envoyer des données vers TTN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-develop-with-stm32cube-mcu-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Élaborer avec STM32Cube MCU Package
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Élaborer avec STM32Cube MCU Package">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-preparations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Préparations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-gpio-configuration-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Aperçu de la configuration des GPIO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-build-the-lorawan-end-node-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Construire l'exemple de nœud LoRaWAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Modifier votre appareil EUI, application EUI, application KEY et votre région LoRawan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-connect-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Connecter à TTN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestion de l'alimentation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-fd-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Utilisation du CAN FD
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Utilisation du CAN FD">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#features-of-can-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonctionnalités du bus CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#register-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adresse de registre
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuring-can-fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuration de CAN FD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Envoyer un cadre CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lire un cadre CAN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application-notes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NOTES DE DEMANDE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schéma interactif
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ressources
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tech-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assistance technique
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    <aside class="ll-translation">
+      Traduction automatique. Vérifiez le câblage et les caractéristiques dans l’original anglais.
+      <a href="../../lora_e5/" data-lang-link="en">Original anglais</a>
+      
+        <p>L’introduction anglaise indique -116.5 dBm et le tableau 116.5 dBm. Vérifiez le signe dans la fiche technique du module.</p>
+      
+    </aside>
+  
+  
+                  
+
+
+
+  <h1>LoRa E5</h1>
+
+<div class="admonition warning ll-discontinued">
+<p class="admonition-title">Production arrêtée</p>
+<p>La production en série de ce produit a cessé. Ce guide reste disponible pour les utilisateurs actuels.</p>
+<p>Nous proposons de petites séries à partir de 100 unités. Pour un devis, écrivez à <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>.</p>
+</div>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
+<p>Kit de développement LoRa-E5 CAN FD est un outil de développement compact qui vous permet d'exploiter les performances puissantes du <a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-p-4745.html">LoRa-E5 STM32WLE5JC</a> ainsi que la communication CAN FD et RS485. Nous fournissons également un boîtier étanche et une interface de charge solaire, vous pouvez facilement créer un nœud de capteur placé à l'extérieur.</p>
+<p>Carte de développement LoRa-E5 intégrant le module LoRa-E5 STM32WLE5JC qui supporte le protocole LoRaWAN sur la bande fréquence mondiale. Elle dispose de tous les GPIO du LoRa-E5, permettant l'implémentation de divers protocoles et interfaces, notamment RS-485, Grove, ensembles mâle/femelle, etc. Elle constitue une excellente solution pour des tests rapides et des prototypes rapides de vos projets IoT LoRa.</p>
+<p>La LoRa-E5 Dev Board intègre le module LoRa-E5 STM32WLE5JC. Le texte original présente ce module comme le premier à réunir la radio LoRa et le MCU sur une puce et lui attribue les certifications FCC et CE. Son cœur ARM Cortex-M4 et sa radio LoRa Semtech SX126X prennent en charge LoRaWAN et LoRa sur plusieurs bandes mondiales, ainsi que les modulations (G)FSK, BPSK, (G)MSK et LoRa.</p>
+<p>En savoir plus sur <a href="https://wiki.seeedstudio.com/LoRa-E5_STM32WLE5JC_Module/">LoRa-E5</a> ici.</p>
+<p>En terrain dégagé, la carte LoRa-E5 Dev Board offre une portée maximale de 10km. En mode WOR, le courant de veille du module LoRa-E5 descend à 2.1 uA. La carte industrielle fonctionne de -40 ℃ à 85℃, avec une sensibilité de -116.5 dBm à -136 dBm et une puissance de sortie maximale de +20.8dBm sous 3.3V.</p>
+<p>LoRa-E5 Dev Board possède également de riches interfaces. Développé pour débloquer toutes les fonctionnalités du module LoRa-E5, LoRa-E5 Dev Board a mené 28 broches complètes de LoRa-E5 et fournit des interfaces riches, y compris des connecteurs Grove, terminal RS-485, en-têtes de broches mâle/femelle pour vous permettre de connecter des capteurs et des modules avec différents connecteurs et protocoles de données, en économisant votre temps sur la soudure par fil. Vous pouvez également alimenter facilement la carte en connectant le support de batterie avec 2 piles AA, permettant une utilisation temporaire en l'absence d'une source d'alimentation externe. Il s'agit d'une carte conviviale pour des tests faciles et un prototypage rapide.</p>
+<p>Puisque LoRa-E5 est un composant LoRaWAN avec un microcontrôleur, il existe trois méthodes principales pour utiliser le plateau de développement LoRa-E5 :</p>
+<p>1: Connecter le plateau de développement LoRa-E5 au PC via USB et contrôler par des commandes AT</p>
+<p>Il y a une fonction USB vers UART intégrée sur la carte, vous pouvez simplement connecter la carte LoRa-E5 Dev Board à votre PC avec un câble USB type C, et utiliser un logiciel de communication sérielle pour envoyer des commandes AT et lire les données depuis la carte</p>
+<p>2: Connecter le plateau de développement LoRa-E5 à une autre carte principale via UART et contrôler par des commandes AT</p>
+<p>Par exemple, connectez le board LoRa-E5 au Seeeduino XIAO et au board d'extension via UART, puis envoyez des commandes AT et lisez les données depuis le Seeeduino XIAO à l'aide du moniteur série de l'IDE Arduino.</p>
+<p>3 : Développer l'application utilisateur en utilisant SDK</p>
+<p>Concevez votre propre carte LoRa avec fonction MCU en utilisant STM32Cube Programmer, outil officiellement fourni par STMicroelectronics. Pour télécharger cette ressource SDK, veuillez consulter les ressources dans « Apprendre et Documentation » ci-dessous.</p>
+<p>Grâce à toutes les fonctionnalités mentionnées ci-dessus, la carte LoRa-E5 Dev Board sera une excellente solution pour le développement, les tests, les prototypes et les applications dans des scénarios IoT à longue distance et à faible consommation d'énergie, tels que l'agriculture intelligente, les bureaux intelligents et les industries intelligentes.</p>
+<p>Si vous n'êtes pas familiarisé avec la technologie LoRa et LoRaWAN, consultez ce blog <a href="https://www.seeedstudio.com/blog/2020/08/03/lorapedia-an-introduction-of-lora-and-lorawan-technology/">LoRapedia</a> en détail.</p>
+<h2 id="features"><strong>Caractéristiques</strong><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
+<hr/>
+<ul>
+<li>Consommation ultra-basse d'énergie et haute performance</li>
+<li>Tests faciles et prototypage rapide</li>
+<li>Communication CAN FD</li>
+<li>Interface RS485</li>
+<li>Plan fréquence global LoRaWAN et loRa pris en charge</li>
+<li>Portée maximale de 10km en terrain dégagé dans des conditions idéales</li>
+</ul>
+<h2 id="part-list"><strong>Liste des composants</strong><a class="headerlink" href="#part-list" title="Lien permanent">¶</a></h2>
+<hr/>
+<ul>
+<li>Carte de développement LoRa-E5 CAN FD</li>
+<li>Antenne (EU868/US915)</li>
+<li>Boîtier étanche</li>
+</ul>
+<h2 id="harware-overview"><strong>APERÇU HARDWARE</strong><a class="headerlink" href="#harware-overview" title="Lien permanent">¶</a></h2>
+<hr/>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
+<p>En-tête 1 - 2x9</p>
+<p>Interface 2 - SWD</p>
+<p>3 - Connecteur USB de type C</p>
+<p>4 - Bouton utilisateur - Branché sur PB3</p>
+<p>5 - Connecteur d'entrée CAN &amp; 485 &amp; alimentation</p>
+<p>6 - Interrupteur de 120Ω pour la bus CAN</p>
+<p>7 - Interrupteur d'alimentation</p>
+<p>Batterie Lipo 8 - 3.7V </p>
+<p>9 - Entrée solaire, 4.5~6V</p>
+<p>A - Antenne</p>
+<p>B - Bouton de réinitialisation</p>
+<p>C/D - Connecteur Grove pour UART et I2C</p>
+<p>E - Bouton de démarrage</p>
+<p>F - Indicateurs LED pour le bus CAN</p>
+<h2 id="specification"><strong>SPECIFICATION</strong><a class="headerlink" href="#specification" title="Lien permanent">¶</a></h2>
+<hr/>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Spécifications</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alimentation électrique</td>
+<td>5V/USB, 3.7V Batterie Lipo, 4.5~28V entrée DC</td>
+</tr>
+<tr>
+<td>Tension d'entrée</td>
+<td>3.3V</td>
+</tr>
+<tr>
+<td>Puissance d'émission</td>
+<td>Jusqu'à 20.8dBm à 3.3V</td>
+</tr>
+<tr>
+<td>Fréquence</td>
+<td>EU868 / US915 / AU915 / AS923 / KR920 / IN865</td>
+</tr>
+<tr>
+<td>Protocole</td>
+<td>LoRaWAN</td>
+</tr>
+<tr>
+<td>Sensibilité</td>
+<td>116.5dBm ~ -136dBm</td>
+</tr>
+<tr>
+<td>Modulation</td>
+<td>LoRa, (G)FSK, (G)MSK, BPSK</td>
+</tr>
+<tr>
+<td>Vitesse CAN 2.0</td>
+<td>Jusqu’à 1Mb/s</td>
+</tr>
+<tr>
+<td>Débit CAN FD</td>
+<td>Jusqu’à 5Mb/s</td>
+</tr>
+</tbody>
+</table>
+<h2 id="application"><strong>APPLICATION</strong><a class="headerlink" href="#application" title="Lien permanent">¶</a></h2>
+<hr/>
+<ul>
+<li>Un scénario typique d'utilisation de LoRa, à savoir la création d'un réseau de capteurs LoRa. Un grand nombre de capteurs industriels sont transmis via le bus CAN. Grâce au plateau de développement Lora-E5 pour bus CAN, vous pouvez utiliser la fonction de bus CAN intégrée pour lire les capteurs et envoyer les données par LoRa.</li>
+<li>Puisque la carte peut recevoir une tension d'entrée comprise entre 5 et 28V, l'utilisateur peut connecter la carte à l'interface OBD, récupérer les données du véhicule et les envoyer via LoRa</li>
+</ul>
+<h3 id="application-notes"><em><strong>Remarques concernant la demande</strong></em><a class="headerlink" href="#application-notes" title="Lien permanent">¶</a></h3>
+<p><strong>1. Fournisseur AT Firmware</strong></p>
+<p>La série LoRa-E5 dispose d'un logiciel de commande AT intégré, qui supporte les protocoles LoRaWAN Class A/B/C et un plan de fréquences étendu : EU868/US915/AU915/AS923/KR920/IN865. Grâce à ce logiciel de commande AT, les développeurs peuvent facilement et rapidement concevoir leur prototype ou leur application.</p>
+<p>Le firmware de commande AT contient un chargeur de démarrage pour DFU et l'application AT. La broche "PB13/SPI_SCK/BOOT" est utilisée pour contrôler LoRa-E5 pour rester dans le chargeur d'amorçage ou sauter à l'application AT. Lorsque PB13 est HIGH, le module passe à l'application AT après la réinitialisation, avec un taux de baud par défaut de 9600. Lorsque PB13 est LOW (Appuyez sur le bouton "Boot" sur LoRa-E5 Dev Board ou LoRa-E5 mini), le module restera dans le chargeur d'amorçage, et continuera à transmettre le caractère "C" tous les 1S au taux baud 115200.</p>
+<div class="admonition attention">
+<p class="admonition-title">Garde à vue</p>
+<div class="codehilite"><pre><span></span><code>- Factory AT Firmware is programmed with RDP(Read Protection) Level 1, developers need to remove RDP first with STM32Cube Programmer. Note that regression RDP to level 0 will cause a flash memory mass to erase and the Factory AT Firmware can't be restored again.
+- The "PB13/SPI_SCK/BOOT" pin on the LoRa-E5 module is just a normal GPIO, not the "BOOT0" pin of the MCU. This "PB13/SPI_SCK/BOOT" pin is used in the bootloader of the Factory AT firmware, to decide to jump to APP or stay in bootloader(for DFU). The real "BOOT0" pin doesn't pinout to the module, so users need to be careful when developing the low-power applications.
+</code></pre></div>
+</div>
+<p><strong>2. Configuration du clock</strong></p>
+<p>2.1 HSE </p>
+<ul>
+<li>
+<p>32MHz TCXO</p>
+</li>
+<li>
+<p>Alimentation TCXO : PB0-VDD_TCXO</p>
+</li>
+</ul>
+<p>2.2 LSE</p>
+<ul>
+<li>32.768KHz oscillateur cristal</li>
+</ul>
+<p><strong>3. Commutateur RF</strong></p>
+<p><strong>Module LoRa-E5 ONLY transmet par RFO_HP :</strong></p>
+<ul>
+<li>
+<p>Reception : PA4=1, PA5=0</p>
+</li>
+<li>
+<p>Émission (puissance élevée, mode SMPS) PA4=0, PA5=1</p>
+</li>
+</ul>
+<h2 id="getting-started"><strong>Premiers pas</strong><a class="headerlink" href="#getting-started" title="Lien permanent">¶</a></h2>
+<hr/>
+<h3 id="1-quick-start-of-at-commands"><em><strong>1. Démarrage rapide des commandes AT</strong></em><a class="headerlink" href="#1-quick-start-of-at-commands" title="Lien permanent">¶</a></h3>
+<h4 id="11-preparation">1.1 Préparation<a class="headerlink" href="#11-preparation" title="Lien permanent">¶</a></h4>
+<ul>
+<li>
+<p><strong>Étape 0.</strong> Installer <a href="https://sparks.gogo.co.nz/ch340.html">le conducteur pour CH340G</a></p>
+</li>
+<li>
+<p><strong>Étape 1.</strong> Connectez la plaque de développement LoRa-E5 à votre PC via un câble Type-C</p>
+</li>
+<li>
+<p><strong>Étape 2.</strong> Ouvrez un terminal série, par exemple le moniteur série Arduino. Sélectionnez le bon port COM, réglez le débit sur 9600 bauds et choisissez Both NL &amp; CR.</p>
+</li>
+<li>
+<p><strong>Étape 3.</strong> Essayer d'envoyer « AT » et vous verrez la réponse</p>
+</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
+<h4 id="12-basic-at-commands"><em><strong>1.2 Commandes AT de base</strong></em><a class="headerlink" href="#12-basic-at-commands" title="Lien permanent">¶</a></h4>
+<ul>
+<li>
+<p>AT+ID // Read all, DevAddr(ABP), DevEui(OTAA), AppEui(OTAA)</p>
+</li>
+<li>
+<p>AT+ID=DevAddr // Read DevAddr</p>
+</li>
+<li>
+<p>AT+ID=DevEui // Read DevEui</p>
+</li>
+<li>
+<p>AT+ID=AppEui // Read AppEui</p>
+</li>
+<li>
+<p>AT+ID=DevAddr,"devaddr" // Set new DevAddr</p>
+</li>
+<li>
+<p>AT+ID=DevEui,"deveui" // Set new DevEui</p>
+</li>
+<li>
+<p>AT+ID=AppEui,"appeui" // Set new AppEui</p>
+</li>
+<li>
+<p>AT+KEY=APPKEY,"16 bytes length key" // Change application session key</p>
+</li>
+<li>
+<p>AT+DR=band // Change the Band Plans</p>
+</li>
+<li>
+<p>AT+DR=SCHEME // Check current band</p>
+</li>
+<li>
+<p>AT+CH=NUM, 0-7 // Enable channel 0~7</p>
+</li>
+<li>
+<p>AT+MODE="mode" // Select work mode: LWOTAA, LWABP or TEST</p>
+</li>
+<li>
+<p>AT+JOIN // Send JOIN request</p>
+</li>
+<li>
+<p>AT+MSG="Data to send" // Use to send string format frame which is no need to be confirmed by the server</p>
+</li>
+<li>
+<p>AT+CMSG="Data to send" // Use to send string format frame which must be confirmed by the server</p>
+</li>
+<li>
+<p>AT+MSGHEX="xx xx xx xx" // Use to send hex format frame which is no need to be confirmed by the server</p>
+</li>
+<li>
+<p>AT+CMSGHEX="xx xx xx xx" // Use to send hex format frame which must be confirmed by the server</p>
+</li>
+</ul>
+<h4 id="13-connect-and-send-data-to-ttn">1.3 Connecter et envoyer des données vers TTN<a class="headerlink" href="#13-connect-and-send-data-to-ttn" title="Lien permanent">¶</a></h4>
+<ul>
+<li>Étape 1 : Charger sur le site TTN : <a href="https://www.thethingsnetwork.org">https://www.thethingsnetwork.org</a> et créer votre compte, puis accéder à « Console » et cliquer en premier sur « APPLICATIONS »</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
+<ul>
+<li>Étape 2 : Ajouter une demande</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
+<ul>
+<li>Step3: Copier la <code>APPLICATION EUIS</code> et cliquez sur le bouton "enregistrer l'appareil" pour ajouter votre appareil à TTN</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
+<ul>
+<li>
+<p>Step4: Envoyer la commande AT <code>AT+ID=DevEu</code>i pour obtenir votre EUI Device, envoyez la commande AT <code>AT+KEY=APPKEY,"11223344556677889900112233445566"</code> pour définir la clé de l'application, et envoyer la commande AT <code>AT+ID=AppEui,"APPLICATION EUIS you copy just now"</code> pour définir l'application EUI, enfin remplir tous ces EUIs et Key sur la page pour enregistrer votre appareil
+<div class="highlight"><pre><span></span><code>Tx: AT+ID=DevEui
+Rx: +ID: DevEui, 2C:F7:F1:20:24:90:16:1D
+Tx: AT+KEY=APPKEY,"11223344556677889900112233445566"
+Rx: +KEY: APPKEY 11223344556677889900112233445566
+Tx: AT+ID=AppEui,"70B3D57ED003F06A"
+Rx: +ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
+</code></pre></div>
+<img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
+</li>
+<li>
+<p>Étape 5 : Inscrire votre passerelle LoRaWAN sur le console TTN, reportez-vous à l'instruction indiquée dans <a href="https://wiki.seeedstudio.com/The-Things-Indoor-Gateway/#step-2-gateway-registration-on-ttn-console">Page du wiki The Things Indoor Gateway : Get Started with SenseCAP</a></p>
+</li>
+<li>
+<p>Étape 6 : Tapez la commande AT suivante pour vous connecter à TTN</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>Tx: AT+ID
+Rx: +ID: DevAddr, 24:90:16:1D
++ID: DevEui, 2C:F7:F1:20:24:90:16:1D
++ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
+
+Tx: AT+DR=EU868
+Rx: +DR: EU868
+
+Tx: AT+CH=NUM,0-2
+Rx: +CH: NUM, 0-2
+
+// If you are using US915 FSB2
+// Tx: AT+DR=US915
+// Rx: +DR: US915
+// Tx: AT+CH=NUM,8-15
+// Rx: +CH: NUM, 8-15
+
+Tx: AT+MODE=LWOTAA
+Rx: +MODE: LWOTAA
+
+Tx: AT+JOIN
+Rx: +JOIN: Start
++JOIN: NORMAL
++JOIN: Network joined
++JOIN: NetID 000013 DevAddr 26:01:5F:66
++JOIN: Done
+</code></pre></div>
+<p>Si vous voyez <code>+JOIN: Network joined</code> dans votre console série, félicitations, votre appareil est déjà connecté à TTN ! Vous pouvez également vérifier l'état de votre appareil sur la page « aperçu ».</p>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
+<ul>
+<li>Étape 7 : Tapez la commande AT suivante pour envoyer les données au TTN</li>
+</ul>
+<div class="highlight"><pre><span></span><code>// send string "HELLO" to TTN 
+Tx: AT+MSG=HELLO
+Rx: +MSG: Start
++MSG: FPENDING
++MSG: RXWIN2, RSSI -112, SNR -1.0
++MSG: Done
+// send hex "00 11 22 33 44" 
+Tx: AT+MSGHEX="00 11 22 33 44"
+Rx: +MSGHEX: Start
++MSGHEX: Done
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
+<ul>
+<li>Étape 8 : Pour plus d'informations sur les commandes AT, reportez-vous à <a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">Spécification des commandes AT LoRa-E5</a></li>
+</ul>
+<h3 id="2-develop-with-stm32cube-mcu-package"><em><strong>2. Élaborer avec STM32Cube MCU Package</strong></em><a class="headerlink" href="#2-develop-with-stm32cube-mcu-package" title="Lien permanent">¶</a></h3>
+<p>Cette section explique comment créer un nœud terminal LoRaWAN sur LoRa-E5 Mini ou LoRa-E5 Dev Board avec le SDK STM32Cube MCU pour STM32WL, puis rejoindre le réseau LoRaWAN et envoyer des données.</p>
+<div class="admonition attention">
+<p class="admonition-title">Garde à vue</p>
+<p>Veuillez lire d'abord la section <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#21-erase-factory-at-firmware">Effacer le firmware AT de fabrication</a>, car, si nous devons effacer le firmware AT de fabrication avant de programmer avec l'SDK, cet effacement ne peut pas être réversé.</p>
+</div>
+<h4 id="21-preparations">2.1 Préparations<a class="headerlink" href="#21-preparations" title="Lien permanent">¶</a></h4>
+<p>Logiciels :</p>
+<ul>
+<li>
+<p>Installez <a href="https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-ides/stm32cubeide.html">STM32CubeIDE (compilation et débogage)</a></p>
+</li>
+<li>
+<p>Installez <a href="https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stm32cubeprog.license=1614563305396.product=STM32CubePrg-W64.version=2.6.0.html">STM32CubeProgrammer (programmation des STM32)</a></p>
+</li>
+<li>
+<p>Téléchargez et décompressez <a href="https://my.st.com/content/my_st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubewl.license=1608693595598.product=STM32CubeWL.version=1.0.0.html#overview">Pack STM32Cube MCU pour STM32WL (SDK)</a></p>
+</li>
+</ul>
+<p>Matériel :</p>
+<ul>
+<li>
+<p>Passerelle LoRaWAN reliée à un serveur réseau LoRaWAN, par exemple TTN</p>
+</li>
+<li>
+<p>ST-Link connecté à l'interface SWD.</p>
+</li>
+</ul>
+<h4 id="22-gpio-configuration-overview">2.2 Aperçu de la configuration des GPIO<a class="headerlink" href="#22-gpio-configuration-overview" title="Lien permanent">¶</a></h4>
+<ul>
+<li>Comme la conception matérielle de la série LoRa-E5 diffère un peu de celle du NUCLEO-WL55JC, la plateforme de développement STM32WL55JC officielle de ST, les développeurs doivent réconfigurer certains GPIO afin d'adapter l'exemple de SDK à la série LoRa-E5. Nous avons déjà réconfiguré les GPIO dans cet exemple, mais nous pensons qu'il est nécessaire de souligner les différences.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Étiquette d'exemple SDK</th>
+<th>GPIO de NUCLEO-WL55JC</th>
+<th>GPIO de LoRa-E5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF_CTRL1</td>
+<td>PC4</td>
+<td>PA4</td>
+</tr>
+<tr>
+<td>RF_CTRL2</td>
+<td>PC5</td>
+<td>PA5</td>
+</tr>
+<tr>
+<td>RF_CTRL3</td>
+<td>PC3</td>
+<td>Aucun</td>
+</tr>
+<tr>
+<td>BUT1</td>
+<td>PA0</td>
+<td>PB13 (bouton de bottes)</td>
+</tr>
+<tr>
+<td>BUT2</td>
+<td>PA1</td>
+<td>Aucun</td>
+</tr>
+<tr>
+<td>BUT3</td>
+<td>PC6</td>
+<td>Aucun</td>
+</tr>
+<tr>
+<td>LED1</td>
+<td>PB15</td>
+<td>Aucun</td>
+</tr>
+<tr>
+<td>LED2</td>
+<td>PB9</td>
+<td>PB5</td>
+</tr>
+<tr>
+<td>LED3</td>
+<td>PB11</td>
+<td>Aucun</td>
+</tr>
+<tr>
+<td>DBG1</td>
+<td>PB12</td>
+<td>PA0 (Bouton D0)</td>
+</tr>
+<tr>
+<td>DBG2</td>
+<td>PB13</td>
+<td>PB10</td>
+</tr>
+<tr>
+<td>DBG3</td>
+<td>PB14</td>
+<td>PB3</td>
+</tr>
+<tr>
+<td>DBG4</td>
+<td>PB10</td>
+<td>PB4</td>
+</tr>
+<tr>
+<td>Usart</td>
+<td>Usart2(PA2/PA3)</td>
+<td>Usart1(PB6/PB7)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="23-build-the-lorawan-end-node-example">2.3 Construire l'exemple de nœud LoRaWAN<a class="headerlink" href="#23-build-the-lorawan-end-node-example" title="Lien permanent">¶</a></h4>
+<ul>
+<li>
+<p>Téléchargez et copiez <a href="https://github.com/seeed-lora/LoRa-E5-LoRaWAN-End-Node.git">Cette repo</a> dans le dossier SDK <code>en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN</code> et remplacez le dossier d'origine <code>en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node</code></p>
+</li>
+<li>
+<p>Ouvrez l'exemple <code>LoRaWAN_End_Node</code> avec <code>STM32CubeIDE</code>, en double-cliquant sur le fichier <code>LoRaWAN_End_Node\STM32CubeIDE\.project</code></p>
+</li>
+<li>
+<p>Cliquez sur <code>Build Debug</code> pour cet exemple, cela devrait fonctionner sans erreur</p>
+</li>
+</ul>
+<p><img alt="build" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
+<h4 id="24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region">2.4 Modifier votre appareil EUI, application EUI, application KEY et votre région LoRawan<a class="headerlink" href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" title="Lien permanent">¶</a></h4>
+<ul>
+<li>Veuillez suivre les instructions <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#13-connect-and-send-data-to-ttn">guide</a> pour configurer votre application TTN, obtenez votre EUI de l'application et copiez-le dans la définition macro <code>LORAWAN_JOIN_EUI</code> de <code>LoRaWAN/App/se-identity.h</code>, par exemple, mon EUI de l'application est <code>70 B3 D5 7E D0 03 F0 6A</code> :</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/se-identity.h</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * App/Join server IEEE EUI (big endian)</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_JOIN_EUI                                   { 0x70, 0xB3, 0xD5, 0x7E, 0xD0, 0x03, 0xF0, 0x6A }</span>
+</code></pre></div>
+<ul>
+<li>Vous pouvez également modifier votre EUI du dispositif et votre clé d'application en définissant les macros <code>LORAWAN_DEVICE_EUI</code> et <code>LORAWAN_NWK_KEY</code> dans <code>LoRaWAN/App/se-identity.h</code>, n'oubliez pas de vérifier que <code>LORAWAN_DEVICE_EUI</code> et <code>LORAWAN_NWK_KEY</code> correspondent aux valeurs de <code>Device EUI</code> et <code>App Key</code> dans le panneau du TTN.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/se-identity.h</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * end-device IEEE EUI (big endian)</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_DEVICE_EUI                                 { 0x00, 0x80, 0xE1, 0x15, 0x00, 0x07, 0x4C, 0xD5 }</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * Network root key</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_NWK_KEY                                    2B,7E,15,16,28,AE,D2,A6,AB,F7,15,88,09,CF,4F,3C</span>
+</code></pre></div>
+<p><img alt="" src="https://github.com/seeed-lora/LoRa-E5-LoRaWAN-End-Node/blob/master/Doc/key.png?raw=true"/></p>
+<ul>
+<li>La région LoRaWAN par défaut est <code>EU868</code>, vous pouvez la modifier en définissant la macro <code>ACTIVE_REGION</code> dans <code>LoRaWAN/App/lora_app.h</code></li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/lora_app.h</span>
+
+<span class="cm">/* LoraWAN application configuration (Mw is configured by lorawan_conf.h) */</span>
+<span class="cm">/* Available: LORAMAC_REGION_AS923, LORAMAC_REGION_AU915, LORAMAC_REGION_EU868, LORAMAC_REGION_KR920, LORAMAC_REGION_IN865, LORAMAC_REGION_US915, LORAMAC_REGION_RU864 */</span>
+<span class="cp">#define ACTIVE_REGION                               LORAMAC_REGION_EU868</span>
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
+<ul>
+<li>Après modification, veuillez <strong>Reconstituer l'exemple</strong> et programmez votre LoRa-E5. Ouvrez <code>STM32CubeProgrammer</code>, connectez le ST-LINK à votre PC, maintenez <code>RESET Button</code> de votre appareil, puis cliquez sur <code>Connect</code> et relâchez <code>RESET Button</code> :</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
+<ul>
+<li>Vérifiez que la protection d'entrée en lecture soit <code>AA</code>, si elle est affichée comme <code>BB</code>, sélectionnez <code>AA</code> et cliquez sur <code>Apply</code> :</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
+<ul>
+<li>Allez maintenant sur la page <code>Erasing &amp; Programming</code>, sélectionnez le chemin de votre fichier hexa (mon chemin est <code>E:\en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node\STM32CubeIDE\LoRaWAN_End_Node_Debug.hex</code>), sélectionnez les options de programmation comme dans la figure suivante, puis cliquez sur <code>Start Programming</code> ! Une fois la programmation terminée,</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
+<h4 id="25-connect-to-ttn">2.5 Connecter à TTN<a class="headerlink" href="#25-connect-to-ttn" title="Lien permanent">¶</a></h4>
+<ul>
+<li>Si votre passerelle LoRaWAN et TTN sont configurées, le LoRa-E5 se joint avec succès après réinitialisation ! Un paquet LoRaWAN de confirmation est envoyé à TTN toutes les 30 secondes. Les logs suivants apparaissent alors sur le port série si la connexion est réussie :</li>
+</ul>
+<div class="highlight"><pre><span></span><code>APP_VERSION:        V1.0.0
+MW_LORAWAN_VERSION: V2.2.1
+MW_RADIO_VERSION:   V0.6.1
+###### OTAA ######
+###### AppKey:  2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### NwkKey:  2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### ABP  ######
+###### AppSKey: 2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### NwkSKey: 2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### DevEui:  00-80-E1-15-00-07-4C-D5
+###### AppEui:  70-B3-D5-7E-D0-03-F0-6A
+0s045:TX on freq 868100000 Hz at DR 0
+1s550:MAC txDone
+6s572:RX_1 on freq 868100000 Hz at DR 0
+6s779:MAC rxTimeOut
+7s572:RX_2 on freq 869525000 Hz at DR 0
+7s709:PRE OK
+8s246:HDR OK
+9s393:MAC rxDone
+
+###### = JOINED = OTAA =====================
+30s068:temp= 25
+30s068:VDDA= 254
+30s069:TX on freq 868500000 Hz at DR 0
+30s082:SEND REQUEST
+31s728:MAC txDone
+32s750:RX_1 on freq 868500000 Hz at DR 0
+32s957:MAC rxTimeOut
+33s706:RX_2 on freq 869525000 Hz at DR 3
+33s744:PRE OK
+33s815:HDR OK
+33s897:MAC rxDone
+
+###### ========== MCPS-Confirm =============
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
+<ul>
+<li>Salut ! Vous avez déjà connecté LoRa-E5 au réseau LoRaWAN ! Ne ratez pas de développer des applications fascinantes pour des nœuds LoRaWAN !</li>
+</ul>
+<h2 id="power-management"><strong>Gestion de l'alimentation</strong><a class="headerlink" href="#power-management" title="Lien permanent">¶</a></h2>
+<hr/>
+<p>Le système peut être alimenté de manière 3. </p>
+<ul>
+<li>Type C USB</li>
+<li>Batterie à lipo 3.7V</li>
+<li>4.5~28VDC via le terminal</li>
+</ul>
+<p>Pour économiser de l'énergie, le système dispose de deux branches 3.3V contrôlées par des MOSFET. </p>
+<ul>
+<li>3.3V alimentation pour CAN et 485</li>
+<li>Sortie de Grove 3.3V</li>
+</ul>
+<p>Les schémas présentés ci-dessous,</p>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
+<ul>
+<li>Pour activer l'alimentation 3.3V pour CAN/485, veuillez configurer PA9 en état HIGH.</li>
+<li>Pour activer l'alimentation 3.3V pour le Grove, veuillez configurer PB10 en état HIGH</li>
+</ul>
+<h2 id="can-fd-usage"><strong>Utilisation du CAN FD</strong><a class="headerlink" href="#can-fd-usage" title="Lien permanent">¶</a></h2>
+<hr/>
+<p>La carte de développement LoRa E5 CAN FD prend en charge les protocoles de communication CAN FD et CAN 2.0. Nous utilisons un microcontrôleur GD32C103 doté de la fonction CAN FD comme contrôleur CAN ; nous avons développé un logiciel pour le GD32C103, permettant de lire et d'écrire le bus CAN FD via I2C. La vitesse du bus I2C est de 100kb/s.</p>
+<h3 id="features-of-can-bus"><em><strong>Fonctionnalités du bus CAN</strong></em><a class="headerlink" href="#features-of-can-bus" title="Lien permanent">¶</a></h3>
+<ul>
+<li>I2C Adresse: 0x41</li>
+<li>Taux I2C: 100kb/s</li>
+<li>Vitesse maximale de CAN FD : 5Mb/s</li>
+</ul>
+<h3 id="register-address"><em><strong>Adresse de registre</strong></em><a class="headerlink" href="#register-address" title="Lien permanent">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>ADDRESS</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x09</td>
+<td>Configuration CAN</td>
+</tr>
+<tr>
+<td>0x05</td>
+<td>Envoyer un cadre</td>
+</tr>
+<tr>
+<td>0x04</td>
+<td>Vérifier si la liaison CAN reçoit un cadre</td>
+</tr>
+<tr>
+<td>0x06</td>
+<td>Lire les informations de base d'un cadre CAN</td>
+</tr>
+<tr>
+<td>0x07</td>
+<td>Lire les premiers 32 octets d'un cadre CAN</td>
+</tr>
+<tr>
+<td>0x08</td>
+<td>Lire les prochains 32 octets d'un cadre CAN (si disponible)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="configuring-can-fd"><em><strong>Configuration de CAN FD</strong></em><a class="headerlink" href="#configuring-can-fd" title="Lien permanent">¶</a></h3>
+<p>Avant de commencer à utiliser CAN FD, nous devons envoyer 49 cartes d'accès au contrôleur CAN FD.</p>
+<p>Ces données sont définies comme suit</p>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Adresse d'enregistrement, 0x09</td>
+</tr>
+<tr>
+<td>1-4</td>
+<td>Vitesse de bus CAN 2.0, 4 octets, précédés par 8 bits de l'ordre fort</td>
+</tr>
+<tr>
+<td>5-8</td>
+<td>Vitesse de données CANFD, 4 octets, précédés par les 8 bits de l'ordre supérieur</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Mask&amp;Filt0 flag, 0: Non défini, 1: Défini</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Indicateur de cadre étendu pour Mask&amp;Filt0, 1 pour un cadre étendu, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>11-14</td>
+<td>Mask0, octets 4</td>
+</tr>
+<tr>
+<td>15-18</td>
+<td>Filt0, 4 octets</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Mask&amp;Filt0 flag, 0: Non défini, 1: Défini</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Indicateur de cadre étendu pour Mask&amp;Filt0, 1 pour un cadre étendu, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>21-24</td>
+<td>Mask0, octets 4</td>
+</tr>
+<tr>
+<td>25-28</td>
+<td>Filt0, 4 octets</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Mask&amp;Filt0 flag, 0: Non défini, 1: Défini</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Indicateur de cadre étendu pour Mask&amp;Filt0, 1 pour un cadre étendu, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>31-34</td>
+<td>Mask0, octets 4</td>
+</tr>
+<tr>
+<td>35-38</td>
+<td>Filt0, 4 octets</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Mask&amp;Filt0 flag, 0: Non défini, 1: Défini</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Indicateur de cadre étendu pour Mask&amp;Filt0, 1 pour un cadre étendu, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>41-44</td>
+<td>Mask0, octets 4</td>
+</tr>
+<tr>
+<td>45-48</td>
+<td>Filt0, 4 octets</td>
+</tr>
+</tbody>
+</table>
+<h3 id="send-a-can-frame"><em><strong>Envoyer un cadre CAN</strong></em><a class="headerlink" href="#send-a-can-frame" title="Lien permanent">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Adresse d'enregistrement, 0x05</td>
+</tr>
+<tr>
+<td>1-4</td>
+<td>ID du cadre CAN</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Indicateur de cadre distant, 1 pour un cadre distant, 0 pour un cadre de données</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Cadre extérieur ou standard, 1 pour un cadre extérieur, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Indicateur CAN FD, 1 pour un cadre CAN FD, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Longueur du cadre de données</td>
+</tr>
+<tr>
+<td>9-n</td>
+<td>Données</td>
+</tr>
+</tbody>
+</table>
+<h3 id="read-a-can-frame"><em><strong>Lire un cadre CAN</strong></em><a class="headerlink" href="#read-a-can-frame" title="Lien permanent">¶</a></h3>
+<p>Avant de lire les données du bus CAN, il faut vérifier si le bus CAN a reçu des données.</p>
+<p>Nous pouvons lire l'enregistrement 0x04 pour vérifier le nombre de données reçues par CAN Bus. Si le numéro retourné n'est pas 0, cela signifie que CAN Bus a reçu des données.</p>
+<p>Premièrement, nous devons lire 8 octets de données à partir du registre 0x06, qui constitue le contenu de base d'un cadre CAN. Les définitions de ces 8 données sont les suivantes.</p>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-3</td>
+<td>ID du cadre CAN</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cadre extérieur ou standard, 1 pour un cadre extérieur, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Indicateur de cadre distant, 1 pour un cadre distant, 0 pour un cadre de données</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Indicateur CAN FD, 1 pour un cadre CAN FD, 0 pour un cadre standard</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Longueur du cadre de données</td>
+</tr>
+</tbody>
+</table>
+<p>Si la longueur des données est inférieure à 32, par exemple N, alors il faut demander N octets au registre 0x07, et cette partie de données correspond aux données du cadre CAN.</p>
+<p>Si la longueur des données est supérieure à 32, comme N, alors nous devons d'abord demander 32 données du registre 0x07, puis N-32 des données du registre 0x08.</p>
+<h2 id="application-notes_1"><strong>NOTES DE DEMANDE</strong><a class="headerlink" href="#application-notes_1" title="Lien permanent">¶</a></h2>
+<hr/>
+<ul>
+<li>LoRa-E5 ne supporte que le mode de sortie à haute puissance, vous ne pouvez donc pas utiliser ces définitions macro dans <code>radio_board_if.h</code> :</li>
+</ul>
+<div class="highlight"><pre><span></span><code>#define RBI_CONF_RFO     RBI_CONF_RFO_LP_HP
+// or
+#define RBI_CONF_RFO     RBI_CONF_RFO_LP
+</code></pre></div>
+<p>Plus de démos à venir...</p>
+<h2 id="schematic-online-viewer"><em><strong>Schéma interactif</strong></em><a class="headerlink" href="#schematic-online-viewer" title="Lien permanent">¶</a></h2>
+<hr/>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/lora_e5_can_res/raw/main/CANBED-LORA.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+
+<h2 id="resources"><strong>Ressources</strong><a class="headerlink" href="#resources" title="Lien permanent">¶</a></h2>
+<hr/>
+<p>Fiche technique de la plaque de développement LoRa-E5 CAN FD :</p>
+<ul>
+<li><a href="https://github.com/Longan-Labs/lora_e5_can_res/raw/main/CANBED-LORA.zip">Schémas au format Eagle</a></li>
+</ul>
+<p>Fiche technique LoRa-E5 : </p>
+<ul>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20module%20datasheet_V1.0.pdf">Fiche technique et spécifications LoRa-E5</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">Spécification des commandes AT LoRa-E5</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/STM32WLE5JC%20Datasheet.pdf">Fiche technique STM32WLE5JC </a></p></p>
+</li>
+</ul>
+<p>Certifications LoRa-E5 :</p>
+<ul>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20Certification%20CE-VOC-RED.pdf">Certification LoRa-E5-HF CE-VOC-RED</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20FCC%20Certification%20-DSS.pdf">Certification FCC LoRa-E5-HF - DSS</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20FCC%20Certification%20-DTS.pdf">Certification FCC LoRa-E5-HF - DTS</a></p></p>
+</li>
+</ul>
+<p>SDK pertinent : </p>
+<ul>
+<li><p><a href="https://my.st.com/content/my_st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubewl.license=1608693595598.product=STM32CubeWL.version=1.0.0.html#overview" target="_blank">Package MCU STM32Cube pour la série STM32WL</a></p></li>
+</ul>
+<h2 id="tech-support"><em><strong>Assistance technique</strong></em><a class="headerlink" href="#tech-support" title="Lien permanent">¶</a></h2>
+<hr/>
+<p>Veuillez soumettre toute question technique à notre <a href="http://forum.seeedstudio.com/">forum</a>.</p>
+<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2017 Longan Labs
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3575 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="LoRa E5 — お使いの製品のピン配置、設定手順、サンプルコードを確認できます。">
+      
+      
+        <meta name="author" content="Stephen Lo">
+      
+      
+        <link rel="canonical" href="https://docs.longan-labs.cc/ja/lora_e5/">
+      
+      
+        <link rel="prev" href="../1030022/">
+      
+      
+        <link rel="next" href="../can_esp32/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>LoRa E5 · 製品ガイド - Longan Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/longan.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","UA-101995557-1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","UA-101995557-1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=UA-101995557-1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  
+  
+    
+      <link rel="alternate" hreflang="en" href="https://docs.longan-labs.cc/lora_e5/">
+    
+      <link rel="alternate" hreflang="zh-Hans" href="https://docs.longan-labs.cc/zh/lora_e5/">
+    
+      <link rel="alternate" hreflang="fr" href="https://docs.longan-labs.cc/fr/lora_e5/">
+    
+      <link rel="alternate" hreflang="de" href="https://docs.longan-labs.cc/de/lora_e5/">
+    
+      <link rel="alternate" hreflang="es" href="https://docs.longan-labs.cc/es/lora_e5/">
+    
+      <link rel="alternate" hreflang="it" href="https://docs.longan-labs.cc/it/lora_e5/">
+    
+      <link rel="alternate" hreflang="ja" href="https://docs.longan-labs.cc/ja/lora_e5/">
+    
+    <link rel="alternate" hreflang="x-default" href="https://docs.longan-labs.cc/lora_e5/">
+    <script src="../javascripts/language.js" data-lang="ja"
+            data-pages='{"de": {"canonical": "https://docs.longan-labs.cc/de/lora_e5/", "href": "../../de/lora_e5/", "name": "Deutsch", "tag": "de"}, "en": {"canonical": "https://docs.longan-labs.cc/lora_e5/", "href": "../../lora_e5/", "name": "English", "tag": "en"}, "es": {"canonical": "https://docs.longan-labs.cc/es/lora_e5/", "href": "../../es/lora_e5/", "name": "Espa\u00f1ol", "tag": "es"}, "fr": {"canonical": "https://docs.longan-labs.cc/fr/lora_e5/", "href": "../../fr/lora_e5/", "name": "Fran\u00e7ais", "tag": "fr"}, "it": {"canonical": "https://docs.longan-labs.cc/it/lora_e5/", "href": "../../it/lora_e5/", "name": "Italiano", "tag": "it"}, "ja": {"canonical": "https://docs.longan-labs.cc/ja/lora_e5/", "href": "./", "name": "\u65e5\u672c\u8a9e", "tag": "ja"}, "zh": {"canonical": "https://docs.longan-labs.cc/zh/lora_e5/", "href": "../../zh/lora_e5/", "name": "\u7b80\u4f53\u4e2d\u6587", "tag": "zh-Hans"}}'></script>
+  
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#features" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href=".." title="Longan Docs" class="md-header__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Longan Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              LoRa E5 · 製品ガイド
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      
+  <details class="ll-languages">
+    <summary aria-label="言語切り替え">
+      <span class="md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      JA
+    </summary>
+    <div>
+      
+        <a href="../../lora_e5/" data-lang-link="en" lang="en"
+           >English</a>
+      
+        <a href="../../zh/lora_e5/" data-lang-link="zh" lang="zh-Hans"
+           >简体中文</a>
+      
+        <a href="../../fr/lora_e5/" data-lang-link="fr" lang="fr"
+           >Français</a>
+      
+        <a href="../../de/lora_e5/" data-lang-link="de" lang="de"
+           >Deutsch</a>
+      
+        <a href="../../es/lora_e5/" data-lang-link="es" lang="es"
+           >Español</a>
+      
+        <a href="../../it/lora_e5/" data-lang-link="it" lang="it"
+           >Italiano</a>
+      
+        <a href="./" data-lang-link="ja" lang="ja"
+           aria-current="page">日本語</a>
+      
+    </div>
+  </details>
+
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Longan-Labs/docs_mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Longan Docs" class="md-nav__button md-logo" aria-label="Longan Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Longan Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Longan-Labs/docs_mkdocs" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Longan-Labs/docs_mkdocs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    製品ガイド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN バス
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CAN バス
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル CAN バスモジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../114992978/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル CAN FD モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030017/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    I2C CAN バスモジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed V1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed FD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030014/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M0
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030013/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed M4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030018/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed RP2040
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030019/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CANBed Dual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II CAN バス開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II CAN バス GPS 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD シールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030015/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OBD-II RF 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030016/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN バスシールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1030022/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ケース付き CANBed (ATmega32U4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    電子モジュール
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    電子モジュール
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LoRa E5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        特長
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        部品一覧
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#harware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ハードウェア概要
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SPECIFICATION
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APPLICATION
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="APPLICATION">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        アプリケーションノート
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        はじめに
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="はじめに">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quick-start-of-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. ATコマンドのクイックスタート
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. ATコマンドのクイックスタート">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 準備
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-basic-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 コマンドのATの基本
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-connect-and-send-data-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 データをTTNに接続して送信
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-develop-with-stm32cube-mcu-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. STM32Cube MCUパッケージの開発
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. STM32Cube MCUパッケージの開発">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-preparations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 準備
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-gpio-configuration-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 GPIO構成の概要
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-build-the-lorawan-end-node-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 LoRaWANエンドノード例の構築
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 デバイスEUI、アプリケーションEUI、アプリケーションKEY、およびLoRawan地域を変更
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-connect-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 TTNに接続
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        電力管理
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-fd-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN FD の使い方
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CAN FD の使い方">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#features-of-can-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANバスの特徴
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#register-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        レジスタアドレス
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuring-can-fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN FD の設定
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANフレームを送信
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANフレームを読み取る
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application-notes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        アプリケーションノート
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回路図ビューア
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        関連資料
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tech-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        技術サポート
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../can_esp32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wio ESP32 CAN 開発キット
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IRduino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heelight リレー
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040004/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    キーボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AHT20 温湿度センサー
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040005/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GPS/BDS モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    単4電池シールド
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040009/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Longan Core 01
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1050003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAN FD 搭載 Squama Ethernet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1040010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    シリアル RF モジュール
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards シリーズ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cards シリーズ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cards-system-summary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cards システムの概要
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    単4電池カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 32U4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ゲームボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    温度センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ブザーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011010/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    光センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    拡張ボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1017007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    センサー表示ボード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011008/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BME280 カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1014001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OLED 表示カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011007/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    回転角センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1016006/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    書き込み用カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1013001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carduino 328
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011027/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ボタン入力カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011029/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    赤外線受信カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011002/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    音センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PIR センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011012/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RTC カード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011021/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 軸センサーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012003/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    モータードライバーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1012001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    リレーカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1011032/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ライントレースカード
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ライセンス
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        特長
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        部品一覧
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#harware-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ハードウェア概要
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SPECIFICATION
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APPLICATION
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="APPLICATION">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#application-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        アプリケーションノート
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        はじめに
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="はじめに">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-quick-start-of-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. ATコマンドのクイックスタート
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. ATコマンドのクイックスタート">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-preparation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 準備
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-basic-at-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 コマンドのATの基本
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-connect-and-send-data-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 データをTTNに接続して送信
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-develop-with-stm32cube-mcu-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. STM32Cube MCUパッケージの開発
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. STM32Cube MCUパッケージの開発">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-preparations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 準備
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-gpio-configuration-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 GPIO構成の概要
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-build-the-lorawan-end-node-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 LoRaWANエンドノード例の構築
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 デバイスEUI、アプリケーションEUI、アプリケーションKEY、およびLoRawan地域を変更
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-connect-to-ttn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 TTNに接続
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        電力管理
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#can-fd-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN FD の使い方
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CAN FD の使い方">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#features-of-can-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANバスの特徴
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#register-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        レジスタアドレス
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuring-can-fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAN FD の設定
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#send-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANフレームを送信
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#read-a-can-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CANフレームを読み取る
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application-notes_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        アプリケーションノート
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#schematic-online-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        回路図ビューア
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        関連資料
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tech-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        技術サポート
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    <aside class="ll-translation">
+      機械翻訳を含みます。配線と仕様は英語原文でご確認ください。
+      <a href="../../lora_e5/" data-lang-link="en">英語原文</a>
+      
+        <p>英語版の概要では受信感度が -116.5 dBm、仕様表では 116.5 dBm です。符号はモジュールのデータシートでご確認ください。</p>
+      
+    </aside>
+  
+  
+                  
+
+
+
+  <h1>LoRa E5</h1>
+
+<div class="admonition warning ll-discontinued">
+<p class="admonition-title">生産終了</p>
+<p>この製品の通常生産は終了しました。引き続きご利用の方向けに本ガイドを公開しています。</p>
+<p>100 個以上の小ロット生産を承ります。お見積もりは <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a> までご連絡ください。</p>
+</div>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/102991697_Feature-02.png"/></p>
+<p>LoRa-E5 CAN FD開発キットは、<a href="https://www.seeedstudio.com/LoRa-E5-Wireless-Module-p-4745.html">LoRa-E5 STM32WLE5JC</a>の高性能を活用し、CAN FDおよびRS485通信を実現するためのコンパクトな開発ツールセットです。簡単な防水ケースおよび太陽光充電インターフェースを提供しており、屋外に設置するセンサーノードを簡単に構築できます。</p>
+<p>LoRa-E5 Dev Board は、グローバル周波数帯で LoRaWAN プロトコルをサポートする LoRa-E5 STM32WLE5JC モジュールを内蔵したものです。LoRa-E5 のすべての GPIO を露出しており、RS-485、Grove、マレ/フェムールヘッダーなど、さまざまなデータプロトコルおよびインターフェースをサポートします。LoRa IoT プロジェクトの迅速なテストおよびプロトタイピングに最適です。</p>
+<p>LoRa-E5 Dev Board は LoRa-E5 STM32WLE5JC モジュールを搭載しています。原文ではこのモジュールを LoRa 無線と MCU を一体化した世界初のシングルチップ製品と説明し、モジュールについて FCC と CE の認証に言及しています。ARM Cortex-M4 コアと Semtech SX126X の無線技術を使用し、世界各地の周波数帯で LoRaWAN と LoRa、変調方式 (G)FSK、BPSK、(G)MSK、LoRa に対応しています。</p>
+<p><a href="https://wiki.seeedstudio.com/LoRa-E5_STM32WLE5JC_Module/">LoRa-E5</a>について詳しくはここを参照してください。</p>
+<p>LoRa-E5 Dev Board の通信距離は見通しのよい場所で最大 10km です。搭載する LoRa-E5 モジュールのスリープ電流は WOR モードで最小 2.1 uA です。産業用の動作温度範囲は -40 ℃ ～ 85℃、受信感度は -116.5 dBm ～ -136 dBm、出力は 3.3V 時に最大 +20.8dBm です。</p>
+<p>LoRa-E5 Dev Board には豊富なインターフェースが備わっています。LoRa-E5 モジュールの全機能を活用するために開発された LoRa-E5 Dev Board は、LoRa-E5 の全 28 ピンを露出しており、Grove コネクタ、RS-485 ターミナル、マレ/フェムールピンヘッダーを提供しています。これにより、異なるコネクタとデータプロトコルを持つセンサーやモジュールに接続でき、ワイヤーのスoldering作業を省力化できます。また、2本のAAバッテリーを用いたバッテリーホルダーに接続することで、外部電源がなければ一時的に使用可能になります。これはテストや迅速なプロトタイピングに便利なユーザー向けボードです。</p>
+<p>LoRa-E5はMCUを備えたLoRaWANチップであるため、LoRa-E5 Dev Boardを以下の三つの方法で利用できます：</p>
+<p>1: LoRa-E5 Dev BoardをPCにUSBで接続し、ATコマンドで制御します</p>
+<p>ボードにはUSBからUARTへの機能が内蔵されています。LoRa-E5 Dev BoardをUSB Type-CケーブルでPCに接続し、シリアル通信ソフトウェアを使ってATコマンドを送信し、ボードからのデータを読み取ることができます</p>
+<p>2: LoRa-E5 Dev Boardを別のメインボードにUARTで接続し、ATコマンドで制御します</p>
+<p>たとえば、LoRa-E5 Dev BoardをSeeeduino XIAOおよび拡張ボードにUARTで接続し、Arduino IDEのシリアルモニタを介してATコマンドを送信し、Seeeduino XIAOからデータを読み出します。</p>
+<p>3:SDKを使用してユーザーアプリケーションを開発する</p>
+<p>STM32Cube Programmerを使用して、マイコン機能を備えた独自のLoRa開発ボードを作成できます。これはSTMicroelectronicsが提供する公式SDKです。このSDKリソースをダウンロードするには、下記の学習およびドキュメントの項目からリソースを確認してください。</p>
+<p>上記のすべての特徴を持つLoRa-E5 Dev Boardは、スマート農業、スマートオフィス、スマート産業といった長距離・超低消費電力IoTシナリオにおけるIoTデバイスの開発、テスト、プロトタイピング、応用において優れた選択肢になります</p>
+<p>LoRaおよびLoRaWAN技術に不慣れな場合は、以下のブログ<a href="https://www.seeedstudio.com/blog/2020/08/03/lorapedia-an-introduction-of-lora-and-lorawan-technology/">LoRapedia</a>を詳しく確認してください</p>
+<h2 id="features"><strong>特長</strong><a class="headerlink" href="#features" title="パーマリンク">¶</a></h2>
+<hr/>
+<ul>
+<li>超低消費電力かつ高性能</li>
+<li>簡単なテストと迅速なプロトタイピング</li>
+<li>CAN FD通信</li>
+<li>RS485インターフェイス</li>
+<li>グローバル LoRaWAN と loRa の周波数プランをサポート</li>
+<li>見通しのよい理想的な環境で最大 10km</li>
+</ul>
+<h2 id="part-list"><strong>部品一覧</strong><a class="headerlink" href="#part-list" title="パーマリンク">¶</a></h2>
+<hr/>
+<ul>
+<li>LoRa-E5 CAN FD開発ボード</li>
+<li>アンテナ(EU868/US915)</li>
+<li>防水ケース</li>
+</ul>
+<h2 id="harware-overview"><strong>ハードウェア概要</strong><a class="headerlink" href="#harware-overview" title="パーマリンク">¶</a></h2>
+<hr/>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/HW1.png"/></p>
+<p>1 - 2x9 ヘッダー</p>
+<p>2 - SWDインターフェイス</p>
+<p>3 - タイプC USBのconnnector</p>
+<p>4 - ユーザー用ボタン - PB3に接続</p>
+<p>5 - CAN&amp;485&amp;電源入力ケーブル</p>
+<p>6 - CANバス用120Ωスイッチ</p>
+<p>7 - 電源スイッチ</p>
+<p>8 - 3.7V Lipo電池 </p>
+<p>9 - 太陽入力、4.5~6V</p>
+<p>A - アンテナ</p>
+<p>B - リセットボタン</p>
+<p>C/D - UARTおよびI2C用Grove接続端子</p>
+<p>E - ブーツ ボタン</p>
+<p>F - CANバス用LEDインジケータ</p>
+<h2 id="specification"><strong>SPECIFICATION</strong><a class="headerlink" href="#specification" title="パーマリンク">¶</a></h2>
+<hr/>
+<table>
+<thead>
+<tr>
+<th>アイテム</th>
+<th>仕様</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>電源電圧</td>
+<td>5V/USB、3.7V Lipo電池、4.5~28V DCの入力</td>
+</tr>
+<tr>
+<td>電圧出力</td>
+<td>3.3V</td>
+</tr>
+<tr>
+<td>電力出力</td>
+<td>3.3Vで最大20.8dBm</td>
+</tr>
+<tr>
+<td>周波数</td>
+<td>EU868 / US915 / AU915 / AS923 / KR920 / IN865</td>
+</tr>
+<tr>
+<td>プロトコル</td>
+<td>LoRaWAN</td>
+</tr>
+<tr>
+<td>感度</td>
+<td>116.5dBm ~ -136dBm</td>
+</tr>
+<tr>
+<td>モジュレーション</td>
+<td>LoRa, (G)FSK, (G)MSK, BPSK</td>
+</tr>
+<tr>
+<td>CAN 2.0 速度</td>
+<td>最大 1Mb/s</td>
+</tr>
+<tr>
+<td>CAN FD ビットレート</td>
+<td>最大 5Mb/s</td>
+</tr>
+</tbody>
+</table>
+<h2 id="application"><strong>APPLICATION</strong><a class="headerlink" href="#application" title="パーマリンク">¶</a></h2>
+<hr/>
+<ul>
+<li>LoRaの一般的な使用シナリオは、LoRaセンサネットワークの構築です。産業界では多くのセンサがCANバスを介してデータを送信しています。Lora-E5 CANバス開発ボードを使用することで、ボード内にあるCANバス機能でセンサを読み取り、そのデータをLoRa経由で送信できます。</li>
+<li>回路板は5～28Vの入力を受け取れるため、ユーザーは回路板をOBDインターフェースに接続し、車のデータを取得してLoRa経由で送信できます</li>
+</ul>
+<h3 id="application-notes"><em><strong>アプリケーションノート</strong></em><a class="headerlink" href="#application-notes" title="パーマリンク">¶</a></h3>
+<p><strong>1. ファクトリーアットファームウェア</strong></p>
+<p>LoRa-E5シリーズは、LoRaWAN Class A/B/Cプロトコルおよび広範な周波数プラン（EU868/US915/AU915/AS923/KR920/IN865）をサポートするATコマンドファイアウンドを内蔵しています。このATコマンドファイアウンドにより、開発者はプロトタイプやアプリケーションを簡単にかつ迅速に構築できます。</p>
+<p>ATコマンドファームウェアにはDFU用のブートローダーとATアプリケーションが含まれています。「PB13/SPI_SCK/BOOT」ピンはLoRa-E5がブートローダー状態を維持するか、ATアプリケーションへジャンプするかを制御します。PB13がHIGHの場合、リセット後にデフォルトのバウドレート9600でATアプリケーションへジャンプします。PB13がLOWの場合（LoRa-E5 Dev BoardまたはLoRa-E5 miniの「Boot」ボタンを押下した場合）、モジュールはブートローダー状態を維持し、1秒ごとに115200のバウドレートで「C」文字を送信します</p>
+<div class="admonition attention">
+<p class="admonition-title">注意</p>
+<div class="codehilite"><pre><span></span><code>- Factory AT Firmware is programmed with RDP(Read Protection) Level 1, developers need to remove RDP first with STM32Cube Programmer. Note that regression RDP to level 0 will cause a flash memory mass to erase and the Factory AT Firmware can't be restored again.
+- The "PB13/SPI_SCK/BOOT" pin on the LoRa-E5 module is just a normal GPIO, not the "BOOT0" pin of the MCU. This "PB13/SPI_SCK/BOOT" pin is used in the bootloader of the Factory AT firmware, to decide to jump to APP or stay in bootloader(for DFU). The real "BOOT0" pin doesn't pinout to the module, so users need to be careful when developing the low-power applications.
+</code></pre></div>
+</div>
+<p><strong>2. クロック設定</strong></p>
+<p>2.1 HSE </p>
+<ul>
+<li>
+<p>32MHz TCXO</p>
+</li>
+<li>
+<p>TCXO電源：PB0-VDD_TCXO</p>
+</li>
+</ul>
+<p>2.2 LSE</p>
+<ul>
+<li>32.768KHz水晶発振器</li>
+</ul>
+<p><strong>3. RF スイッチ</strong></p>
+<p><strong>LoRa-E5モジュールONLYはRFO_HPによって送信します:</strong></p>
+<ul>
+<li>
+<p>受信: PA4=1, PA5=0</p>
+</li>
+<li>
+<p>送信（高出力、SMPS モード）PA4=0、PA5=1</p>
+</li>
+</ul>
+<h2 id="getting-started"><strong>はじめに</strong><a class="headerlink" href="#getting-started" title="パーマリンク">¶</a></h2>
+<hr/>
+<h3 id="1-quick-start-of-at-commands"><em><strong>1. ATコマンドのクイックスタート</strong></em><a class="headerlink" href="#1-quick-start-of-at-commands" title="パーマリンク">¶</a></h3>
+<h4 id="11-preparation">1.1 準備<a class="headerlink" href="#11-preparation" title="パーマリンク">¶</a></h4>
+<ul>
+<li>
+<p><strong>ステップ 0.</strong> のインストール <a href="https://sparks.gogo.co.nz/ch340.html">CH340G の運転者</a></p>
+</li>
+<li>
+<p><strong>ステップ1.</strong> LoRa-E5開発ボードをType-CケーブルでPCに接続</p>
+</li>
+<li>
+<p><strong>ステップ2。</strong> Arduino のシリアルモニターなどを開き、正しい COM ポートを選択します。ボーレートを 9600 に設定し、Both NL &amp; CR を選択します。</p>
+</li>
+<li>
+<p><strong>ステップ3。</strong>で「AT」を送信してみてください。応答が表示されます</p>
+</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/4.png"/></p>
+<h4 id="12-basic-at-commands"><em><strong>1.2 コマンドのATの基本</strong></em><a class="headerlink" href="#12-basic-at-commands" title="パーマリンク">¶</a></h4>
+<ul>
+<li>
+<p>AT+ID // Read all, DevAddr(ABP), DevEui(OTAA), AppEui(OTAA)</p>
+</li>
+<li>
+<p>AT+ID=DevAddr // Read DevAddr</p>
+</li>
+<li>
+<p>AT+ID=DevEui // Read DevEui</p>
+</li>
+<li>
+<p>AT+ID=AppEui // Read AppEui</p>
+</li>
+<li>
+<p>AT+ID=DevAddr,"devaddr" // Set new DevAddr</p>
+</li>
+<li>
+<p>AT+ID=DevEui,"deveui" // Set new DevEui</p>
+</li>
+<li>
+<p>AT+ID=AppEui,"appeui" // Set new AppEui</p>
+</li>
+<li>
+<p>AT+KEY=APPKEY,"16 bytes length key" // Change application session key</p>
+</li>
+<li>
+<p>AT+DR=band // Change the Band Plans</p>
+</li>
+<li>
+<p>AT+DR=SCHEME // Check current band</p>
+</li>
+<li>
+<p>AT+CH=NUM, 0-7 // Enable channel 0~7</p>
+</li>
+<li>
+<p>AT+MODE="mode" // Select work mode: LWOTAA, LWABP or TEST</p>
+</li>
+<li>
+<p>AT+JOIN // Send JOIN request</p>
+</li>
+<li>
+<p>AT+MSG="Data to send" // Use to send string format frame which is no need to be confirmed by the server</p>
+</li>
+<li>
+<p>AT+CMSG="Data to send" // Use to send string format frame which must be confirmed by the server</p>
+</li>
+<li>
+<p>AT+MSGHEX="xx xx xx xx" // Use to send hex format frame which is no need to be confirmed by the server</p>
+</li>
+<li>
+<p>AT+CMSGHEX="xx xx xx xx" // Use to send hex format frame which must be confirmed by the server</p>
+</li>
+</ul>
+<h4 id="13-connect-and-send-data-to-ttn">1.3 データをTTNに接続して送信<a class="headerlink" href="#13-connect-and-send-data-to-ttn" title="パーマリンク">¶</a></h4>
+<ul>
+<li>ステップ1: TTNウェブサイト<a href="https://www.thethingsnetwork.org">https://www.thethingsnetwork.org</a>にログインし、アカウントを作成し、「コンソール」にアクセスして、まず「APPLICATIONS」をクリックしてください</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/products/113990896/wiki/s2.1.png"/></p>
+<ul>
+<li>ステップ2:アプリケーションを追加する</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/2.png"/></p>
+<ul>
+<li>Step3: コピーする <code>APPLICATION EUIS</code> デバイスを登録するボタンをクリックし、デバイスをデバイスに追加します TTN</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/1.png"/></p>
+<ul>
+<li>
+<p>Step4: AT コマンドを送信する <code>AT+ID=DevEu</code>i でデバイスEUIを取得するには、ATコマンドを送信してください <code>AT+KEY=APPKEY,"11223344556677889900112233445566"</code> App Key を設定し、AT コマンドを送信 <code>AT+ID=AppEui,"APPLICATION EUIS you copy just now"</code> App EUI を設定するには、EUIs と Key をすべてのページに埋めて、デバイスを登録します。
+<div class="highlight"><pre><span></span><code>Tx: AT+ID=DevEui
+Rx: +ID: DevEui, 2C:F7:F1:20:24:90:16:1D
+Tx: AT+KEY=APPKEY,"11223344556677889900112233445566"
+Rx: +KEY: APPKEY 11223344556677889900112233445566
+Tx: AT+ID=AppEui,"70B3D57ED003F06A"
+Rx: +ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
+</code></pre></div>
+<img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/3.png"/></p>
+</li>
+<li>
+<p>ステップ5：TTNコンソールにLoRaWANゲートウェイを登録してください。<a href="https://wiki.seeedstudio.com/The-Things-Indoor-Gateway/#step-2-gateway-registration-on-ttn-console">The Things Indoor Gateway Wikiページ：The Things Indoor Gateway SenseCAPで始める</a>に示されている手順を参照してください。</p>
+</li>
+<li>
+<p>ステップ6：以下のATコマンドを入力してTTNに接続します</p>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>Tx: AT+ID
+Rx: +ID: DevAddr, 24:90:16:1D
++ID: DevEui, 2C:F7:F1:20:24:90:16:1D
++ID: AppEui, 70:B3:D5:7E:D0:03:F0:6A
+
+Tx: AT+DR=EU868
+Rx: +DR: EU868
+
+Tx: AT+CH=NUM,0-2
+Rx: +CH: NUM, 0-2
+
+// If you are using US915 FSB2
+// Tx: AT+DR=US915
+// Rx: +DR: US915
+// Tx: AT+CH=NUM,8-15
+// Rx: +CH: NUM, 8-15
+
+Tx: AT+MODE=LWOTAA
+Rx: +MODE: LWOTAA
+
+Tx: AT+JOIN
+Rx: +JOIN: Start
++JOIN: NORMAL
++JOIN: Network joined
++JOIN: NetID 000013 DevAddr 26:01:5F:66
++JOIN: Done
+</code></pre></div>
+<p>シリアルコンソールに<code>+JOIN: Network joined</code>が表示された場合、おめでとうございます。あなたのデバイスはすでにTTNに接続されています！「概要」ページでデバイスの状態を確認できます。</p>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/5.jpg"/></p>
+<ul>
+<li>ステップ7: TTNにデータを送信するために、次のATコマンドを入力します。</li>
+</ul>
+<div class="highlight"><pre><span></span><code>// send string "HELLO" to TTN 
+Tx: AT+MSG=HELLO
+Rx: +MSG: Start
++MSG: FPENDING
++MSG: RXWIN2, RSSI -112, SNR -1.0
++MSG: Done
+// send hex "00 11 22 33 44" 
+Tx: AT+MSGHEX="00 11 22 33 44"
+Rx: +MSGHEX: Start
++MSGHEX: Done
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/6.jpg"/></p>
+<ul>
+<li>ステップ8：ATコマンドについての詳細は<a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">LoRa-E5 ATコマンド仕様</a>を参照してください</li>
+</ul>
+<h3 id="2-develop-with-stm32cube-mcu-package"><em><strong>2. STM32Cube MCUパッケージの開発</strong></em><a class="headerlink" href="#2-develop-with-stm32cube-mcu-package" title="パーマリンク">¶</a></h3>
+<p>STM32WL シリーズ用 STM32Cube MCU パッケージ（SDK）を使い、LoRa-E5 Mini または LoRa-E5 Dev Board で LoRaWAN エンドノードを作成してネットワークに参加し、データを送信する手順を説明します。</p>
+<div class="admonition attention">
+<p class="admonition-title">注意</p>
+<p>まず<a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#21-erase-factory-at-firmware">ファクトリーアターファームウェアを削除</a>セクションを読んでください。SDKでプログラムする前に、Factory AT Firmwareを削除する必要がある場合があります。Factory AT Firmwareを削除した後は、元に戻すことはできません。</p>
+</div>
+<h4 id="21-preparations">2.1 準備<a class="headerlink" href="#21-preparations" title="パーマリンク">¶</a></h4>
+<p>ソフトウェア:</p>
+<ul>
+<li>
+<p><a href="https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-ides/stm32cubeide.html">STM32CubeIDE（コンパイルとデバッグ）</a> のインストール</p>
+</li>
+<li>
+<p><a href="https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stm32cubeprog.license=1614563305396.product=STM32CubePrg-W64.version=2.6.0.html">STM32CubeProgrammer（STM32 への書き込み）</a> のインストール</p>
+</li>
+<li>
+<p><a href="https://my.st.com/content/my_st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubewl.license=1608693595598.product=STM32CubeWL.version=1.0.0.html#overview">STM32WL シリーズ用 STM32Cube MCU パッケージ（SDK）</a>をダウンロードして展開してください</p>
+</li>
+</ul>
+<p>ハードウェア:</p>
+<ul>
+<li>
+<p>TTN などの LoRaWAN ネットワークサーバーに接続した LoRaWAN ゲートウェイ</p>
+</li>
+<li>
+<p>ST-LinkをSWDインターフェースに接続</p>
+</li>
+</ul>
+<h4 id="22-gpio-configuration-overview">2.2 GPIO構成の概要<a class="headerlink" href="#22-gpio-configuration-overview" title="パーマリンク">¶</a></h4>
+<ul>
+<li>LoRa-E5シリーズのハードウェア設計は、NUCLEO-WL55JCと少し異なるため、STの公式STM32WL55JC開発ボードは、開発者は、LoRa-E5シリーズにSDK例を適応させるために、いくつかのgpiosを再構成する必要があります。 既にこの例ではgpiosを再構成していますが、差分を指摘するのはネガリーだと思います。</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>SDK の例のラベル</th>
+<th>NUCLEO-WL55JCのGPIO</th>
+<th>LoRa-E5のGPIO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF_CTRL1</td>
+<td>PC4</td>
+<td>PA4</td>
+</tr>
+<tr>
+<td>RF_CTRL2</td>
+<td>PC5</td>
+<td>PA5</td>
+</tr>
+<tr>
+<td>RF_CTRL3</td>
+<td>PC3</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>BUT1</td>
+<td>PA0</td>
+<td>PB13(ブーツボタン)</td>
+</tr>
+<tr>
+<td>BUT2</td>
+<td>PA1</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>BUT3</td>
+<td>PC6</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>LED1</td>
+<td>PB15</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>LED2</td>
+<td>PB9</td>
+<td>PB5</td>
+</tr>
+<tr>
+<td>LED3</td>
+<td>PB11</td>
+<td>なし</td>
+</tr>
+<tr>
+<td>DBG1</td>
+<td>PB12</td>
+<td>PA0 (D0ボタン)</td>
+</tr>
+<tr>
+<td>DBG2</td>
+<td>PB13</td>
+<td>PB10</td>
+</tr>
+<tr>
+<td>DBG3</td>
+<td>PB14</td>
+<td>PB3</td>
+</tr>
+<tr>
+<td>DBG4</td>
+<td>PB10</td>
+<td>PB4</td>
+</tr>
+<tr>
+<td>USART</td>
+<td>Usart2(PA2/PA3)</td>
+<td>Usart1(PB6/PB7)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="23-build-the-lorawan-end-node-example">2.3 LoRaWANエンドノード例の構築<a class="headerlink" href="#23-build-the-lorawan-end-node-example" title="パーマリンク">¶</a></h4>
+<ul>
+<li>
+<p><a href="https://github.com/seeed-lora/LoRa-E5-LoRaWAN-End-Node.git">このリポジトリ</a>をダウンロードし、SDKフォルダ<code>en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN</code>にコピーして、元の<code>en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node</code>フォルダを置き換えてください。</p>
+</li>
+<li>
+<p>開く <code>LoRaWAN_End_Node</code> 例: <code>STM32CubeIDE</code>, ダブルクリックファイルで <code>LoRaWAN_End_Node\STM32CubeIDE\.project</code></p>
+</li>
+<li>
+<p><code>Build Debug</code>をクリックしてください。エラーが発生しないはずです</p>
+</li>
+</ul>
+<p><img alt="build" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/build.png"/></p>
+<h4 id="24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region">2.4 デバイスEUI、アプリケーションEUI、アプリケーションKEY、およびLoRawan地域を変更<a class="headerlink" href="#24-modify-your-device-eui-application-eui-application-key-and-your-lorawan-region" title="パーマリンク">¶</a></h4>
+<ul>
+<li>是非ご確認下さい。 <a href="https://wiki.seeedstudio.com/LoRa_E5_mini/#13-connect-and-send-data-to-ttn">ガイドガイド</a> ここでは、TTNアプリケーションをセットアップし、アプリケーションEUIを取得し、マクロ定義にコピーします。 <code>LORAWAN_JOIN_EUI</code> in <code>LoRaWAN/App/se-identity.h</code> , たとえば, 私のアプリケーション EUI は <code>70 B3 D5 7E D0 03 F0 6A</code> :</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/se-identity.h</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * App/Join server IEEE EUI (big endian)</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_JOIN_EUI                                   { 0x70, 0xB3, 0xD5, 0x7E, 0xD0, 0x03, 0xF0, 0x6A }</span>
+</code></pre></div>
+<ul>
+<li>また、マクロ定義を設定することで、デバイスEUIとアプリケーションキーを変更できます。 <code>LORAWAN_DEVICE_EUI</code> とりあえず <code>LORAWAN_NWK_KEY</code> in <code>LoRaWAN/App/se-identity.h</code> 、保障することを忘れないで下さい <code>LORAWAN_DEVICE_EUI</code> とりあえず <code>LORAWAN_NWK_KEY</code> と同じです。 <code>Device EUI</code> とりあえず <code>App Key</code> TTN コンソールで。</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/se-identity.h</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * end-device IEEE EUI (big endian)</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_DEVICE_EUI                                 { 0x00, 0x80, 0xE1, 0x15, 0x00, 0x07, 0x4C, 0xD5 }</span>
+
+<span class="cm">/*!</span>
+<span class="cm"> * Network root key</span>
+<span class="cm"> */</span>
+<span class="cp">#define LORAWAN_NWK_KEY                                    2B,7E,15,16,28,AE,D2,A6,AB,F7,15,88,09,CF,4F,3C</span>
+</code></pre></div>
+<p><img alt="" src="https://github.com/seeed-lora/LoRa-E5-LoRaWAN-End-Node/blob/master/Doc/key.png?raw=true"/></p>
+<ul>
+<li>デフォルトの LoRaWAN リージョンは <code>EU868</code> で、<code>ACTIVE_REGION</code> のマクロ定義を <code>LoRaWAN/App/lora_app.h</code> に設定することで変更できます</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="c1">// LoRaWAN/App/lora_app.h</span>
+
+<span class="cm">/* LoraWAN application configuration (Mw is configured by lorawan_conf.h) */</span>
+<span class="cm">/* Available: LORAMAC_REGION_AS923, LORAMAC_REGION_AU915, LORAMAC_REGION_EU868, LORAMAC_REGION_KR920, LORAMAC_REGION_IN865, LORAMAC_REGION_US915, LORAMAC_REGION_RU864 */</span>
+<span class="cp">#define ACTIVE_REGION                               LORAMAC_REGION_EU868</span>
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/region.png"/></p>
+<ul>
+<li>変更後、<strong>例を再構築する</strong> を実行し、LoRa-E5にプログラムしてください。<code>STM32CubeProgrammer</code> を開き、PCにST-LINKを接続し、デバイスの<code>RESET Button</code> を保持した状態で、<code>Connect</code> をクリックして<code>RESET Button</code> を離してください：</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program1.png"/></p>
+<ul>
+<li>読み出し保護が<code>AA</code>であることを確認してください。<code>BB</code>として表示されている場合は、<code>AA</code>を選択し<code>Apply</code>をクリックしてください</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program2.png"/></p>
+<ul>
+<li>次に、<code>Erasing &amp; Programming</code>ページに移動し、Hexファイルのパス（私のパスは<code>E:\en.stm32cubewl\STM32Cube_FW_WL_V1.0.0\Projects\NUCLEO-WL55JC\Applications\LoRaWAN\LoRaWAN_End_Node\STM32CubeIDE\LoRaWAN_End_Node_Debug.hex</code>）を選択し、以下の画像のようにプログラミングオプションを設定した後、<code>Start Programming</code>をクリックしてください！ プログラミングが完了すると、</li>
+</ul>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/program3.png"/></p>
+<h4 id="25-connect-to-ttn">2.5 TTNに接続<a class="headerlink" href="#25-connect-to-ttn" title="パーマリンク">¶</a></h4>
+<ul>
+<li>LoRaWANゲートウェイとTTNが設定されている場合、LoRa-E5はリセット後に正常に参加します！参加確認パケットは30秒ごとにTTNに送信されます。参加が成功した場合、シリアルポートから以下のログが出力されます：</li>
+</ul>
+<div class="highlight"><pre><span></span><code>APP_VERSION:        V1.0.0
+MW_LORAWAN_VERSION: V2.2.1
+MW_RADIO_VERSION:   V0.6.1
+###### OTAA ######
+###### AppKey:  2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### NwkKey:  2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### ABP  ######
+###### AppSKey: 2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### NwkSKey: 2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C
+###### DevEui:  00-80-E1-15-00-07-4C-D5
+###### AppEui:  70-B3-D5-7E-D0-03-F0-6A
+0s045:TX on freq 868100000 Hz at DR 0
+1s550:MAC txDone
+6s572:RX_1 on freq 868100000 Hz at DR 0
+6s779:MAC rxTimeOut
+7s572:RX_2 on freq 869525000 Hz at DR 0
+7s709:PRE OK
+8s246:HDR OK
+9s393:MAC rxDone
+
+###### = JOINED = OTAA =====================
+30s068:temp= 25
+30s068:VDDA= 254
+30s069:TX on freq 868500000 Hz at DR 0
+30s082:SEND REQUEST
+31s728:MAC txDone
+32s750:RX_1 on freq 868500000 Hz at DR 0
+32s957:MAC rxTimeOut
+33s706:RX_2 on freq 869525000 Hz at DR 3
+33s744:PRE OK
+33s815:HDR OK
+33s897:MAC rxDone
+
+###### ========== MCPS-Confirm =============
+</code></pre></div>
+<p><img alt="" src="https://files.seeedstudio.com/wiki/LoRa-E5_Development_Kit/wiki%20images/serial.png"/></p>
+<ul>
+<li>おめでとうございます！LoRa-E5がLoRaWANネットワークに接続されています！素晴らしいLoRaWANエンドノードアプリケーションの開発を楽しみにしています！</li>
+</ul>
+<h2 id="power-management"><strong>電力管理</strong><a class="headerlink" href="#power-management" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>システムは3つの方法で電源を供給できます </p>
+<ul>
+<li>タイプC USB</li>
+<li>3.7Vリポ電池</li>
+<li>ターミナルによる4.5~28VDC</li>
+</ul>
+<p>節電のため、システムには二つの3.3Vブランチがあり、MOSFETで制御されています </p>
+<ul>
+<li>CANおよび485用の3.3V電源供給</li>
+<li>Grove 3.3V 出力</li>
+</ul>
+<p>以下の回路図が示されている</p>
+<p><img alt="" src="https://raw.githubusercontent.com/Longan-Labs/lora_e5_can_res/main/images/MOS.jpg"/></p>
+<ul>
+<li>CAN/485の3.3V電源を有効にするには、PA9をHIGHに設定してください</li>
+<li>Groveの3.3V電源を有効にするには、PB10をHIGHに設定してください</li>
+</ul>
+<h2 id="can-fd-usage"><strong>CAN FD の使い方</strong><a class="headerlink" href="#can-fd-usage" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>LoRa E5 CAN FD dev board は CAN FD および CAN 2.0 通信プロトコルをサポートしています。CAN コントローラとして、CAN FD機能を備えたマイクロコントローラ GD32C103 を使用し、GD32C103 用にファームウェアを書きました。このファームウェアにより、CAN FD バスは I2C を介して読み書き可能です。I2C バスの周波数は 100kb/s です。</p>
+<h3 id="features-of-can-bus"><em><strong>CANバスの特徴</strong></em><a class="headerlink" href="#features-of-can-bus" title="パーマリンク">¶</a></h3>
+<ul>
+<li>I2Cアドレス: 0x41</li>
+<li>I2Cの率:100kb/s</li>
+<li>CAN FDの最大バウドレート: 5Mb/s</li>
+</ul>
+<h3 id="register-address"><em><strong>レジスタアドレス</strong></em><a class="headerlink" href="#register-address" title="パーマリンク">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>ADDRESS</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0x09</td>
+<td>CAN設定</td>
+</tr>
+<tr>
+<td>0x05</td>
+<td>フレームを送信する</td>
+</tr>
+<tr>
+<td>0x04</td>
+<td>CANバスがフレームを受信しているか確認</td>
+</tr>
+<tr>
+<td>0x06</td>
+<td>CANフレームの基本情報を読み取る</td>
+</tr>
+<tr>
+<td>0x07</td>
+<td>CANフレームの最初の32バイトを読み取る</td>
+</tr>
+<tr>
+<td>0x08</td>
+<td>CANフレームの次の32バイトを読み取る（存在する場合）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="configuring-can-fd"><em><strong>CAN FD の設定</strong></em><a class="headerlink" href="#configuring-can-fd" title="パーマリンク">¶</a></h3>
+<p>CAN FD の使用を開始する前に、CAN FD コントローラーに 49 個のデータパスを伝送する必要があります。</p>
+<p>これらのデータは以下のように定義されます。</p>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>レジスタアドレス：0x09</td>
+</tr>
+<tr>
+<td>1-4</td>
+<td>CAN2.0のビットレート、4バイト、高位8ビットを先頭に付ける</td>
+</tr>
+<tr>
+<td>5-8</td>
+<td>CANFDのビットレート、4バイト、高位8ビットを先頭に付ける</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Mask&amp;Filt0 フラグ, 0: 設定なし, 1: 設定</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Mask&amp;Filt0における拡張フレームフラグ、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>11-14</td>
+<td>Mask0、4バイト</td>
+</tr>
+<tr>
+<td>15-18</td>
+<td>Filt0, 4バイト</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Mask&amp;Filt0 フラグ, 0: 設定なし, 1: 設定</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Mask&amp;Filt0における拡張フレームフラグ、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>21-24</td>
+<td>Mask0、4バイト</td>
+</tr>
+<tr>
+<td>25-28</td>
+<td>Filt0, 4バイト</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Mask&amp;Filt0 フラグ, 0: 設定なし, 1: 設定</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Mask&amp;Filt0における拡張フレームフラグ、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>31-34</td>
+<td>Mask0、4バイト</td>
+</tr>
+<tr>
+<td>35-38</td>
+<td>Filt0, 4バイト</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Mask&amp;Filt0 フラグ, 0: 設定なし, 1: 設定</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Mask&amp;Filt0における拡張フレームフラグ、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>41-44</td>
+<td>Mask0、4バイト</td>
+</tr>
+<tr>
+<td>45-48</td>
+<td>Filt0, 4バイト</td>
+</tr>
+</tbody>
+</table>
+<h3 id="send-a-can-frame"><em><strong>CANフレームを送信</strong></em><a class="headerlink" href="#send-a-can-frame" title="パーマリンク">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>レジスタアドレス：0x05</td>
+</tr>
+<tr>
+<td>1-4</td>
+<td>CANフレームのID</td>
+</tr>
+<tr>
+<td>5</td>
+<td>リモートフレームフラグ、リモートフレームなら1、データフレームなら0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>拡張または標準フレーム、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>CAN FDフラグ、CAN FDフレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>8</td>
+<td>データフレームの長さ</td>
+</tr>
+<tr>
+<td>9-n</td>
+<td>データデータ</td>
+</tr>
+</tbody>
+</table>
+<h3 id="read-a-can-frame"><em><strong>CANフレームを読み取る</strong></em><a class="headerlink" href="#read-a-can-frame" title="パーマリンク">¶</a></h3>
+<p>CANバスデータを読み取る前に、CANバスにデータが受信されたかを確認する必要があります。</p>
+<p>CANバスに受信されたデータ数を確認するには、レジスタ0x04を読み取ります。返された値が0でない場合、CANバスにデータが受信されていることを意味します</p>
+<p>まず、レジスタ0x06から8バイトのデータを読み出します。これはCANフレームの基本的な内容です。これらの8バイトのデータの定義は以下の通りです。</p>
+<table>
+<thead>
+<tr>
+<th>BYTE</th>
+<th>DESCRIBE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-3</td>
+<td>CANフレームのID</td>
+</tr>
+<tr>
+<td>4</td>
+<td>拡張または標準フレーム、拡張フレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>リモートフレームフラグ、リモートフレームなら1、データフレームなら0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>CAN FDフラグ、CAN FDフレームなら1、標準フレームなら0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>データフレームの長さ</td>
+</tr>
+</tbody>
+</table>
+<p>データの長さが32未満の場合、例えばNのとき、レジスタ0x07からNバイトのデータを要求し、この部分のデータがCANフレームのデータになります。</p>
+<p>N などの 32 を超えるデータの長さが大きい場合は、最初に 0x07 の登録から 32 のデータを要求し、 N-32 のデータをレジスタ 0x08 から登録する必要があります。</p>
+<h2 id="application-notes_1"><strong>アプリケーションノート</strong><a class="headerlink" href="#application-notes_1" title="パーマリンク">¶</a></h2>
+<hr/>
+<ul>
+<li>LoRa-E5は高電力出力モードのみをサポートしているため、<code>radio_board_if.h</code> にこれらのマクロ定義を使用できません：</li>
+</ul>
+<div class="highlight"><pre><span></span><code>#define RBI_CONF_RFO     RBI_CONF_RFO_LP_HP
+// or
+#define RBI_CONF_RFO     RBI_CONF_RFO_LP
+</code></pre></div>
+<p>今後、さらに多くのデモが公開されます...</p>
+<h2 id="schematic-online-viewer"><em><strong>回路図ビューア</strong></em><a class="headerlink" href="#schematic-online-viewer" title="パーマリンク">¶</a></h2>
+<hr/>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/lora_e5_can_res/raw/main/CANBED-LORA.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+
+<h2 id="resources"><strong>関連資料</strong><a class="headerlink" href="#resources" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>LoRa-E5 CAN FD開発ボードデータシート：</p>
+<ul>
+<li><a href="https://github.com/Longan-Labs/lora_e5_can_res/raw/main/CANBED-LORA.zip">Eagle 形式の回路図</a></li>
+</ul>
+<p>LoRa-E5 データシート： </p>
+<ul>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20module%20datasheet_V1.0.pdf">LoRa-E5 データシートおよび仕様</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20AT%20Command%20Specification_V1.0%20.pdf">LoRa-E5 ATコマンド仕様</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/STM32WLE5JC%20Datasheet.pdf">STM32WLE5JC データシート</a></p></p>
+</li>
+</ul>
+<p>LoRa-E5 認証：</p>
+<ul>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20Certification%20CE-VOC-RED.pdf">LoRa-E5-HF 認証 CE-VOC-RED</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20FCC%20Certification%20-DSS.pdf">LoRa-E5-HF FCC 認証 -DSS</a></p></p>
+</li>
+<li>
+<p><p><a href="https://files.seeedstudio.com/products/317990687/res/LoRa-E5-HF%20FCC%20Certification%20-DTS.pdf">LoRa-E5-HF FCC 認証 -DTS</a></p></p>
+</li>
+</ul>
+<p>関連SDK： </p>
+<ul>
+<li><p><a href="https://my.st.com/content/my_st_com/en/products/embedded-software/mcu-mpu-embedded-software/stm32-embedded-software/stm32cube-mcu-mpu-packages/stm32cubewl.license=1608693595598.product=STM32CubeWL.version=1.0.0.html#overview" target="_blank">STM32WLシリーズ向けSTM32Cube MCUパッケージ</a></p></li>
+</ul>
+<h2 id="tech-support"><em><strong>技術サポート</strong></em><a class="headerlink" href="#tech-support" title="パーマリンク">¶</a></h2>
+<hr/>
+<p>技術的な問題については、私たちの<a href="http://forum.seeedstudio.com/">フォーラム</a>にご提出ください。</p>
+<p><br/><p style="text-align:center"><a href="https://www.seeedstudio.com/act-4.html?utm_source=wiki&amp;utm_medium=wikibanner&amp;utm_campaign=newproducts" target="_blank"><img src="https://files.seeedstudio.com/wiki/Wiki_Banner/new_product.jpg"/></a></p></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2017 Longan Labs
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      
+    
+  </body>
+</html>
