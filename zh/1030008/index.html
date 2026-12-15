@@ -2893,7 +2893,7 @@
 <a href="../#can-bus">查看全部 CAN 总线模块、扩展板和套件</a></p>
 <h2 id="features"><em><strong>主要特性</strong></em><a class="headerlink" href="#features" title="永久链接">¶</a></h2>
 <hr/>
-<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-11.jpg"/></p>
+<p><img alt="CANBed V1 ICs" src="../images/recovered/1030008-Details_of_CANBed-11.jpg"/></p>
 <ul>
 <li>支持 CAN V2.0B 速度可达 1 Mb/s</li>
 <li>工业标准 9 针子母头连接器或 4 针端子接口可供选择</li>
@@ -2954,7 +2954,7 @@
 <p class="admonition-title">注意</p>
 <p>为方便运输，套件中的插件元件默认未焊接，收到后需要自行焊接。如需我们焊接后发货，请在购买后联系 <a href="mailto:info@longan-labs.cc">info@longan-labs.cc</a>。</p>
 </div>
-<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-06.jpg"/></p>
+<p><img alt="CANBed V1 kit" src="../images/recovered/1030008-Details_of_CANBed-06.jpg"/></p>
 <ol>
 <li>CANBed PCBA</li>
 <li>子-D连接器</li>
@@ -2965,10 +2965,10 @@
 <li>CAN 总线 120Ω 终端电阻开关</li>
 </ol>
 <h3 id="pin-out">引脚定义<a class="headerlink" href="#pin-out" title="永久链接">¶</a></h3>
-<p><a href="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-01.png"><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-01.png"/></a></p>
+<p><a href="../images/recovered/1030008-Details_of_CANBed-01.png"><img alt="CANBed V1 pinout" src="../images/recovered/1030008-Details_of_CANBed-01.png"/></a></p>
 <div class="admonition note">
 <p class="admonition-title">注意</p>
-<p><a href="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus/CANBed/Details_of_CANBed-01.png">点击</a> 可以获得更大的图像。</p>
+<p><a href="../images/recovered/1030008-Details_of_CANBed-01.png">点击</a> 可以获得更大的图像。</p>
 </div>
 <p><strong>1. GPIO · 9x2 I/O 引脚定义</strong> </p>
 <p>Atmega32U4 的 I/O 名单在这里，它包括:</p>
@@ -3115,7 +3115,7 @@
 <p>本例演示如何用我们的硬件读取车速和发动机转速，采用的是<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>。更深入的 OBD 问题目前超出我们的硬件支持范围，您可能需要查阅具体车型的通信协议。</p>
 <p>使用CANBed，可以从车辆中获取数据。例如，可以使用我们的产品和<a href="https://en.wikipedia.org/wiki/OBD-II_PIDs">基于 OBD 的 PID 协议</a>读取汽车的速度和转速。虽然我们可以提供硬件支持，但目前无法提供OBD深层技术的支持。在尝试获取数据前，建议对车辆的协议有一定的了解。</p>
 <p>下图为 OBD 接口。</p>
-<p><img alt="" src="https://www.longan-labs.cc/media/wysiwyg/CAN-Bus-Case-Dimension/Case-Dimension-07.png"/></p>
+<p><img alt="OBD-II, CAN_H (6) / CAN_L (14)" src="../images/obdkit/obd_wire.png"/></p>
 <p>需要连接 4 个引脚。</p>
 <table>
 <thead>
@@ -3367,9 +3367,9 @@ CAN.sendMsgBuf(0x00, 0, 8, stmp); //send out the message 'stmp' to the bus and t
 <h3 id="v12c">V1.2c<a class="headerlink" href="#v12c" title="永久链接">¶</a></h3>
 <div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2c.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
 <h3 id="v12d">V1.2d<a class="headerlink" href="#v12d" title="永久链接">¶</a></h3>
-<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2d.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBedV1.2d.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
 <h3 id="v12e">V1.2e<a class="headerlink" href="#v12e" title="永久链接">¶</a></h3>
-<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2e.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
+<div class="altium-ecad-viewer" data-project-src="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBedV1.2e.zip" style="border-radius: 0px 0px 4px 4px; height: 500px; border-style: solid; border-width: 1px; border-color: rgb(241, 241, 241); overflow: hidden; max-width: 1280px; max-height: 700px; box-sizing: border-box;"></div>
 <h2 id="reference"><em><strong>参考资料</strong></em><a class="headerlink" href="#reference" title="永久链接">¶</a></h2>
 <hr/>
 <ul>
@@ -3379,8 +3379,8 @@ CAN.sendMsgBuf(0x00, 0, 8, stmp); //send out the message 'stmp' to the bus and t
 <li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.1.zip">V1.1 Eagle 设计文件</a></li>
 <li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2.zip">V1.2 Eagle 设计文件</a></li>
 <li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2c.zip">V1.2c Eagle 设计文件</a></li>
-<li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2d.zip">V1.2d Eagle 设计文件</a></li>
-<li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBed_V1.2e.zip">V1.2e Eagle 设计文件</a></li>
+<li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBedV1.2d.zip">V1.2d Eagle 设计文件</a></li>
+<li><a href="https://github.com/Longan-Labs/EagleCANBed/raw/master/CANBedV1.2e.zip">V1.2e Eagle 设计文件</a></li>
 <li><a href="https://github.com/Longan-Labs/CANBed_3D_Model/archive/refs/heads/main.zip">3D 模型</a></li>
 <li><a href="https://www.mouser.com/datasheet/2/268/MCP2515-Stand-Alone-CAN-Controller-with-SPI-200018-708845.pdf">MCP2515 数据手册</a></li>
 <li><a href="https://www.mouser.com/datasheet/2/268/20001667G-1115479.pdf">MCP2551 数据手册</a></li>
