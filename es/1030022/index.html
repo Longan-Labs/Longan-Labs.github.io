@@ -2662,6 +2662,7 @@
 
   <h1>CANBed Elite con carcasa (ATmega32U4)</h1>
 
+<p><strong>CANBed Elite</strong> · SKU 1030022</p>
 <nav aria-label="CANBed Elite con carcasa (ATmega32U4) · Recursos" class="ll-shortcuts">
 <a href="https://longan-labs.cc/es/products/1030022">Comprar CANBed Elite</a>
 <a href="#pin-out">Distribución de pines</a>
@@ -2889,7 +2890,7 @@
 <ul>
 <li>Microcontrolador Atmega32U4 con bootloader de Arduino Leonardo en la placa</li>
 <li>Controlador CAN MCP2515 y transceptor CAN MCP2551</li>
-<li>Opciones de pinout estándar OBD-II y CAN disponibles en el conector Sub-D</li>
+<li>La bornera de ocho posiciones ofrece TX, RX, SDA, SCL, CANL, CANH, GND y VIN.</li>
 <li>Compatibilidad con el Arduino IDE</li>
 </ul>
 <h2 id="specifications"><em><strong>Especificaciones</strong></em><a class="headerlink" href="#specifications" title="Enlace permanente">¶</a></h2>
@@ -2942,7 +2943,7 @@
 <p><img alt="" loading="lazy" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030022/dimension.jpg"/></p>
 <h2 id="getting-started"><em><strong>Primeros pasos</strong></em><a class="headerlink" href="#getting-started" title="Enlace permanente">¶</a></h2>
 <hr/>
-<p>En esta sección, mostraremos cómo comenzar a usar CANBed con Arduino IDE. Necesitará un cable micro USB para conectar la placa de desarrollo CANBed con su computadora.</p>
+<p>Conecta CANBed Elite al ordenador con un cable de datos USB-C y selecciona Arduino Leonardo en el IDE de Arduino.</p>
 <h3 id="ide-and-driver"><em><strong>IDE y controlador</strong></em><a class="headerlink" href="#ide-and-driver" title="Enlace permanente">¶</a></h3>
 <p>Hay un bootloader de Arduino Leonardo en la placa.</p>
 <p>Para obtener la última versión del Arduino IDE, haga clic en <a href="https://www.arduino.cc/en/Main/Software">aquí</a>.</p>
@@ -3021,7 +3022,7 @@
 </tr>
 </tbody>
 </table>
-<p>También puedes utilizar nuestro <a href="https://www.longan-labs.cc/2020011.html">Cable de OBD-II a DB9</a> para conectarte al puerto OBD.</p>
+<p>Usa un cable adaptado a la bornera. Un conector DB9 no se puede enchufar directamente a CANBed Elite.</p>
 <p>Para obtener la velocidad de un coche utilizando la placa de desarrollo, sube el siguiente código y abre el monitor serial.</p>
 <div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;SPI.h&gt;</span>
 <span class="cp">#include</span><span class="w"> </span><span class="cpf">"mcp_can.h"</span>
@@ -3218,7 +3219,7 @@ CAN.sendMsgBuf(0x00, 0, 8, stmp); //send out the message 'stmp' to the bus and t
 <li>Intente desconectar y reconectar el cable USB para reiniciar la conexión.</li>
 <li>Inténtalo de nuevo con el Arduino IDE.</li>
 <li>Asegúrese de que esté utilizando el driver correcto para la placa. Si está utilizando un ordenador Windows, puede que necesite instalar el driver manualmente. El driver normalmente se encuentra en la carpeta de instalación de Arduino bajo "drivers".</li>
-<li>Si sigues sin poder subir el código, puede haber un problema de hardware. Prueba con otro cable Micro USB u otro equipo. Si el problema persiste, escribe a <a href="mailto:support@longan-labs.cc">support@longan-labs.cc</a>.</li>
+<li>Try another USB-C data cable or computer. If the upload still fails, contact <a href="mailto:support@longan-labs.cc">support@longan-labs.cc</a>.</li>
 </ul>
 </div>
 <div class="admonition tip">
