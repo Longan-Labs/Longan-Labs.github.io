@@ -620,23 +620,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Présentation">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#canbed-family" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Gamme CANBed
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -2232,23 +2215,6 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Présentation">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#canbed-family" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Gamme CANBed
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
@@ -2481,212 +2447,52 @@
 </div>
 <h2 id="introduction"><em><strong>Présentation</strong></em><a class="headerlink" href="#introduction" title="Lien permanent">¶</a></h2>
 <hr/>
-<p><a href="https://www.longan-labs.cc/1030013.html"><img alt="CANBed M4" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png"/></a></p>
+<p><img alt="CANBed M4" src="https://raw.githubusercontent.com/Longan-Labs/docs_mkdocs/master/docs/images/1030013/main.png"/></p>
 <p>La CAN Bus est un bus industriel courant en raison de sa longue distance de transmission, de sa vitesse de communication modérée et de sa fiabilité élevée. Elle est couramment présente sur les outils de machine modernes, tels qu'un bus de diagnostic automobile. Ce CANBed M4 est la dernière carte de la famille CANBed, dotée du microcontrôleur ATSAME51G19A et du récepteur CAN MCP2542FD pour atteindre la fonctionnalité CAN-FD. </p>
 <p>Cliquez pour obtenir un <a href="https://www.longan-labs.cc/2020011.html">câble DB9 vers OBD-II</a>.</p>
-<h3 id="canbed-family">Gamme CANBed<a class="headerlink" href="#canbed-family" title="Lien permanent">¶</a></h3>
-<p>Actuellement, nous avons 6 CANBeds, vous pouvez choisir le bon selon vos besoins.</p>
-<table>
+<p><span id="canbed-family"></span></p>
+<h2 id="can-bus-products-list-of-longan-labs">Produits CAN de Longan Labs<a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="Lien permanent">¶</a></h2>
+<table aria-labelledby="can-bus-products-list-of-longan-labs" class="ll-can">
 <thead>
-<tr>
-<th><strong>VRESION</strong></th>
-<th>CANBed V1</th>
-<th>CANBed FD</th>
-<th>CANBed M0</th>
-<th>CANBed M4</th>
-<th>CANBed RP2040</th>
-<th>CANBed Dual</th>
-</tr>
+<tr><th scope="col">Nom du produit</th><th scope="col">Protocole</th><th scope="col">MCU</th><th scope="col">Contrôleur CAN</th><th scope="col">Prix unitaire (USD)</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>MCU</strong></td>
-<td>Atmega32U4</td>
-<td>Atmega32U4</td>
-<td>ATSAMD21G18</td>
-<td>ATSAME51G19A</td>
-<td>RP2040</td>
-<td>RP2040</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030018">CANBed RP2040</a> <small>1030018</small></th>
+<td>CAN 2.0</td><td>RP2040</td><td>MCP2515</td><td>$15.90</td>
 </tr>
 <tr>
-<td><strong>CORE</strong></td>
-<td>AVR 8 bits</td>
-<td>AVR 8 bits</td>
-<td>ARM Cortex M0+ 32 bits</td>
-<td>ARM Cortex M4 32 bits</td>
-<td>Double ARM Cortex-M0+</td>
-<td>Double ARM Cortex-M0+</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030008">CANBed V1</a> <small>1030008</small></th>
+<td>CAN 2.0</td><td>ATmega32U4</td><td>MCP2515</td><td>$24.90</td>
 </tr>
 <tr>
-<td><strong>Protocole</strong></td>
-<td>CAN2.0</td>
-<td>CANFD &amp; CAN2.0</td>
-<td>CAN2.0</td>
-<td>CANFD &amp; CAN2.0</td>
-<td>CAN2.0</td>
-<td>CANFD &amp; CAN2.0</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030009">CANBed FD</a> <small>1030009</small></th>
+<td>CAN 2.0 + CAN FD</td><td>ATmega32U4</td><td>MCP2517FD</td><td>$25.90</td>
 </tr>
 <tr>
-<td><strong>CLOCK</strong></td>
-<td>16MHz</td>
-<td>16MHz</td>
-<td>48MHz</td>
-<td>133MHz</td>
-<td>133MHz</td>
-<td>133MHz</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030022">CANBed Elite</a> <small>1030022</small></th>
+<td>CAN 2.0</td><td>ATmega32U4</td><td>MCP2515</td><td>$26.90</td>
 </tr>
 <tr>
-<td><strong>FLASH</strong></td>
-<td>32KB</td>
-<td>32KB</td>
-<td>256KB</td>
-<td>2MKB</td>
-<td>2MKB</td>
-<td>2MKB</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030001">Module CAN série</a> <small>1030001</small></th>
+<td>CAN 2.0</td><td>ATmega168PA</td><td>MCP2515</td><td>$19.90</td>
 </tr>
 <tr>
-<td><strong>RAM</strong></td>
-<td>2.5KB</td>
-<td>2.5KB</td>
-<td>32KB</td>
-<td>192KB</td>
-<td>264KB</td>
-<td>264KB</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030017">Module CAN I2C</a> <small>1030017</small></th>
+<td>CAN 2.0</td><td>ATmega168PA</td><td>MCP2515</td><td>$19.90</td>
 </tr>
 <tr>
-<td><strong>Prix</strong></td>
-<td>$24.9</td>
-<td>$29.9</td>
-<td>EoL</td>
-<td>$49.9</td>
-<td>$15.9</td>
-<td>$24.9</td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030012">Shield CAN FD</a> <small>1030012</small></th>
+<td>CAN 2.0 + CAN FD</td><td class="ll-host">MCU hôte</td><td>MCP2517FD</td><td>$19.90</td>
 </tr>
 <tr>
-<td><strong>LINK</strong></td>
-<td><a href="https://www.longan-labs.cc/1030008.html">Voir le produit</a></td>
-<td><a href="https://www.longan-labs.cc/1030009.html">Voir le produit</a></td>
-<td><a href="https://www.longan-labs.cc/1030014.html">Voir le produit</a></td>
-<td><a href="https://www.longan-labs.cc/1030013.html">Voir le produit</a></td>
-<td><a href="https://www.longan-labs.cc/1030018.html">Voir le produit</a></td>
-<td><a href="https://www.longan-labs.cc/1030019.html">Voir le produit</a></td>
+<th scope="row"><a href="https://longan-labs.cc/fr/products/1030003">Kit de développement GPS et CAN OBD-II</a> <small>1030003</small></th>
+<td>CAN 2.0</td><td>RP2040 (V2)</td><td>MCP2515</td><td>$29.90</td>
 </tr>
 </tbody>
 </table>
-<div class="admonition note">
-<p class="admonition-title">Remarque</p>
-<p>Les prix indiqués peuvent avoir changé. Consultez la page du produit pour connaître le prix actuel.</p>
-</div>
-<h2 id="can-bus-products-list-of-longan-labs"><em><strong>Produits CAN de Longan Labs</strong></em><a class="headerlink" href="#can-bus-products-list-of-longan-labs" title="Lien permanent">¶</a></h2>
-<hr/>
+<div class="ll-can-note">Prix vérifiés le 23 décembre 2026. Sélectionnez un produit pour consulter son prix actuel et sa disponibilité.</div>
 <p><a href="../#can-bus">Voir tous les modules, shields et kits CAN</a></p>
-<p>Le tableau suivant vous aide à choisir le produit CAN adapté à votre application.</p>
-<table>
-<thead>
-<tr>
-<th>Nom du produit</th>
-<th>LINK</th>
-<th>Prix</th>
-<th>MCU</th>
-<th>CHIP</th>
-<th>Protocole</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Module CAN série</td>
-<td><a href="https://www.longan-labs.cc/1030001.html">LINK</a></td>
-<td>$19.9</td>
-<td>ATMEGA168PA</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>Module CAN I2C</td>
-<td><a href="https://www.longan-labs.cc/1030017.html">LINK</a></td>
-<td>$19.9</td>
-<td>ATMEGA168PA</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>OBD-II Serial CAN Bus Dev Kit</td>
-<td><a href="https://www.longan-labs.cc/1030002.html">LINK</a></td>
-<td>$20.9</td>
-<td>ATMEGA168PA</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>Kit de développement GPS et CAN OBD-II</td>
-<td><a href="https://www.longan-labs.cc/1030003.html">LINK</a></td>
-<td>$29.9</td>
-<td>ATMEGA32U4</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>OBD-II CAN Bus Basic Dev Kit</td>
-<td><a href="https://www.longan-labs.cc/1030007.html">LINK</a></td>
-<td>$24.9</td>
-<td>ATMEGA32U4</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>CAN-FD Shield</td>
-<td><a href="https://www.longan-labs.cc/1030012.html">LINK</a></td>
-<td>$19.9</td>
-<td>Sans MCU</td>
-<td>MCP2517FD</td>
-<td>CAN-FD</td>
-</tr>
-<tr>
-<td>Shield CAN</td>
-<td><a href="https://www.longan-labs.cc/1030016.html">LINK</a></td>
-<td>$9.9</td>
-<td>Sans MCU</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>CANBed</td>
-<td><a href="https://www.longan-labs.cc/1030008.html">LINK</a></td>
-<td>$24.9</td>
-<td>ATMEGA32U4</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-<tr>
-<td>CANBed-FD</td>
-<td><a href="https://www.longan-labs.cc/1030009.html">LINK</a></td>
-<td>$29.9</td>
-<td>ATMEGA32U4</td>
-<td>MCP2517FD</td>
-<td>CAN-FD</td>
-</tr>
-<tr>
-<td>CANBed M4</td>
-<td><a href="https://www.longan-labs.cc/1030013.html">LINK</a></td>
-<td>$49.9</td>
-<td>ATSAME51</td>
-<td>-</td>
-<td>CAN-FD</td>
-</tr>
-<tr>
-<td>Kit de développement RF OBD-II</td>
-<td><a href="https://www.longan-labs.cc/1030015.html">LINK</a></td>
-<td>$19.9</td>
-<td>ATmega168PA</td>
-<td>MCP2515</td>
-<td>CAN2.0</td>
-</tr>
-</tbody>
-</table>
-<div class="admonition note">
-<p class="admonition-title">Remarque</p>
-<p>Les prix indiqués peuvent avoir changé. Consultez la page du produit pour connaître le prix actuel.</p>
-</div>
 <h2 id="features"><em><strong>Caractéristiques</strong></em><a class="headerlink" href="#features" title="Lien permanent">¶</a></h2>
 <hr/>
 <p><img alt="CANBed M4 ICs" loading="lazy" src="../images/recovered/1030013-Details_of_CANBed-13.jpg"/></p>
